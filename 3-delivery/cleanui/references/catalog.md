@@ -1,15 +1,11 @@
----
-name: ui-design-system-search
-description: "Look up color palettes, font pairings, charts, UI patterns or stack recommendations by keyword in the local design catalog. Generate a proposed design system from a brief."
----
-
 # Search the design catalog
 
-Deliver a short recommendation with the query, relevant matches and why they suit the actual content. Use Python 3 and the bundled [search command](scripts/search.py). Resolve the script relative to this skill's directory, including when installed as a symlink. The examples below run from that directory.
+Deliver a short recommendation with the query, relevant matches and why they suit the actual content. Use Python 3 and the bundled [search command](../scripts/search.py). Resolve the script relative to the cleanui skill directory, including when installed as a symlink. The examples below run from that directory.
 
 ```sh
 python3 scripts/search.py "compare monthly revenue by region" --domain chart -n 3
 python3 scripts/search.py "editorial serif" --domain typography
+python3 scripts/search.py "icon button labels" --domain native -n 3
 python3 scripts/search.py "sheet navigation" --stack swiftui
 python3 scripts/search.py "accessible service directory" --design-system --format markdown
 ```

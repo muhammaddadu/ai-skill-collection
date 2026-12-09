@@ -1,9 +1,23 @@
 ---
 name: design-taste-frontend
-description: "Design, implement and critique public-facing marketing websites, landing pages, campaigns and portfolios. Use for brand-led redesigns, service enquiries, conversion journeys and editorial, industrial, tactile or cinematic art direction."
+description: "Design, implement and critique public-facing marketing websites, landing pages, campaigns and portfolios. Use for brand-led redesigns, service enquiries, conversion journeys and editorial, industrial, tactile or cinematic art direction. Includes marketing mockups, implementation from an approved visual, and copy and accessibility review."
 ---
 
 # Marketing sites and portfolios
+
+## When the requested output is narrower
+
+Use the matching procedure within this skill. Stop when the user has the requested deliverable.
+
+| Request | Procedure |
+|---|---|
+| Deliver screen mockups as images | [Generate and inspect reference images](../cleanui/references/mockups.md) |
+| Implement a supplied screenshot or prototype | [Extract the reference, build and compare](../cleanui/references/reference-to-code.md) |
+| Audit web source for accessibility and interaction issues | [Review the guidelines and reproduce findings](../cleanui/references/accessibility-audit.md) |
+| Find palette, typography, chart or platform options | [Search the local catalog](../cleanui/references/catalog.md) |
+| Document an existing system as DESIGN.md | [Extract tokens and component behavior](../cleanui/references/document-system.md) |
+
+## Build or redesign the page
 
 Deliver a working page in the existing project, with its primary journey exercised and its visual direction demonstrated in the browser. A campaign audience deciding whether to enquire needs a different composition from a customer completing the enquiry form.
 
@@ -15,4 +29,4 @@ Use [visitor decisions](references/visitor-decisions.md) for service enquiries, 
 4. Build with semantic elements and real destinations. Use the existing stack and design system. Confirm a dependency is present before importing it. Give media intrinsic dimensions and reserve space for third-party widgets. Preserve the page's useful content, form order and focus while images load or motion is disabled.
 5. Run the [visual refinement procedure](../cleanui/references/visual-refinement.md) and the relevant [field checks](../cleanui/references/project-lessons.md). Inspect the hero, next section and conversion path with real text on narrow phones, small laptops and wide screens. Follow the CTA through its expected destination and verify responsive menu ownership, keyboard order, content visibility, crops and fallback behavior. Report the tested states and unresolved differences.
 
-For implementation tied to a particular screenshot or mockup use `image-to-code`. For generating a visual direction without implementing the site use `ui-reference-images`.
+For new or revised site copy, run the [copy checker](scripts/copy-lint.mjs) against the relevant rendered HTML or text export with Node 22 or later. From this skill directory run `node scripts/copy-lint.mjs page.html --json`. Its findings point to specific phrases for editorial review. Inspect them in context, preserve approved copy and domain terminology, and verify product claims independently. A lint result is advisory.

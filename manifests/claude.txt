@@ -118,22 +118,17 @@ tdd
 tech-spec
 test-strategy
 threat-modeling
-ui-design-system-search
-ui-reference-images
 upgrading-expo
 user-story
 user-story-mapping
 user-story-mapping-workshop
 user-story-splitting
 vp-cpo-readiness-advisor
-web-design-guidelines
 workshop-facilitation
 # Leonxlnx/taste-skill bundle
 brandkit
 design-taste-frontend
 full-output-enforcement
-image-to-code
-stitch-design-taste
 
 # UK accounting and compliance
 uk-accounting

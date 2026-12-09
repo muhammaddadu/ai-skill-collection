@@ -75,7 +75,7 @@ solution details. PRD is ready for commitment.
 | 21. Code, test-first | ▸ `tdd` + ▸ `cleanui` + ▸ `react-native-skills` | Red-green loop per story; UI follows the aesthetic direction + platform rules; RN perf rules on the theme switch (no re-render storms) | Implementation |
 | 22. Something breaks | ↩ ▸ `diagnosing-bugs` | Flaky theme flash on cold start: repro loop → root cause (async storage read after first paint) → fix at source + regression test | Diagnosis + fix |
 | 23. Conflict on merge | ↩ ▸ `resolving-merge-conflicts` | Long-lived branch meets a navigation refactor | Clean merge, checks green |
-| 24. A11y audit | ▸ `web-design-guidelines` | Contrast ratios, focus states, reduced-motion on the theme transition | Audit findings fixed |
+| 24. A11y audit | ▸ `cleanui` accessibility audit | Contrast ratios, focus states, reduced-motion on the theme transition | Audit findings fixed |
 | 25. Rollout plan | ▸ `progressive-delivery` | Flag `rel_dark_mode` (owner + TTL set at creation), dark deploy, dogfood cohort, ramp 1→5→25→50→100% with abort criteria, kill switch | `docs/specs/rollouts/dark-mode.md` |
 | 25b. Health defined | ▸ `slo-design` | SLIs for app-start latency and settings-save success; burn-rate alerts; a runbook per page — all live before launch | SLO spec + runbooks |
 | 26. Go/no-go | ▸ `release-readiness` | Scored review: quality gates, rollback, observability (dashboards BEFORE launch), comms; hard gates checked | RELEASE-READINESS.md — **GO** |
@@ -107,7 +107,7 @@ lands in a slow query), `api-design` review mode (contract drift),
 
 1. **Exploration** — `product-brief` (+ `problem-statement`, `prioritization-advisor`) → ✋ Sign-Off 1
 2. **Discovery** — `prd-development` × (`design-signal` 30/60 ∥ `eng-feasibility-spike` → `adr` → `tech-spec` (+ `threat-modeling`, `api-design`)) → ✋ Sign-Off 2
-3. **Delivery** — `pi-planning` → stories (`epic-breakdown-advisor`, `user-story`) → `test-strategy` → build (`tdd`, `cleanui`, stack skills, `e2e-automation`) → `web-design-guidelines` → `slo-design` → `progressive-delivery` → `release-readiness` → ship → flag cleanup
+3. **Delivery** — `pi-planning` → stories (`epic-breakdown-advisor`, `user-story`) → `test-strategy` → build (`tdd`, `cleanui`, stack skills, `e2e-automation`) → `cleanui` accessibility audit → `slo-design` → `progressive-delivery` → `release-readiness` → ship → flag cleanup
 4. **Iterate** — `learn-iterate` → decisions → back to `product-brief`
 
 Skipping a step doesn't save time — it just pushes the rework later.

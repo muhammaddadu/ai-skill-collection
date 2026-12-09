@@ -1,6 +1,6 @@
 ---
 name: building-native-ui
-description: "Build working native screens, navigation, tabs, sheets and DOM-backed views in Expo Router. Use for Expo implementation. Use expo-native-platform-ui for @expo/ui component APIs and ui-reference-images for mobile mockups."
+description: "Build working native screens, navigation, tabs, sheets and DOM-backed views in Expo Router. Use for Expo implementation. Use expo-native-platform-ui for @expo/ui component APIs and cleanui for mobile mockups."
 metadata:
   version: "1.0.1"
 license: MIT

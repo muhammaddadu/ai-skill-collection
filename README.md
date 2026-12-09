@@ -25,7 +25,7 @@ questions and routine edits keep their direct path. The rule is a model instruct
 not an enforcement mechanism; project settings or explicit user requests may override it.
 
 The same managed block routes substantial visual work to the shared visual-refinement
-reference owned by `cleanui`. Frontend, image-to-code, and brand review workflows
+reference owned by `cleanui`. Frontend, reference implementation, and brand review workflows
 reuse its evidence, bounded iteration, and subtraction procedure. Domain rubrics
 and human checkpoints remain in their original skills. An optional external-seed
 technique in `divergent-ideation` helps vary stalled visual exploration without
@@ -91,16 +91,12 @@ repeating intake. Common overlaps are resolved as follows:
 | Backlog and release slices | `user-story-mapping` | `user-story-mapping-workshop` facilitates planning |
 | Build, redesign or visually review a functional page (admin, forms, analytics, settings) | `cleanui` | Start with the task, its data and recovery states |
 | Build or restyle a marketing site, campaign or portfolio | `design-taste-frontend` | Includes editorial, tactile, industrial and cinematic treatments |
-| Generate web or mobile screen images | `ui-reference-images` | Choose web sections or native flows inside the skill |
-| Implement an approved screenshot or prototype | `image-to-code` | Compare a working screen against its visual target |
-| Audit web UI source for accessibility and interaction defects | `web-design-guidelines` | Visual critique stays with the relevant design workflow |
-| Find palettes, font pairings or chart options | `ui-design-system-search` | `stitch-design-taste` documents an existing system as `DESIGN.md` |
 | Build an Expo screen or route | `building-native-ui` | `expo-native-platform-ui` handles SDK-specific native views |
 | Complete identity journey | `brand-creation-studio` | `brandkit` produces a single overview board; `ads-dna` extracts an existing identity |
 | Ordinary images in Codex | Built-in `imagegen` | `gpt-image` supports requested CLI/API execution or prompt-gallery consultation |
 | Paid-account health review | `ads-audit` | `ads` routes broad requests; channel skills handle one platform |
 
-Choose by the requested surface and deliverable. A SaaS homepage routes to marketing, its billing settings to product UI, and a request to turn an approved billing mockup into code to `image-to-code`. A mixed journey can use both design workflows on their respective pages. The [UI review](SKILL_REVIEW.md#ui-portfolio-review--2026-12-09) records the upstream research, preserved lessons and migration. On upgrade the installer removes obsolete symlinks it created for the [former names](retired/ui-skills.tsv). Independent project-local copies have their own lifecycle.
+Choose by surface. A SaaS homepage goes to marketing and its billing settings to product UI. Both entry points include procedures for image mockups, reference implementation, accessibility audits, catalog search and DESIGN.md extraction. Use `cleanui` for a standalone audit or lookup without a named surface. See the [upstream comparisons and migration](SKILL_REVIEW.md#upstream-upgrades-and-two-entry-points).
 
 Interactive skills read `workshop-facilitation` for the shared interaction
 protocol and keep their own domain questions. Keep optional examples and mode

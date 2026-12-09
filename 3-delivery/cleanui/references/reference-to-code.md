@@ -1,8 +1,3 @@
----
-name: image-to-code
-description: "Turn a supplied screenshot, approved mockup or visual prototype into working responsive frontend code. Also use when explicitly asked to generate references first and then implement them. Match the rendered result to the target."
----
-
 # Implement a visual reference
 
 ## Purpose and outputs
@@ -17,7 +12,7 @@ references in a project-owned asset directory; follow existing conventions.
 
 ## Shared art direction
 
-When generating missing references, read `ui-reference-images` for the appropriate web or native image-design phase. It is the source for
+When generating missing references, read the [mockup workflow](mockups.md) for the appropriate web or native image-design phase. It is the source for
 hero composition, section rhythm, palette, typography, media direction, visual
 variation, and image-quality checks. Do not invent a second aesthetic rule set
 here or layer conflicting frontend presets over the chosen direction.
@@ -46,7 +41,7 @@ a new visual concept.
 
 ## 2. Extract the design
 
-Read [design extraction](references/design-extraction.md) before translating
+Read [design extraction](design-extraction.md) before translating
 images into code. Record per-section findings and unresolved details, with
 references to the actual images.
 
@@ -82,7 +77,7 @@ detail or prove that invented text and spacing were in the original.
 
 ## 4. Compare the built result
 
-Use the shared [visual refinement protocol](../cleanui/references/visual-refinement.md)
+Use the shared [visual refinement protocol](visual-refinement.md)
 for rendered review, bounded fixes, subtraction, and verification. Compare each
 implemented section with its selected reference at representative desktop,
 small-laptop, and mobile sizes. Here the selected reference and extracted design

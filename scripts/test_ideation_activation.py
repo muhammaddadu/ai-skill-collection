@@ -115,9 +115,7 @@ class ActivationTests(unittest.TestCase):
             self.assertIn(resource.as_posix().encode(), updated)
         delivery = visual.parents[2]
         self.assertIn(delivery.as_posix().encode(), updated)
-        for name in ("cleanui", "design-taste-frontend", "image-to-code",
-                     "ui-reference-images", "web-design-guidelines",
-                     "ui-design-system-search", "stitch-design-taste"):
+        for name in ("cleanui", "design-taste-frontend"):
             self.assertIn(name.encode(), updated)
             self.assertTrue((delivery / name / "SKILL.md").is_file())
         self.run_setup()

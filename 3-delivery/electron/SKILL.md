@@ -21,7 +21,7 @@ Produce a correct, secure, well-structured Electron app. This skill encodes the 
 - Fixing the macOS app/menu name showing as "Electron", or window titles.
 - Packaging/distribution (`electron-builder` or Forge), icons, code signing, `productName`.
 
-Do **not** use for: general web React UI/styling (`cleanui`), design-system lookups (`ui-design-system-search`), or Expo / React Native (those have their own skills).
+Do **not** use for: general web React UI/styling (`cleanui`), design-system lookups (the catalog in `cleanui`), or Expo / React Native (those have their own skills).
 
 ## The architecture (one rule)
 

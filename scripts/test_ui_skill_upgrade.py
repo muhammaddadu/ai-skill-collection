@@ -1,6 +1,7 @@
 """Exercise the previous installer's links and a rerun in an isolated home."""
 from pathlib import Path
 import os
+import re
 import subprocess
 import tempfile
 import unittest
@@ -44,6 +45,18 @@ class UIUpgradeTest(unittest.TestCase):
                         self.assertTrue(current.is_symlink())
                         self.assertTrue((current / "SKILL.md").samefile(
                             REPO / "3-delivery" / replacement / "SKILL.md"))
+                    # Both hosts must reach the same five specialist procedures
+                    # through the flat installation, including cross-skill links.
+                    product_refs = root / "cleanui" / "references"
+                    for name in ("cleanui", "design-taste-frontend"):
+                        host = root / name
+                        entry = (host / "SKILL.md").read_text()
+                        targets = re.findall(r"\]\(([^)]+)\)", entry)
+                        for procedure in ("mockups", "reference-to-code", "catalog",
+                                          "document-system", "accessibility-audit"):
+                            found = [host / t for t in targets if t.endswith("/" + procedure + ".md")]
+                            self.assertEqual(len(found), 1, (name, procedure))
+                            self.assertTrue(found[0].samefile(product_refs / (procedure + ".md")))
                 self.assertEqual(custom_link.readlink(), external)
                 self.assertEqual((custom_dir / "personal.md").read_text(), "keep")
 
