@@ -119,6 +119,7 @@ tech-spec
 test-strategy
 threat-modeling
 ui-design-system-search
+ui-reference-images
 upgrading-expo
 user-story
 user-story-mapping
@@ -130,16 +131,8 @@ workshop-facilitation
 # Leonxlnx/taste-skill bundle
 brandkit
 design-taste-frontend
-design-taste-frontend-v1
 full-output-enforcement
-gpt-taste
-high-end-visual-design
 image-to-code
-imagegen-frontend-mobile
-imagegen-frontend-web
-industrial-brutalist-ui
-minimalist-ui
-redesign-existing-projects
 stitch-design-taste
 
 # UK accounting and compliance

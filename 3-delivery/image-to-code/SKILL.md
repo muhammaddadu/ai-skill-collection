@@ -1,15 +1,15 @@
 ---
 name: image-to-code
-description: Generate or use website reference images, extract their design system, and implement a matching frontend. Use when the deliverable includes working code; use `imagegen-frontend-web` for reference images only.
+description: "Turn a supplied screenshot, approved mockup or visual prototype into working responsive frontend code. Also use when explicitly asked to generate references first and then implement them. Match the rendered result to the target."
 ---
 
-# Image-to-code website workflow
+# Implement a visual reference
 
 ## Purpose and outputs
 
-Turn section reference images into a working website with faithful layout,
+Turn screen or section references into a working interface with faithful layout,
 typography, spacing, imagery, and component behavior. Use for marketing pages,
-portfolios, editorial sites, and visual redesigns.
+portfolios, editorial sites and product screens with an explicit visual target.
 
 Deliver reference images, a concise extraction record, working frontend files,
 and evidence of visual verification in the user's project. Keep generated
@@ -17,13 +17,12 @@ references in a project-owned asset directory; follow existing conventions.
 
 ## Shared art direction
 
-Read `imagegen-frontend-web` for the image-design phase. It is the source for
+When generating missing references, read `ui-reference-images` for the appropriate web or native image-design phase. It is the source for
 hero composition, section rhythm, palette, typography, media direction, visual
 variation, and image-quality checks. Do not invent a second aesthetic rule set
 here or layer conflicting frontend presets over the chosen direction.
 
-Its image-only response instructions govern that phase, not the final output
-of this workflow: continue through implementation and verification.
+Continue from the reference imagery through implementation and verification.
 
 User-supplied designs, copy, branding, and requested scope take precedence.
 When a precise reference or design system already exists, use it rather than
@@ -36,7 +35,7 @@ a new visual concept.
 - Identify the requested sections and primary user action.
 - Generate references first when visual exploration is needed and a generator
   is available. In Codex, use built-in `imagegen` and its current tool guidance.
-- Prefer one large horizontal reference per section so text, spacing, buttons,
+- For a native flow keep each screen at its intended device proportions. For websites prefer one large horizontal reference per section so text, spacing, buttons,
   and layout proportions remain readable. Keep section order, palette, type
   character, CTA family, radius logic, and image treatment consistent.
 - For a scoped hero, produce a hero reference; for an eight-section build,
@@ -64,7 +63,7 @@ detail or prove that invented text and spacing were in the original.
 
 - Preserve section order, composition, whitespace rhythm, text/image balance,
   type hierarchy, palette roles, component families, and media proportions.
-- Use semantic HTML and real text, controls, and components. Do not deliver the
+- Use semantic HTML or native components with real text and accessible controls. Do not deliver the
   reference screenshot as the website.
 - Reuse the project's stack and design tokens; translate the observed design
   into responsive layout rules rather than fixed desktop coordinates.

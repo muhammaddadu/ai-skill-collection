@@ -1,48 +1,12 @@
 ---
 name: web-design-guidelines
-description: "Audit UI code against Web Interface Guidelines compliance rules — ARIA, focus, touch targets, keyboard nav, reduced motion, semantic HTML. Use when asked to review UI, check accessibility, or audit design/UX. Do NOT use for aesthetics or building UI (`cleanui`) or palette/font lookup (`ui-design-system-search`)."
-type: component
-domain: 3-delivery
+description: "Audit web UI source code against Vercel Web Interface Guidelines. Use for accessibility reviews of forms, semantic HTML, keyboard navigation, focus, touch targets and reduced motion. Deliver findings by file and line."
 ---
 
-# Web Interface Guidelines
+# Web interface audit
 
-Review files for compliance with Web Interface Guidelines.
+Deliver prioritized findings with file and line, user impact and the smallest correction. Use the files requested or the relevant changed UI files. Identify the reviewed scope, guideline revision when available, and any unverified behavior.
 
-> **Network dependency:** this skill fetches the latest guidelines from a remote
-> URL (below) at review time — it needs outbound network access. If the fetch
-> fails, say so and stop; do not audit against remembered rules.
+Fetch the current [Vercel guidelines](https://raw.githubusercontent.com/vercel-labs/web-interface-guidelines/main/command.md) and apply the relevant rules to the actual code. If the fetch fails, report the missing guideline coverage. Independently verifiable local defects can still be reported as such.
 
-## Outputs
-
-**Artifact:** UI compliance audit — accessibility/UX findings for the reviewed files
-**Format:** terse `file:line` findings, as specified by the fetched guidelines
-**Location:** the conversation (or the review/PR comment it feeds)
-**Audience:** developers and reviewers of the audited UI code
-
-## How It Works
-
-1. Fetch the latest guidelines from the source URL below
-2. Read the specified files (or prompt user for files/pattern)
-3. Check against all rules in the fetched guidelines
-4. Output findings in the terse `file:line` format
-
-## Guidelines Source
-
-Fetch fresh guidelines before each review:
-
-```
-https://raw.githubusercontent.com/vercel-labs/web-interface-guidelines/main/command.md
-```
-
-Use WebFetch to retrieve the latest rules. The fetched content contains all the rules and output format instructions.
-
-## Usage
-
-When a user provides a file or pattern argument:
-1. Fetch guidelines from the source URL above
-2. Read the specified files
-3. Apply all rules from the fetched guidelines
-4. Output findings using the format specified in the guidelines
-
-If no files specified, ask the user which files to review.
+Reproduce interaction findings in the real route where feasible. Check labels, focus order and return, error recovery, touch targets, contrast, reduced motion and content overflow where relevant. For mobile keyboards, nested dialogs, embedded previews or print, consult the matching [project lessons](../cleanui/references/project-lessons.md). Distinguish source findings from browser or assistive-technology observations. State outstanding checks before claiming compliance.

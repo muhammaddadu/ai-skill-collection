@@ -1,21 +1,23 @@
 ---
 name: expo-native-platform-ui
-description: "Use native platform views in Expo apps via @expo/ui — SwiftUI views and modifiers on iOS (`@expo/ui/swift-ui`) and Jetpack Compose views and modifiers on Android (`@expo/ui/jetpack-compose`). Use when rendering true native platform UI (Host, VStack, Column, LazyColumn, native modifiers) from React in an Expo app."
+description: "Implement Expo controls backed by native platform views with @expo/ui. Use for Host, sheets, pickers, SwiftUI or Compose components. Use building-native-ui for Expo Router screens and navigation."
 ---
 
 # Expo Native Platform UI (@expo/ui)
 
 The `@expo/ui` package lets you render true native platform views — SwiftUI on iOS, Jetpack Compose on Android — directly from your Expo app. Pick the section for the platform you're targeting.
 
-> The instructions in this skill apply to SDK 55 only. For other SDK versions, refer to the Expo UI docs for that version for the most accurate information.
+Check the target project's Expo SDK, installed package and build client before choosing imports. SDK 56 introduced a shared component layer through `@expo/ui`; SDK 55 projects use the platform-specific exports. Wrap the native tree in its appropriate `Host`. A short settings group and a large virtualized results list have different rendering costs. Use the installed SDK's docs and type declarations to choose controls and verify both target platforms. [Expo UI guidance](https://github.com/expo/skills/tree/d7589dd9875ad491421babcd1cc530a330cee9d4/plugins/expo/skills/expo-ui).
 
-## Installation (both platforms)
+## Installation and SDK 55 examples
+
+Use the project's package manager and SDK-compatible installer when the package is needed.
 
 ```bash
 npx expo install @expo/ui
 ```
 
-A native rebuild is required after installation (`npx expo run:ios` / `npx expo run:android`).
+Use Expo Go if the chosen native module and SDK are supported. Otherwise build the project's development client. The examples below describe the SDK 55 platform-specific APIs.
 
 ## iOS — SwiftUI (`@expo/ui/swift-ui`)
 

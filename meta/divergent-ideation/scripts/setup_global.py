@@ -12,7 +12,8 @@ END = "<!-- skills:divergent-ideation:end -->"
 
 
 def rule(skill):
-    visual_review = skill.parents[2] / "3-delivery/cleanui/references/visual-refinement.md"
+    delivery = skill.parents[2] / "3-delivery"
+    visual_review = delivery / "cleanui/references/visual-refinement.md"
     if not visual_review.is_file():
         raise ValueError(f"Shared visual-review guidance missing: {visual_review}")
     return (
@@ -31,8 +32,16 @@ def rule(skill):
         "\n## Substantial visual work\n\n"
         "Establish the intended experience, explore distinct directions when needed, "
         "inspect the rendered result, refine against concrete references, and remove "
-        "unnecessary elements. Use the relevant design skill and scale the process to "
-        "the task; preserve existing design systems and accessibility. "
+        "unnecessary elements. Choose by deliverable. For working UI use cleanui for "
+        "functional pages (admin, forms, dashboards) and design-taste-frontend for "
+        "marketing sites and portfolios. Use image-to-code for implementing an "
+        "approved visual target, ui-reference-images for mockup images alone and "
+        "web-design-guidelines for a web accessibility code audit. A cinematic portfolio "
+        "build belongs to marketing. A palette, font or chart lookup belongs to "
+        "ui-design-system-search. Extracting an existing system into DESIGN.md belongs "
+        "to stitch-design-taste. "
+        f"Read the selected SKILL.md in its named directory under {delivery.as_posix()}. "
+        "Preserve existing design systems and accessibility. "
         f"Read the shared review procedure at {visual_review.as_posix()} for substantial "
         "visual creation or redesign. Keep critique grounded in visible evidence, "
         "use bounded iteration, and verify working behavior separately from appearance.\n"

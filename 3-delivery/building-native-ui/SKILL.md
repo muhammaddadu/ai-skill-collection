@@ -1,7 +1,8 @@
 ---
 name: building-native-ui
-description: Complete guide for building beautiful apps with Expo Router. Covers fundamentals, styling, components, navigation, animations, patterns, and native tabs. Also covers DOM components ('use dom' directive / webview for running web code in a native app, migrating web code incrementally).
-version: 1.0.1
+description: "Build working native screens, navigation, tabs, sheets and DOM-backed views in Expo Router. Use for Expo implementation. Use expo-native-platform-ui for @expo/ui component APIs and ui-reference-images for mobile mockups."
+metadata:
+  version: "1.0.1"
 license: MIT
 ---
 

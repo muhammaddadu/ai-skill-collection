@@ -113,6 +113,13 @@ class ActivationTests(unittest.TestCase):
         for resource in (skill, visual):
             self.assertTrue(resource.is_file())
             self.assertIn(resource.as_posix().encode(), updated)
+        delivery = visual.parents[2]
+        self.assertIn(delivery.as_posix().encode(), updated)
+        for name in ("cleanui", "design-taste-frontend", "image-to-code",
+                     "ui-reference-images", "web-design-guidelines",
+                     "ui-design-system-search", "stitch-design-taste"):
+            self.assertIn(name.encode(), updated)
+            self.assertTrue((delivery / name / "SKILL.md").is_file())
         self.run_setup()
         self.assertEqual(path.read_bytes(), updated)
         self.run_setup(remove=True)

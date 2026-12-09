@@ -74,6 +74,8 @@ effect is optional unless the brief requires it; it is not proof of good UX.
 
 ## Completion and reusable learning
 
+For responsive forms, data, brand assets, embedded views and print, use the relevant [project checks](project-lessons.md). Compare the approved reference and implementation with matching data and state.
+
 Verify representative desktop/mobile states, fonts, crops, contrast, overflow,
 focus, and relevant interactions using appropriate tools. Resolve blocking defects
 or report concrete limits. Keep a compact record in the project's existing design

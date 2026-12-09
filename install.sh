@@ -44,6 +44,17 @@ link_skills() { # manifest, target-root
     ln -sfn "$src" "$dest"
     n=$((n + 1))
   done <"$manifest"
+  # The old installer created absolute symlinks. Remove only links it owned
+  # for these retired names, including dangling ones left by a git pull.
+  local old replacement dest
+  while read -r old replacement; do
+    case "$old" in ""|\#*) continue ;; esac
+    dest="$target/$old"
+    if [ -L "$dest" ] && [ "$(readlink "$dest")" = "$REPO/3-delivery/$old" ] && [ ! -e "$REPO/3-delivery/$old" ]; then
+      unlink "$dest"
+      echo "  retired: $old (use $replacement)"
+    fi
+  done <"$REPO/retired/ui-skills.tsv"
   echo "$target: $n skills linked"
 }
 
