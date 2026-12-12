@@ -21,3 +21,11 @@ For the folded portrait phone, model its width, height, case, rear features and 
 ## Carry the right revision to the printer
 
 The X2D project used a textured PEI plate, standard 0.4 mm nozzles, 0.16 mm layers, six walls, 45% gyroid and tree supports from the plate. The slicer estimated 4 h 24 min and about 94 g with supports. PLA was for a temporary fit check. A parked cabin can heat up even in winter. Check the chosen filament’s temperature and creep data before longer use, then re-slice and reassess dimensions if material changes.
+
+## Incident • possible shift or collapse
+
+A camera alert showed a rough edge on the frame. The exact file used on the printer, failure height and cause were unconfirmed. The original local slice had tree supports and no brim. Its narrow end had little contact area. In the preview, the first bridge at Z = 25 mm was at the wide end, the rim finished around 26 mm and the first support interface began at 104.84 mm. A support trunk could still detach lower down. Check the location and height of the earliest defect before blaming the interface.
+
+The **unprinted retry profile** kept the same model and placement. It used an 8 mm inner and outer brim with a 0.05 mm gap, 25 mm/s first-layer walls and 40 mm/s first-layer infill. Strong trees used 3 mm branches, two walls, a 45° threshold and 80 mm/s support speed. The re-slice showed a first-layer brim and support interface starting near 96.88 mm. It estimated 4 h 34 min and 96.5 g. These were project-specific choices. Changing several settings together prevents attributing a successful retry to any one of them.
+
+Follow [the failure checklist](failed-print.md) to confirm the plate contact, support condition and operator’s actual profile. Check the finished rails after brim removal before assessing flush fit.

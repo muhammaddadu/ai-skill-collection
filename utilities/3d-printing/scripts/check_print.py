@@ -25,7 +25,11 @@ def project_settings(path):
     keys = ("printer_model", "nozzle_diameter", "filament_type", "curr_bed_type",
             "layer_height", "wall_loops", "sparse_infill_density",
             "sparse_infill_pattern", "enable_support", "support_type",
-            "support_on_build_plate_only")
+            "support_on_build_plate_only", "support_style", "support_threshold_angle",
+            "tree_support_branch_diameter", "tree_support_wall_count",
+            "support_top_z_distance", "support_interface_top_layers",
+            "brim_type", "brim_width", "brim_object_gap", "initial_layer_speed",
+            "initial_layer_infill_speed", "support_speed", "support_interface_speed")
     return {key: config.get(key) for key in keys}
 
 

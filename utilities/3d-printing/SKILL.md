@@ -1,11 +1,13 @@
 ---
 name: 3d-printing
-description: Design, adapt and check physical parts for 3D printing. Use for fit and clearance, parametric CAD, printable STL or STEP exports, filament and orientation choices, slicer projects, Bambu Handy handoff or MakerWorld drafts. Use an image skill alone for picture-only mockups.
+description: Design, check and troubleshoot 3D prints. Use for fitted parts, parametric CAD, STL or STEP exports, material and orientation choices, slicer projects, failed prints, lifting, layer shifts, broken supports, Bambu Handy handoff or MakerWorld drafts. Use an image skill alone for picture-only mockups.
 ---
 
 # 3D printing
 
 Deliver the requested part or change at the stage the user needs. For an existing file or a mobile handoff, start there. Preserve the approved geometry unless the task requires a redesign.
+
+For a paused job, failed FDM print or retry, start with [Diagnose a failed print](references/failed-print.md). Give the immediate action first. Check the printer maker’s guidance and compare the first visible defect with the actual slice before prescribing a fix.
 
 ## Establish the fit
 
@@ -33,6 +35,7 @@ uv run scripts/check_print.py part.stl --bambu project.3mf
 
 - Exit 0 means the reported STL checks passed, 1 means a geometry check failed and 2 means an input could not be checked. The optional 3MF report reads global settings only. Inspect self-intersections, clearances, enclosed cavities and disconnected shells separately.
 - Reopen the project in the intended slicer to verify the actual model, plate transforms, overrides and supports. Inspect representative layers and warnings. Fix failures at source and regenerate affected exports.
+- For long frames, narrow rails or tall supports, inspect the first layer from above. Check the smallest contact patches and each support foot. Follow the load up to the supported surface. If a brim is needed, verify its generated coverage, removal access and clearance from nearby parts.
 - Report exactly what passed. Distinguish CAD checks, a successful slice, an actual print and an installed fit. Label time and filament estimates with the slicer profile. Never use a visualisation as evidence of a physical print.
 
 ## Hand over the result
