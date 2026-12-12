@@ -72,6 +72,7 @@ learn-iterate
 mcp-builder
 native-data-fetching
 nestjs-best-practices
+nrm-study
 opportunity-solution-tree
 organic-growth-advisor
 outlook
@@ -107,6 +108,7 @@ screenshot
 sentry-cli
 skill-authoring-workflow
 slo-design
+source-deep-review
 stakeholder-engagement-advisor
 stakeholder-identification
 stakeholder-mapping
