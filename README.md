@@ -86,7 +86,7 @@ Exploration -> Sign-Off -> Discovery -> Sign-Off -> Delivery -> Learn & Iterate.
 | `4-iteration/` | Learn & Iterate + operate | learn-iterate, SaaS/finance metrics, business health, pricing, nrm-study, incident-postmortem, sentry-cli, eol-message |
 | `growth/` | (pack, off-blueprint) | `ads-*` marketing pack, acquisition/organic growth |
 | `career/` | (pack, off-blueprint) | PM career coaching |
-| `utilities/` | (pack) | outlook, pdf, ffmpeg, screenshot, gpt-image, humanizer, comic-sketch-story, source-deep-review |
+| `utilities/` | (pack) | 3d-printing, outlook, pdf, ffmpeg, screenshot, gpt-image, humanizer, comic-sketch-story, source-deep-review |
 | `meta/` | (pack) | find-skills, skill authoring, workshop-facilitation protocol |
 | `commands/` | — | slash-command .md files (linked into both tools) |
 | `retired/` | — | history only; never linked |
@@ -107,6 +107,7 @@ repeating intake. Common overlaps are resolved as follows:
 | Build or restyle a marketing site, campaign or portfolio | `design-taste-frontend` | Includes editorial, tactile, industrial and cinematic treatments |
 | Build an Expo screen or route | `building-native-ui` | `expo-native-platform-ui` handles SDK-specific native views |
 | Complete identity journey | `brand-creation-studio` | `brandkit` produces a single overview board; `ads-create` extracts an existing identity |
+| Design or prepare a physical part for 3D printing | `3d-printing` | Includes STL checks, slicer handoff and a worked Golf R mount |
 | Ordinary images in Codex | Built-in `imagegen` | `gpt-image` supports requested CLI/API execution or prompt-gallery consultation |
 | Split one epic or story | `user-story-splitting` | Includes guided INVEST and pattern selection |
 | Select or design a product experiment | `pol-probe` | Includes the method selection guide |

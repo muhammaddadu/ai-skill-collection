@@ -1,0 +1,4 @@
+interface:
+  display_name: "3D Printing"
+  short_description: "Design, check and package parts for 3D printing"
+  default_prompt: "Use $3d-printing to turn my measurements and photos into a printable part and verify the files for my printer."
