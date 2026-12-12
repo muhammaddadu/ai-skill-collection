@@ -18,7 +18,7 @@ import argparse
 import sys
 import io
 from core import CSV_CONFIG, AVAILABLE_STACKS, MAX_RESULTS, search, search_stack
-from design_system import generate_design_system, persist_design_system
+from design_system import generate_design_system
 
 # Force UTF-8 for stdout/stderr to handle emojis on Windows (cp1252 default)
 if sys.stdout.encoding and sys.stdout.encoding.lower() != 'utf-8':
@@ -27,7 +27,7 @@ if sys.stderr.encoding and sys.stderr.encoding.lower() != 'utf-8':
     sys.stderr = io.TextIOWrapper(sys.stderr.buffer, encoding='utf-8')
 
 
-def format_output(result):
+def format_output(result, full=False):
     """Format results for Claude consumption (token-optimized)"""
     if "error" in result:
         return f"Error: {result['error']}"
@@ -45,7 +45,7 @@ def format_output(result):
         output.append(f"### Result {i}")
         for key, value in row.items():
             value_str = str(value)
-            if len(value_str) > 300:
+            if not full and len(value_str) > 300:
                 value_str = value_str[:300] + "..."
             output.append(f"- **{key}:** {value_str}")
         output.append("")
@@ -58,8 +58,9 @@ if __name__ == "__main__":
     parser.add_argument("query", help="Search query")
     parser.add_argument("--domain", "-d", choices=list(CSV_CONFIG.keys()), help="Search domain")
     parser.add_argument("--stack", "-s", choices=AVAILABLE_STACKS, help="Stack-specific search (html-tailwind, react, nextjs)")
-    parser.add_argument("--max-results", "-n", type=int, default=MAX_RESULTS, help="Max results (default: 3)")
+    parser.add_argument("--max-results", "-n", type=int, default=None, help="Max results (default: 3)")
     parser.add_argument("--json", action="store_true", help="Output as JSON")
+    parser.add_argument("--full", action="store_true", help="Show complete text fields")
     # Design system generation
     parser.add_argument("--design-system", "-ds", action="store_true", help="Generate complete design system recommendation")
     parser.add_argument("--project-name", "-p", type=str, default=None, help="Project name for design system output")
@@ -71,18 +72,30 @@ if __name__ == "__main__":
 
     args = parser.parse_args()
 
+    if args.max_results is not None and args.max_results < 1:
+        parser.error("--max-results must be positive")
+    if args.design_system:
+        for flag, value in (("--max-results", args.max_results), ("--full", args.full),
+                            ("--stack", args.stack), ("--domain", args.domain), ("--json", args.json)):
+            if value:
+                print(f"note: {flag} is ignored in --design-system mode", file=sys.stderr)
+    elif args.stack and args.domain:
+        parser.error("choose either --stack or --domain")
+    if args.max_results is None:
+        args.max_results = MAX_RESULTS
+
     # Design system takes priority
     if args.design_system:
         result = generate_design_system(
-            args.query, 
-            args.project_name, 
+            args.query,
+            args.project_name,
             args.format,
             persist=args.persist,
             page=args.page,
             output_dir=args.output_dir
         )
         print(result)
-        
+
         # Print persistence confirmation
         if args.persist:
             project_slug = args.project_name.lower().replace(' ', '-') if args.project_name else "default"
@@ -103,7 +116,7 @@ if __name__ == "__main__":
             import json
             print(json.dumps(result, indent=2, ensure_ascii=False))
         else:
-            print(format_output(result))
+            print(format_output(result, args.full))
     # Domain search
     else:
         result = search(args.query, args.domain, args.max_results)
@@ -111,4 +124,4 @@ if __name__ == "__main__":
             import json
             print(json.dumps(result, indent=2, ensure_ascii=False))
         else:
-            print(format_output(result))
+            print(format_output(result, args.full))

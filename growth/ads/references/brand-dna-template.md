@@ -1,7 +1,7 @@
 # Brand DNA Template
 
 <!-- Updated: 2026-03-12 -->
-<!-- Used by: ads-dna (extraction), ads-create (consumption), ads-generate (style injection) -->
+<!-- Used by: /ads dna (extraction), ads-create (consumption), /ads generate (style injection) -->
 
 ## Purpose
 
@@ -128,7 +128,7 @@ Used by `copy-writer` agent for tone calibration. Not injected into image prompt
 - `secondary`: Additional pages (pricing, about, product). Supplemental context.
 - **If field absent**: `visual-designer` falls back to text-only generation (`gemini-2.5-flash-image`).
 - **If field present but file missing on disk**: `visual-designer` logs a warning and falls back gracefully.
-- Set by `ads-dna` Step 2b. Omitted entirely if screenshot capture failed or `--quick` was used.
+- Set by `/ads dna` Step 2b. Omitted entirely if screenshot capture failed or `--quick` was used.
 
 ---
 

@@ -1,9 +1,10 @@
 ---
 name: opportunity-solution-tree
 description: Build an Opportunity Solution Tree from outcomes to opportunities, solutions, and tests. Use when a stakeholder request needs problem framing before you decide what to build.
-intent: >-
-  Guide product managers through creating an Opportunity Solution Tree (OST) by extracting target outcomes from stakeholder requests, generating opportunity options (problems to solve), mapping potential solutions, and selecting the best proof-of-concept (POC) based on feasibility, impact, and market fit. Use this to move from vague product requests to structured discovery, ensuring teams solve the right problems before jumping to solutions—avoiding "feature factory" syndrome and premature convergence on ideas.
-type: interactive
+metadata:
+  intent: >-
+    Guide product managers through creating an Opportunity Solution Tree (OST) by extracting target outcomes from stakeholder requests, generating opportunity options (problems to solve), mapping potential solutions, and selecting the best proof-of-concept (POC) based on feasibility, impact, and market fit. Use this to move from vague product requests to structured discovery, ensuring teams solve the right problems before jumping to solutions—avoiding "feature factory" syndrome and premature convergence on ideas.
+  type: interactive
 ---
 
 
@@ -400,11 +401,11 @@ Mini example excerpt:
 ## References
 
 ### Related Skills
-- `skills/problem-statement/SKILL.md` — Frames opportunities as customer problems
-- `skills/jobs-to-be-done/SKILL.md` — Helps identify opportunities from JTBD research
-- `skills/epic-hypothesis/SKILL.md` — Turns validated solutions into testable epics
-- `skills/user-story/SKILL.md` — Breaks experiments into deliverable stories
-- `skills/discovery-interview-prep/SKILL.md` — Validates opportunities through customer interviews
+- `problem-statement` — Frames opportunities as customer problems
+- `jobs-to-be-done` — Helps identify opportunities from JTBD research
+- `epic-hypothesis` — Turns validated solutions into testable epics
+- `user-story` — Breaks experiments into deliverable stories
+- `discovery-interview-prep` — Validates opportunities through customer interviews
 
 ### External Frameworks
 - Teresa Torres, *Continuous Discovery Habits* (2021) — Origin of Opportunity Solution Tree
@@ -418,6 +419,4 @@ Mini example excerpt:
 ---
 
 **Skill type:** Interactive
-**Suggested filename:** `opportunity-solution-tree.md`
-**Suggested placement:** `/skills/interactive/`
-**Dependencies:** Uses `skills/problem-statement/SKILL.md`, `skills/jobs-to-be-done/SKILL.md`, `skills/epic-hypothesis/SKILL.md`, `skills/user-story/SKILL.md`
+**Dependencies:** Uses `problem-statement`, `jobs-to-be-done`, `epic-hypothesis`, `user-story`

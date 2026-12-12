@@ -1,17 +1,18 @@
 ---
 name: prioritization-advisor
 description: Choose a prioritization framework based on stage, team context, and stakeholder needs. Use when deciding between RICE, ICE, value/effort, or another scoring approach.
-intent: >-
-  Guide product managers in choosing the right prioritization framework by asking adaptive questions about product stage, team context, decision-making needs, and stakeholder dynamics. Use this to avoid "framework whiplash" (switching frameworks constantly) or applying the wrong framework (e.g., using RICE for strategic bets or ICE for data-driven decisions). Outputs a recommended framework with implementation guidance tailored to your context.
-type: interactive
-best_for:
-  - "Choosing the right prioritization framework for a team or stage"
-  - "Deciding between RICE, ICE, value/effort, and similar models"
-  - "Reducing debate about how to prioritize competing work"
-scenarios:
-  - "Which prioritization framework should my startup use right now?"
-  - "Help me choose between RICE and value/effort for roadmap planning"
-  - "We keep arguing about prioritization. Recommend a framework."
+metadata:
+  intent: >-
+    Guide product managers in choosing the right prioritization framework by asking adaptive questions about product stage, team context, decision-making needs, and stakeholder dynamics. Use this to avoid "framework whiplash" (switching frameworks constantly) or applying the wrong framework (e.g., using RICE for strategic bets or ICE for data-driven decisions). Outputs a recommended framework with implementation guidance tailored to your context.
+  type: interactive
+  best_for:
+    - "Choosing the right prioritization framework for a team or stage"
+    - "Deciding between RICE, ICE, value/effort, and similar models"
+    - "Reducing debate about how to prioritize competing work"
+  scenarios:
+    - "Which prioritization framework should my startup use right now?"
+    - "Help me choose between RICE and value/effort for roadmap planning"
+    - "We keep arguing about prioritization. Recommend a framework."
 ---
 
 
@@ -429,9 +430,9 @@ After collecting responses, the agent recommends a framework:
 ## References
 
 ### Related Skills
-- `user-story.md` — Prioritized features become user stories
-- `epic-hypothesis.md` — Prioritized epics validated with experiments
-- `recommendation-canvas.md` — Business outcomes inform prioritization
+- `user-story` — Prioritized features become user stories
+- `epic-hypothesis` — Prioritized epics validated with experiments
+- `recommendation-canvas` — Business outcomes inform prioritization
 
 ### External Frameworks
 - Intercom, *RICE Prioritization* (2016) — Origin of RICE framework
@@ -445,6 +446,4 @@ After collecting responses, the agent recommends a framework:
 ---
 
 **Skill type:** Interactive
-**Suggested filename:** `prioritization-advisor.md`
-**Suggested placement:** `/skills/interactive/`
 **Dependencies:** None (standalone, but informs roadmap and backlog decisions)

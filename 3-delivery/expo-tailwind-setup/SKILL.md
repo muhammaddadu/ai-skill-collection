@@ -1,10 +1,11 @@
 ---
 name: expo-tailwind-setup
 description: Set up Tailwind CSS v4 in Expo with react-native-css and NativeWind v5 for universal styling
-version: 1.0.0
 license: MIT
-tested_date: 2026-07-06
-requires: "Tailwind CSS >= 4, < 5"
+metadata:
+  version: 1.0.0
+  tested_date: 2026-07-06
+  requires: "Tailwind CSS >= 4, < 5"
 ---
 
 # Tailwind CSS Setup for Expo with react-native-css

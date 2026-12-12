@@ -1,18 +1,19 @@
 ---
 name: context-engineering-advisor
 description: Diagnose context stuffing vs. context engineering. Use when an AI workflow feels bloated, brittle, or hard to steer reliably.
-intent: >-
-  Guide product managers through diagnosing whether they're doing **context stuffing** (jamming volume without intent) or **context engineering** (shaping structure for attention). Use this to identify context boundaries, fix "Context Hoarding Disorder," and implement tactical practices like bounded domains, episodic retrieval, and the Research→Plan→Reset→Implement cycle.
-type: interactive
-theme: ai-agents
-best_for:
-  - "Diagnosing context stuffing vs. context engineering in your AI workflows"
-  - "Building better memory and retrieval architecture for AI agents"
-  - "Improving AI output quality through structured context design"
-scenarios:
-  - "My AI outputs are mediocre even though I'm giving it lots of information — diagnose what's wrong"
-  - "I want to architect context properly for a multi-step AI workflow in my product team"
-estimated_time: "15-20 min"
+metadata:
+  intent: >-
+    Guide product managers through diagnosing whether they're doing **context stuffing** (jamming volume without intent) or **context engineering** (shaping structure for attention). Use this to identify context boundaries, fix "Context Hoarding Disorder," and implement tactical practices like bounded domains, episodic retrieval, and the Research→Plan→Reset→Implement cycle.
+  type: interactive
+  theme: ai-agents
+  best_for:
+    - "Diagnosing context stuffing vs. context engineering in your AI workflows"
+    - "Building better memory and retrieval architecture for AI agents"
+    - "Improving AI output quality through structured context design"
+  scenarios:
+    - "My AI outputs are mediocre even though I'm giving it lots of information — diagnose what's wrong"
+    - "I want to architect context properly for a multi-step AI workflow in my product team"
+  estimated_time: "15-20 min"
 ---
 
 ## Purpose
@@ -302,7 +303,7 @@ For three worked end-to-end diagnoses (solo PM stuffing → engineering; growth-
 - **`ai-shaped-readiness-advisor`** (Interactive) — Context Design is Competency #1 of AI-shaped work
 - **`problem-statement`** (Component) — Evidence-based framing requires context engineering
 - **`epic-hypothesis`** (Component) — Testable hypotheses depend on clear constraints (part of context)
-- **`pol-probe-advisor`** (Interactive) — Validation experiments benefit from context engineering (define what AI needs to know)
+- **`pol-probe`** (Interactive) — Validation experiments benefit from context engineering (define what AI needs to know)
 
 ### External Frameworks
 - **Dean Peters** — [*Context Stuffing Is Not Context Engineering*](https://deanpeters.substack.com/p/context-stuffing-is-not-context-engineering) (Dean Peters' Substack, 2026)

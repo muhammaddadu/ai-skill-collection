@@ -1,19 +1,20 @@
 ---
 name: altitude-horizon-framework
-description: Understand the PM-to-Director transition through altitude and horizon thinking. Use when diagnosing scope, time-horizon, or leadership-level gaps.
-intent: >-
-  Defines the two-axis mental model that distinguishes Director-level thinking from PM thinking: **Altitude** (how wide you zoom out) and **Horizon** (how far ahead you look). Use this to understand what actually changes in the transition, diagnose which transition zone is creating friction, and apply the Cascading Context Map when organizational direction is vague or absent.
-type: component
-theme: career-leadership
-best_for:
-   - "Understanding what actually changes when you move from PM to Director"
-   - "Diagnosing which transition zone is creating friction in your role"
-   - "Applying the Cascading Context Map when organizational direction is vague"
-scenarios:
-   - "I'm a senior PM trying to understand what changes when I become a Director"
-   - "I'm newly promoted to Director and something isn't clicking — help me diagnose it"
-   - "My team has no clear direction and I need to create context from a vague company strategy"
-estimated_time: "10-15 min"
+description: "Diagnose a product leader’s scope and time horizon with the altitude and horizon framework. Use director-readiness-advisor for promotion coaching."
+metadata:
+  intent: >-
+    Defines the two-axis mental model that distinguishes Director-level thinking from PM thinking: **Altitude** (how wide you zoom out) and **Horizon** (how far ahead you look). Use this to understand what actually changes in the transition, diagnose which transition zone is creating friction, and apply the Cascading Context Map when organizational direction is vague or absent.
+  type: component
+  theme: career-leadership
+  best_for:
+     - "Understanding what actually changes when you move from PM to Director"
+     - "Diagnosing which transition zone is creating friction in your role"
+     - "Applying the Cascading Context Map when organizational direction is vague"
+  scenarios:
+     - "I'm a senior PM trying to understand what changes when I become a Director"
+     - "I'm newly promoted to Director and something isn't clicking — help me diagnose it"
+     - "My team has no clear direction and I need to create context from a vague company strategy"
+  estimated_time: "10-15 min"
 ---
 
 ## Purpose
@@ -252,7 +253,7 @@ See `examples/sample.md` for a full worked scenario with a completed Cascading C
 ## References
 
 ### Related Skills
-- `skills/director-readiness-advisor/SKILL.md` — Interactive advisor that uses this framework to diagnose and coach your specific transition situation
+- `director-readiness-advisor` — Interactive advisor that uses this framework to diagnose and coach your specific transition situation
 
 ### Source Material
 - *The Product Porch*, Episode 42: [From Product Manager to Director: How to Make the Shift (Part 1)](https://the-product-porch-43ca35c0.simplecast.com/episodes/from-product-manager-to-director-how-to-make-the-shift-part-1) — Todd Blaquiere, Ryan Cantwell, Joe Ghali (January 2026)

@@ -1,28 +1,29 @@
 ---
 name: stakeholder-engagement-advisor
 description: Plan engagement for a specific stakeholder. Use when preparing an outreach, navigating resistance, or aligning a critical relationship before a key milestone.
-intent: >-
-  Guide per-stakeholder engagement planning through the Adaptive Decision Ladder:
-  three targeted questions diagnose the stakeholder's profile, power/impact quadrant,
-  and your engagement context, then deliver a tailored approach — key message framing,
-  recommended medium and cadence, what you need from them versus what they need from
-  you, and a named next action with owner and deadline. Treats both sides of the
-  relationship, not just yours.
-type: interactive
-best_for:
-  - "Preparing to engage a powerful executive sponsor whose support is critical but whose motivations are unclear"
-  - "Planning outreach to a resistant or skeptical stakeholder who could block your roadmap"
-  - "Navigating first contact with a newly identified stakeholder mid-initiative"
-  - "Designing inclusive engagement for a Q1 (high-impact, low-power) user community that needs more voice"
-  - "Aligning cross-functional engagement strategy before a high-stakes roadmap review or launch"
-scenarios:
-  - "Help me plan how to engage [stakeholder] before my roadmap review"
-  - "I have a resistant stakeholder — how do I approach them?"
-  - "I need to bring a new executive sponsor up to speed quickly"
-  - "How do I engage frontline users who've been excluded from our feedback loops?"
-  - "Help me prepare a 1:1 with someone who could block this initiative"
-sources:
-  - "MITRE Innovation Toolkit — Quickstart Stakeholder Engagement Canvas: https://itk.mitre.org/toolkit-tools/quickstart-stakeholder-engagement-canvas/"
+metadata:
+  intent: >-
+    Guide per-stakeholder engagement planning through the Adaptive Decision Ladder:
+    three targeted questions diagnose the stakeholder's profile, power/impact quadrant,
+    and your engagement context, then deliver a tailored approach — key message framing,
+    recommended medium and cadence, what you need from them versus what they need from
+    you, and a named next action with owner and deadline. Treats both sides of the
+    relationship, not just yours.
+  type: interactive
+  best_for:
+    - "Preparing to engage a powerful executive sponsor whose support is critical but whose motivations are unclear"
+    - "Planning outreach to a resistant or skeptical stakeholder who could block your roadmap"
+    - "Navigating first contact with a newly identified stakeholder mid-initiative"
+    - "Designing inclusive engagement for a Q1 (high-impact, low-power) user community that needs more voice"
+    - "Aligning cross-functional engagement strategy before a high-stakes roadmap review or launch"
+  scenarios:
+    - "Help me plan how to engage [stakeholder] before my roadmap review"
+    - "I have a resistant stakeholder — how do I approach them?"
+    - "I need to bring a new executive sponsor up to speed quickly"
+    - "How do I engage frontline users who've been excluded from our feedback loops?"
+    - "Help me prepare a 1:1 with someone who could block this initiative"
+  sources:
+    - "MITRE Innovation Toolkit — Quickstart Stakeholder Engagement Canvas: https://itk.mitre.org/toolkit-tools/quickstart-stakeholder-engagement-canvas/"
 ---
 
 # Stakeholder Engagement Advisor
@@ -199,14 +200,13 @@ After all three answers, deliver a tailored engagement plan:
 **Using the same medium for all stakeholders.** An executive who's already in back-to-back meetings doesn't need another meeting — they need a well-written pre-read. A frontline user who's never been consulted doesn't need an email — they need a face-to-face research session that signals their perspective actually matters. Match the medium to the relationship and context.
 
 ## Prerequisites
-- `stakeholder-identification` then `stakeholder-mapping` — this advisor is step three of the sequence; run it once per priority stakeholder
+- `stakeholder-mapping` (inventory and grids) — this advisor is step three of the sequence; run it once per priority stakeholder
 
 ## Next steps
-- Execute the outreach, log what you learn, and re-run `stakeholder-mapping` when the landscape shifts
+- Send outreach only when explicitly authorised, log what you learn, and re-run `stakeholder-mapping` when the landscape shifts
 
 ## References
 
-- [stakeholder-identification](../stakeholder-identification/SKILL.md) — prerequisite: build the stakeholder list before planning per-stakeholder engagement
 - [stakeholder-mapping](../stakeholder-mapping/SKILL.md) — prerequisite: prioritize stakeholders and identify Q1 voices before engagement planning
 - `discovery-interview-prep` — for engaging user stakeholders through structured research
 - `workshop-facilitation` — for facilitation-heavy engagement formats like working sessions and co-design

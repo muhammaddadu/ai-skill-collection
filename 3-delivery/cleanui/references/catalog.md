@@ -10,6 +10,6 @@ python3 scripts/search.py "sheet navigation" --stack swiftui
 python3 scripts/search.py "accessible service directory" --design-system --format markdown
 ```
 
-Use a targeted domain for a narrow question. Run `--help` for the supported domains and stacks. A complete recommendation combines product, style, color, layout and typography. Search results are candidate choices. Check actual content, contrast, platform, font availability, existing tokens and the user’s preferences before adoption.
+Use `--full` for untruncated text fields and `-n` for a positive result count in domain or stack searches. These flags do not change a design system recommendation. Use a targeted domain for a narrow question. Run `--help` for the supported domains and stacks. A complete recommendation combines product, style, color, layout and typography. Search results are candidate choices. Check actual content, contrast, platform, font availability, existing tokens and the user’s preferences before adoption.
 
 Return results in chat unless the user wants persistent project files. For a new saved proposal, pass `--design-system --persist -p "Project Name" --output-dir "<project directory>"`; `--page "dashboard"` adds a page override. Inspect existing files first. The tool writes beneath the selected directory in `design-system/<project-slug>/`, including `MASTER.md` and any page overrides.

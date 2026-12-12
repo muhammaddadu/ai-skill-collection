@@ -1,9 +1,11 @@
 ---
 name: cleanui
-description: "Design, build and improve functional product UI where people complete tasks. Use for admin tools, staff queues, dashboards, forms, onboarding, checkout, settings and editors. Also handles product mockups, screenshot implementation, standalone web accessibility audits, design catalog lookup and DESIGN.md extraction."
+description: "Build, redesign or critique functional UI for dashboards, queues, onboarding, forms, checkout, settings and editors. Improve generic AI layouts, focus and ADHD-friendly task recovery. Use for product mockups, screenshot implementation, standalone accessibility audits, design catalogue search and DESIGN.md extraction."
 ---
 
 # Product interface design
+
+Use British English for new copy unless the brief or target locale requires another variety. Preserve approved wording, proper names and exact product labels.
 
 ## When the requested output is narrower
 
@@ -16,6 +18,8 @@ Use the matching procedure within this skill. Stop when the user has the request
 | Audit web source for accessibility and interaction issues | [Review the guidelines and reproduce findings](references/accessibility-audit.md) |
 | Find palette, typography, chart or platform options | [Search the local catalog](references/catalog.md) |
 | Document an existing system as DESIGN.md | [Extract tokens and component behavior](references/document-system.md) |
+
+For a generic dashboard, cluttered form or ADHD-friendly redesign, identify the next decision and test how someone resumes after interruption. Use the [attention and anti-slop review](references/attention-and-specificity.md) for these requests.
 
 ## Build or redesign the page
 

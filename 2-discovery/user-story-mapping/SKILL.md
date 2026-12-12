@@ -1,11 +1,18 @@
 ---
 name: user-story-mapping
-description: "Create a user story map from known workflows and backlog inputs, with activities, tasks, and release slices. Use for direct map synthesis; use `user-story-mapping-workshop` to discover and agree those inputs interactively."
-intent: >-
-  Visualize the user journey by creating a hierarchical map that breaks down high-level activities into steps and tasks, organized left-to-right as a narrative flow. Use this to build shared understanding across product, design, and engineering, prioritize features based on user workflows, and identify gaps or opportunities in the user experience.
-type: component
+description: "Build a user story map with activities, tasks and release slices, directly from a backlog or in a guided story mapping workshop. Use user-story-splitting for one oversized epic."
+metadata:
+  intent: >-
+    Visualize the user journey by creating a hierarchical map that breaks down high-level activities into steps and tasks, organized left-to-right as a narrative flow. Use this to build shared understanding across product, design, and engineering, prioritize features based on user workflows, and identify gaps or opportunities in the user experience.
+  type: component
 ---
 
+
+## Choose the approach
+
+Build the map directly from known workflows. For a planning session use the [story mapping workshop](references/workshop.md) and its agenda. Check that the first slice supports one complete user outcome. Keep later enhancements and unresolved dependencies visible.
+
+Reuse decisions and evidence already supplied. For a requested workshop, read `workshop-facilitation` and ask only unresolved questions. For a one-pass result, label assumptions and surface any decision still needed.
 
 ## Purpose
 Visualize the user journey by creating a hierarchical map that breaks down high-level activities into steps and tasks, organized left-to-right as a narrative flow. Use this to build shared understanding across product, design, and engineering, prioritize features based on user workflows, and identify gaps or opportunities in the user experience.
@@ -95,7 +102,7 @@ Who are you building for?
 ---
 
 #### Persona
-Provide details about the persona within this segment (reference `skills/proto-persona/SKILL.md`).
+Provide details about the persona within this segment (reference `proto-persona`).
 
 ```markdown
 ### Persona:
@@ -108,7 +115,7 @@ Provide details about the persona within this segment (reference `skills/proto-p
 ---
 
 ### Step 2: Define the Narrative
-What is the user trying to accomplish? Frame this as a Jobs-to-be-Done statement (reference `skills/jobs-to-be-done/SKILL.md`).
+What is the user trying to accomplish? Frame this as a Jobs-to-be-Done statement (reference `jobs-to-be-done`).
 
 ```markdown
 ### Narrative:
@@ -266,7 +273,6 @@ See `examples/sample.md` for a full story map example.
 ---
 
 ## Prerequisites
-- An understood user workflow (personas, journey insight); `user-story-mapping-workshop` is the facilitated twin
 
 ## Next steps
 - `roadmap-planning` — release slices feed release sequencing
@@ -275,10 +281,10 @@ See `examples/sample.md` for a full story map example.
 ## References
 
 ### Related Skills
-- `skills/proto-persona/SKILL.md` — Defines the persona for the story map
-- `skills/jobs-to-be-done/SKILL.md` — Informs the narrative and activities
-- `skills/user-story/SKILL.md` — Tasks from the map become user stories
-- `skills/problem-statement/SKILL.md` — Problem statement frames the narrative
+- `proto-persona` — Defines the persona for the story map
+- `jobs-to-be-done` — Informs the narrative and activities
+- `user-story` — Tasks from the map become user stories
+- `problem-statement` — Problem statement frames the narrative
 
 ### External Frameworks
 - Jeff Patton, *User Story Mapping* (2014) — Origin of the story mapping technique
@@ -293,6 +299,4 @@ See `examples/sample.md` for a full story map example.
 ---
 
 **Skill type:** Component
-**Suggested filename:** `user-story-mapping.md`
-**Suggested placement:** `/skills/components/`
-**Dependencies:** References `skills/proto-persona/SKILL.md`, `skills/jobs-to-be-done/SKILL.md`, `skills/user-story/SKILL.md`, `skills/problem-statement/SKILL.md`
+**Dependencies:** References `proto-persona`, `jobs-to-be-done`, `user-story`, `problem-statement`

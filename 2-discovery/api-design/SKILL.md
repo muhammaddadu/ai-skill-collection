@@ -1,8 +1,9 @@
 ---
 name: api-design
-description: "Design or review an API contract — REST, GraphQL, or event/message. Use when designing endpoints, a schema, or events; reviewing an API; choosing a versioning strategy; checking for breaking changes; or asking 'is this API well designed'. Do NOT use for implementing endpoints in a specific framework or for internal function signatures."
-type: component
-domain: 2-discovery
+description: "Design or review REST, GraphQL and event contracts, including versioning and compatibility. Use for API design decisions and breaking changes."
+metadata:
+  type: component
+  domain: 2-discovery
 ---
 
 # API Design & Review

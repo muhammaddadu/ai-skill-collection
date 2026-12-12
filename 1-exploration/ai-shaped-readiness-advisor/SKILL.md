@@ -1,18 +1,19 @@
 ---
 name: ai-shaped-readiness-advisor
 description: Assess whether your product work is AI-first or AI-shaped. Use when evaluating AI maturity and choosing the next team capability to build.
-intent: >-
-  Assess whether your product work is **"AI-first"** (using AI to automate existing tasks faster) or **"AI-shaped"** (fundamentally redesigning how product teams operate around AI capabilities). Use this to evaluate your readiness across **5 essential PM competencies for 2026**, identify gaps, and get concrete recommendations on which capability to build first.
-type: interactive
-theme: ai-agents
-best_for:
-  - "Assessing whether your team is AI-first or genuinely AI-shaped"
-  - "Identifying which of the 5 AI competencies to build next"
-  - "Understanding your product org's AI maturity honestly"
-scenarios:
-  - "My team uses AI tools but I'm not sure if we're working differently or just automating the same tasks"
-  - "I want to assess my product org's AI maturity and prioritize where to invest next quarter"
-estimated_time: "15-20 min"
+metadata:
+  intent: >-
+    Assess whether your product work is **"AI-first"** (using AI to automate existing tasks faster) or **"AI-shaped"** (fundamentally redesigning how product teams operate around AI capabilities). Use this to evaluate your readiness across **5 essential PM competencies for 2026**, identify gaps, and get concrete recommendations on which capability to build first.
+  type: interactive
+  theme: ai-agents
+  best_for:
+    - "Assessing whether your team is AI-first or genuinely AI-shaped"
+    - "Identifying which of the 5 AI competencies to build next"
+    - "Understanding your product org's AI maturity honestly"
+  scenarios:
+    - "My team uses AI tools but I'm not sure if we're working differently or just automating the same tasks"
+    - "I want to assess my product org's AI maturity and prioritize where to invest next quarter"
+  estimated_time: "15-20 min"
 ---
 
 ## Purpose
@@ -271,7 +272,7 @@ For three worked end-to-end assessments (early-stage startup, growth-stage compa
 - **`context-engineering-advisor`** (Interactive) — **Deep dive on Context Design competency:** Diagnose context stuffing, implement memory architecture, use Research→Plan→Reset→Implement cycle
 - **[problem-statement](../problem-statement/SKILL.md)** (Component) — Evidence-based problem framing (Context Design)
 - **[epic-hypothesis](../epic-hypothesis/SKILL.md)** (Component) — Testable hypotheses with evidence standards
-- **`pol-probe-advisor`** (Interactive) — Use AI to compress validation cycles (Outcome Acceleration)
+- **`pol-probe`** (Interactive) — Use AI to compress validation cycles (Outcome Acceleration)
 - **`discovery-process`** (Workflow) — Apply AI-shaped principles to discovery
 - **[positioning-statement](../positioning-statement/SKILL.md)** (Component) — Articulate your AI-driven differentiation (Strategic Differentiation)
 

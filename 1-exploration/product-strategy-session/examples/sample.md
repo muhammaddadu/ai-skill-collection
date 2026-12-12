@@ -5,22 +5,22 @@
 **Context:** Existing SaaS product with 60% onboarding drop-off, need strategic approach to retention.
 
 **Phase 1 - Positioning:**
-- Ran `positioning-workshop.md`: Defined target = "non-technical small business owners"
+- Ran `positioning-statement`: Defined target = "non-technical small business owners"
 - Created proto-personas: "Solo Entrepreneur Sam" (no IT support)
 - JTBD: "Help me get value from software fast without technical expertise"
 
 **Phase 2 - Problem Framing:**
-- Ran `problem-framing-canvas.md`: Problem = "Users abandon onboarding because jargon-heavy UI and lack guidance"
+- Ran `problem-framing-canvas`: Problem = "Users abandon onboarding because jargon-heavy UI and lack guidance"
 - Problem statement: "60% of non-technical users drop off in first 24 hours due to overwhelming, unclear onboarding flow"
 
 **Phase 3 - Solution Exploration:**
-- Ran `opportunity-solution-tree.md`: Generated 3 opportunities (guidance, simplification, support)
+- Ran `opportunity-solution-tree`: Generated 3 opportunities (guidance, simplification, support)
 - Selected opportunity: "Lack of onboarding guidance"
 - Solutions: Guided checklist, tooltips, email drip, human-assisted onboarding
 - POC: Guided checklist (test with prototype)
 
 **Phase 4 - Prioritization:**
-- Ran `prioritization-advisor.md`: Recommended RICE (early PMF stage, some data)
+- Ran `prioritization-advisor`: Recommended RICE (early PMF stage, some data)
 - Scored epics: Guided onboarding (RICE: 12,000), In-app help (8,000), Human onboarding (3,000)
 - Roadmap: Q1 = Guided onboarding, Q2 = In-app help
 
@@ -29,7 +29,7 @@
 - Feedback: "Can we run experiment before full build?" → Added 2-week prototype test
 
 **Phase 6 - Execution:**
-- Ran `epic-breakdown-advisor.md`: Split "Guided onboarding" using workflow pattern
+- Ran `user-story-splitting`: Split "Guided onboarding" using workflow pattern
 - Stories: R1 = Simple checklist (3 steps), R2 = Progress tracking, R3 = Celebration/gamification
 - Planned Sprint 1: Build R1 (simple checklist)
 

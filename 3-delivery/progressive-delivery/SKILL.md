@@ -1,8 +1,9 @@
 ---
 name: progressive-delivery
-description: "Ship dark behind a feature flag, test in production, ramp by percentage with abort criteria, then delete the flag — build fast, break things safely. Use when planning a flag-based rollout, canary ramp, kill switch, or expand-and-contract migration. Do NOT use for the go/no-go review (release-readiness) or the test plan (test-strategy)."
-type: component
-domain: 3-delivery
+description: "Plan a staged release with feature flags, canaries, ramp criteria, rollback and flag removal, or an expand-and-contract migration."
+metadata:
+  type: component
+  domain: 3-delivery
 ---
 
 # Progressive Delivery

@@ -1,9 +1,10 @@
 ---
 name: company-research
-description: Synthesize company research into an executive-narrative brief — executive quotes, product strategy, transformation initiatives, org context. Use when preparing for interviews, partnerships, competitive analysis, or market entry. Do NOT use for structured 7-lens intel gathering — run company-intel first; this skill narrates its output.
-intent: >-
-  Create a comprehensive company profile that extracts executive insights, product strategy, transformation initiatives, and organizational dynamics from publicly available sources. Use this to understand competitive landscape, evaluate partnership opportunities, benchmark best practices, prepare for interviews, or inform market entry decisions by understanding how successful companies think about product management and strategy.
-type: component
+description: "Write an executive company brief from existing evidence for a meeting, interview or partnership. Use company-intel for a structured research dossier."
+metadata:
+  intent: >-
+    Create a comprehensive company profile that extracts executive insights, product strategy, transformation initiatives, and organizational dynamics from publicly available sources. Use this to understand competitive landscape, evaluate partnership opportunities, benchmark best practices, prepare for interviews, or inform market entry decisions by understanding how successful companies think about product management and strategy.
+  type: component
 ---
 
 
@@ -20,7 +21,7 @@ This is not surface-level research—it's strategic intelligence gathering focus
 
 ### Prerequisites
 
-This skill consumes the structured 7-lens output of [`company-intel`](../company-intel/SKILL.md). **Run company-intel first for the underlying research; this skill synthesizes it into an executive narrative brief** — quotes, product strategy, transformation initiatives, and organizational context woven into a readable profile. If company-intel output isn't available, you can gather sources directly with the steps below, but the intel skill produces deeper, better-cited raw material.
+Reuse supplied evidence or a [company-intel dossier](../company-intel/SKILL.md). Check dated claims and quote sources. Gather missing material only where it affects the brief. Distinguish direct quotations from interpretation and omit unsupported attributions.
 
 ## Key Concepts
 
@@ -373,10 +374,10 @@ Mini example excerpt:
 ## References
 
 ### Related Skills
-- **[company-intel](../company-intel/SKILL.md)** (Workflow) — Run first to generate the structured 7-lens research; this skill consumes that output and synthesizes the executive narrative brief
-- `skills/positioning-statement/SKILL.md` — Use company research to understand competitive positioning
-- `skills/pestel-analysis/SKILL.md` — Company research informs market context
-- `skills/proto-persona/SKILL.md` — Executive quotes may reveal target personas
+- **[company-intel](../company-intel/SKILL.md)** (Workflow) — Use when needed to generate the structured 7-lens research; this skill consumes that output and synthesizes the executive narrative brief
+- `positioning-statement` — Use company research to understand competitive positioning
+- `pestel-analysis` — Company research informs market context
+- `proto-persona` — Executive quotes may reveal target personas
 
 ### External Frameworks
 - Competitive intelligence frameworks
@@ -391,6 +392,4 @@ Mini example excerpt:
 ---
 
 **Skill type:** Component
-**Suggested filename:** `company-research.md`
-**Suggested placement:** `/skills/components/`
-**Dependencies:** References `skills/positioning-statement/SKILL.md`, `skills/pestel-analysis/SKILL.md`
+**Dependencies:** References `positioning-statement`, `pestel-analysis`

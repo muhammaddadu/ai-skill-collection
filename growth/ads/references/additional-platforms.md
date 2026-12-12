@@ -40,7 +40,7 @@ Professional software → G2, Capterra (directory ads)
 **Reach:** 230M+ US CTV users (2025)
 
 **Key platforms:**
-- YouTube CTV (covered in ads-youtube)
+- YouTube CTV (covered in /ads youtube)
 - Microsoft CTV (Netflix, Max, Hulu, Roku, discovery+)
 - The Trade Desk (programmatic)
 - Amazon Fire TV / Freevee

@@ -31,6 +31,14 @@ backup() { # path, backup-root
   echo "  backed up: $1 -> $2/"
 }
 
+retire_link() { # target root, original domain, old name, replacement
+  local dest="$1/$3" src="$REPO/$2/$3"
+  if [ -L "$dest" ] && [ "$(readlink "$dest")" = "$src" ] && [ ! -e "$src" ] && [ -r "$1/$4/SKILL.md" ]; then
+    unlink "$dest"
+    echo "  retired: $3 (use $4)"
+  fi
+}
+
 link_skills() { # manifest, target-root
   local manifest="$1" target="$2" backup_root="$2.backup-$STAMP" n=0
   mkdir -p "$target"
@@ -46,15 +54,15 @@ link_skills() { # manifest, target-root
   done <"$manifest"
   # The old installer created absolute symlinks. Remove only links it owned
   # for these retired names, including dangling ones left by a git pull.
-  local old replacement dest
+  local old replacement domain procedure
   while read -r old replacement; do
     case "$old" in ""|\#*) continue ;; esac
-    dest="$target/$old"
-    if [ -L "$dest" ] && [ "$(readlink "$dest")" = "$REPO/3-delivery/$old" ] && [ ! -e "$REPO/3-delivery/$old" ]; then
-      unlink "$dest"
-      echo "  retired: $old (use $replacement)"
-    fi
+    retire_link "$target" "3-delivery" "$old" "$replacement"
   done <"$REPO/retired/ui-skills.tsv"
+  while read -r domain old replacement procedure; do
+    case "$domain" in ""|\#*) continue ;; esac
+    retire_link "$target" "$domain" "$old" "$replacement"
+  done <"$REPO/retired/merged.tsv"
   echo "$target: $n skills linked"
 }
 

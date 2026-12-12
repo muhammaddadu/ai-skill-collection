@@ -1,6 +1,56 @@
-# Skills collection review — 2026-09-05
+# Skills collection review
 
-For the current two-skill portfolio read [upstream upgrades and two entry points](#upstream-upgrades-and-two-entry-points). The September and first December inventories below describe earlier revisions.
+## Portfolio review 2026-12-12
+
+The starting catalogue included the existing NRM study and source review. The review covered every repository entry point, both manifests, local resources and the installed names. It compared workflows by the requested outcome and inspected adjacent instructions, upstream changes and consequential actions. Separately installed tools, synced skills, project-owned skills and built-ins remain outside this installer.
+
+| Measure | Before | After |
+|---|---:|---:|
+| Discoverable repository skills per client | 139 | 115 |
+| Total description characters | 33,202 | 20,349 |
+| Lines in active entry points | 36,938 | 30,173 |
+| Entries accepted by the bundled strict Codex authoring validator | 25 | 112 |
+
+The character count measures the descriptions themselves. It does not measure tokens saved or prove a higher selection rate. Some text moved to references. The strict authoring validator excludes Claude’s `argument-hint` on `ads` and compatibility metadata on `gpt-image` and `humanizer`, including the latter’s version. These three exceptions retain their client-specific fields. Codex’s actual discovery scanner accepted all 115 in an isolated installation.
+
+### Selection decisions
+
+A single-session comparison considered shorter descriptions alone, one entry per domain, and grouping by deliverable. Short descriptions help where the outputs differ, such as a company research dossier and a meeting brief. A single domain entry would bury useful triggers and could break named callers. The [migration table](retired/merged.tsv) lists the 24 procedures moved under their owners. Former standalone names no longer invoke skills directly. Review external prompts that name them. The Google Ads entry remains available to existing automation.
+
+| Example request | Expected behaviour |
+|---|---|
+| Write positioning from these notes / facilitate a positioning session | `positioning-statement` drafts directly or opens the workshop as needed |
+| Map onboarding frustrations / plan backlog releases / split one oversized epic | `customer-journey-map`, `user-story-mapping` and `user-story-splitting` produce different outputs |
+| Identify overlooked groups / plan a conversation with one sponsor | `stakeholder-mapping` starts with the inventory. `stakeholder-engagement-advisor` plans individual contact |
+| Choose a cheap demand test / measure an engineering limit | `pol-probe` selects and documents a method. `eng-feasibility-spike` tests the engineering assumption |
+| Review only Google Search / audit Meta and YouTube / investigate duplicate events | `ads-google`, `ads` and `ads-attribution` respectively. Count each campaign once |
+| Calculate CPA from two figures / create a campaign brief | `ads-plan` opens the calculator without full intake. `ads-create` owns the brief |
+| Make a dashboard less generic / make a solicitor’s landing page easier to scan | `cleanui` and `design-taste-frontend` share the [attention and specificity checks](3-delivery/cleanui/references/attention-and-specificity.md) |
+| Make this sound like me / rewrite for US publication | [Humanizer](utilities/humanizer/SKILL.md) defaults to British English, then honours explicit locale, exact labels and quotes. Conditions and uncertainty survive both versions |
+
+### Upstream review
+
+The original import pins remain in place. Comparisons below describe the inspected targets. Where the original revision was unknown, the comparison used the local file and the linked source directly. Only selected changes were integrated.
+
+| Inspected source | Decision |
+|---|---|
+| [Matt Pocock engineering skills](https://github.com/mattpocock/skills/tree/8497ce434abe59d36dc159ef47d46b4f84912c4f/skills/engineering) and [Superpowers](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/systematic-debugging) | Adopted mock contract checks, evidence redaction and verification of forced failures. Scoped replay to isolated fixtures. Kept the local conflict workflow and removed indiscriminate staging. |
+| [Anthropic MCP builder](https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/mcp-builder) | Added the v2 guide and client smoke test with local scope notes. Existing projects choose by installed SDK major. |
+| [Expo](https://github.com/expo/skills/tree/6ec5639dbb9c75b2e5ee89ff7f0b2c1c0bae9f1f/plugins/expo/skills/expo-upgrade) and [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/d638695a5f42a9ccf347025b6703872183d86f1d/src/ui-ux-pro-max) | Check release channels without relying solely on version suffixes. Adapted catalogue search flag feedback, full text and two Compose links. Kept separate web and native data. |
+| [Paid Ads](https://github.com/AgriciDaniel/claude-ads/tree/660b53340df3a0fb58347d3b4ea5bd4feff3145b/plugins/paid-ads) | Adopted operation eligibility and separate positive and negative keyword inventories. Kept service outcome checks and scoring. Removed promotional output, mandatory full intake and missing screenshot helper calls. |
+| [PM skills by Dean Peters](https://github.com/deanpeters/Product-Manager-Skills/tree/222e27f4101d38146583874a92720593679dd809) and [Vercel skills CLI](https://github.com/vercel-labs/skills/tree/d6a9216cb6f70efaec9906aa923dd4a3d4b1f5a3/skills/find-skills) | Reuse supplied answers and begin with the first unresolved question. Check local coverage before an external search. See the [PM source and reuse notes](https://github.com/deanpeters/Product-Manager-Skills/blob/222e27f4101d38146583874a92720593679dd809/LICENSING.md). |
+| [Humanizer](https://github.com/blader/humanizer/tree/a32f24407364c74c812b43c15926d638bee1e072) and [GPT Image](https://github.com/wuyoscar/gpt_image_2_skill/tree/8a1e114104a5c0eb4cdccaad21d90ba7819379a5/skills/gpt-image) | Adopted audience, fact and input checks and selective reference loading. Kept the 30 local editing patterns and explicit opt-in for paid image execution. |
+| [Impeccable](https://github.com/pbakaus/impeccable/tree/d5d8b7526ed8818e8715ae446ed60dc3d949c900), [Taste](https://github.com/Leonxlnx/taste-skill/tree/952435f63acece7d2fcb4b4d3c1786c1c43603e0) and [CleanUI](https://github.com/peterhdd/cleanui/tree/4b658aa0a6872b5b4b8a3e8efb571a24f70ebc20) | Retained the existing two surfaces. Added evidence and attention checks with task-specific counterexamples. No competing design command, automatic hook or aesthetic blacklist. |
+| [Vercel](https://github.com/vercel-labs/agent-skills/tree/18e8440f8e9eebe072fe1617bf19af957e942a97), [Supabase](https://github.com/supabase/agent-skills/tree/c9be0e931b7930f7d02126d04774d904c381e7d7), [NestJS](https://github.com/Kadajett/agent-nestjs-skills/tree/3986e0cede33958e000f959031cbee0cd83c2941), [OpenAI](https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431) | Retained local React, React Native, Postgres and NestJS rule content. PDF and screenshot entry points matched the inspected source. |
+| [AccountsOS](https://github.com/thriveventurelabs/accountsos-agent-plugin/tree/90c1e76531b4be2f996342d5475123030390cd11), [ADHD](https://github.com/UditAkhourii/adhd/tree/2323530f91cf9e2a490ba6c77bf6c34fbdb402dc) and [Sentry CLI](https://github.com/getsentry/cli/tree/3567c3c937b5cc06667d5b023bda0b2d3f472c54) | No relevant accounting or ideation source changes. The Sentry development guide assumes features beyond the locally installed 0.35.0 CLI. Retained local commands and added capability checks. Agent-docs and ffmpeg matched their original repository heads. |
+
+### Checks and limits
+
+Repository lint, YAML parsing, migration tests, isolated double installation and catalogue search checks cover the files and links. The installed scanner and authoring validator answer different questions. The examples above are routing walkthroughs. No claim is made that every domain workflow, provider, legal rule, benchmark or user journey was exercised. For a subsequent comparison, use the same example prompts in fresh sessions and record the chosen entry, unnecessary questions, evidence retained and whether the requested output was achieved.
+
+## September review — 2026-09-05
+
+For the two-skill UI portfolio read [upstream upgrades and two entry points](#upstream-upgrades-and-two-entry-points). The September and first December inventories below describe earlier revisions.
 
 ## Scope and evidence
 

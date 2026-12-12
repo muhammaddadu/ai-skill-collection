@@ -31,7 +31,7 @@ Use the sections that help the skill's actual workflow; the repository authoring
 
 ### Facilitation Source of Truth
 
-Run the conversation using [`workshop-facilitation`](../../workshop-facilitation/SKILL.md) as the interaction protocol: session heads-up + entry mode (Guided, Context dump, Best guess), one-question turns, progress labels (e.g., Context Q1/5), interruption handling, numbered recommendations at decision points, and quick-select numbered response options (include `Other (specify)` when useful).
+Use [workshop-facilitation](../../workshop-facilitation/SKILL.md). Skip resolved questions and start with the first meaningful gap. If the brief is complete, draft directly.
 
 ## The Design Conversation
 

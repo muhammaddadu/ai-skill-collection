@@ -1,2 +1,3 @@
 Native interface dataset: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/9ea32acb021f2a8cc1389cc941f9219c75d16e8e/src/ui-ux-pro-max/data/app-interface.csv
 MIT license in ../data/LICENSE. The earlier search engine and other catalogs retain their local July lineage.
+2026-12-12: adapted explicit flag feedback and Jetpack Compose documentation links from nextlevelbuilder/ui-ux-pro-max-skill d638695a5f42a9ccf347025b6703872183d86f1d. Preserved local web and native search domains.

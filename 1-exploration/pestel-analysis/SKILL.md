@@ -1,9 +1,10 @@
 ---
 name: pestel-analysis
 description: Analyze political, economic, social, technological, environmental, and legal forces. Use when external market shifts could materially affect a product, roadmap, or strategy.
-intent: >-
-  Conduct a systematic analysis of macro-environmental factors—Political, Economic, Social, Technological, Environmental, and Legal—that could impact your product or project. Use this to identify external opportunities and threats, inform strategic planning, assess market entry risks, and make data-driven decisions about product direction in the context of broader forces beyond your control.
-type: component
+metadata:
+  intent: >-
+    Conduct a systematic analysis of macro-environmental factors—Political, Economic, Social, Technological, Environmental, and Legal—that could impact your product or project. Use this to identify external opportunities and threats, inform strategic planning, assess market entry risks, and make data-driven decisions about product direction in the context of broader forces beyond your control.
+  type: component
 ---
 
 
@@ -367,9 +368,9 @@ Mini example excerpt:
 ## References
 
 ### Related Skills
-- `skills/recommendation-canvas/SKILL.md` — PESTEL factors inform risk assessment in canvas
-- `skills/positioning-statement/SKILL.md` — PESTEL insights shape competitive positioning
-- `skills/problem-statement/SKILL.md` — Social/economic factors influence customer problems
+- `recommendation-canvas` — PESTEL factors inform risk assessment in canvas
+- `positioning-statement` — PESTEL insights shape competitive positioning
+- `problem-statement` — Social/economic factors influence customer problems
 
 ### External Frameworks
 - Francis Joseph Aguilar, *Scanning the Business Environment* (1967) — Origin of PEST analysis
@@ -385,6 +386,4 @@ Mini example excerpt:
 ---
 
 **Skill type:** Component
-**Suggested filename:** `pestel-analysis.md`
-**Suggested placement:** `/skills/components/`
-**Dependencies:** References `skills/recommendation-canvas/SKILL.md`, `skills/positioning-statement/SKILL.md`
+**Dependencies:** References `recommendation-canvas`, `positioning-statement`

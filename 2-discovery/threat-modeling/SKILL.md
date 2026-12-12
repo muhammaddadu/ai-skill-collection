@@ -1,8 +1,9 @@
 ---
 name: threat-modeling
 description: "Run a right-sized threat-modeling pass (trust boundaries, STRIDE, abuse cases) on a forming design so security decisions land before Sign-Off 2. Use when a design adds attack surface — a new endpoint, data class, integration, or authz change. Do NOT use for code-diff security review (/security-review), pentests, or compliance audits."
-type: component
-domain: 2-discovery
+metadata:
+  type: component
+  domain: 2-discovery
 ---
 
 # Threat Modeling

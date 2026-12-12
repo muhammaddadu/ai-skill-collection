@@ -1,15 +1,18 @@
 ---
 name: diagnosing-bugs
-description: "Diagnose hard bugs and performance regressions: build a red-capable feedback loop, reproduce, hypothesise, instrument, and fix at the root cause with a regression test. Use when debugging, hunting a root cause, asking 'why is this failing', or chasing flaky behavior. Do NOT use for post-incident reviews (incident-postmortem)."
-type: component
-domain: 3-delivery
+description: "Reproduce a bug, flaky behaviour or performance regression and trace its cause. Verify a requested fix against the original symptom. Use incident-postmortem for retrospective analysis."
+metadata:
+  type: component
+  domain: 3-delivery
 ---
 
 # Diagnosing Bugs
 
-A discipline for hard bugs. Skip phases only when explicitly justified.
+Match the task. A diagnosis request ends with evidence, limits and the next useful test. Apply fixes only when in scope. Distinguish a reported symptom, a reproduced failure and a confirmed cause.
 
-When exploring the codebase, read the project's agent/context docs (`AGENTS.md` / `CLAUDE.md` / `CONTEXT.md`, if present) to get a clear mental model of the relevant modules, and check ADRs in the area you're touching.
+**Protect the evidence.** Redact credentials, cookies, customer data and identifiers before sharing commands, logs, HAR excerpts or screenshots. Show whether a required variable is present without printing its value. Keep secrets out of scripts and captures. Work with read-only evidence in production. Use synthetic or sanitised fixtures for local reproduction. Never replay customer actions, live provider calls or queue messages to get a repeatable failure.
+
+When exploring the codebase, read the project's agent/context docs (`AGENTS.md` / `CLAUDE.md` / `CONTEXT.md` / `GLOSSARY.md`, if present) to get a clear mental model of the relevant modules, and check ADRs in the area you're touching.
 
 ## Outputs
 
@@ -24,9 +27,7 @@ When exploring the codebase, read the project's agent/context docs (`AGENTS.md` 
 
 ## Phase 1 — Build a feedback loop
 
-**This is the skill.** Everything else is mechanical. If you have a **tight** pass/fail signal for the bug — one that goes red on _this_ bug — you will find the cause; bisection, hypothesis-testing, and instrumentation all just consume it. If you don't have one, no amount of staring at code will save you.
-
-Spend disproportionate effort here. **Be aggressive. Be creative. Refuse to give up.**
+Choose a repeatable signal for the exact symptom. Inspect the relevant code and existing evidence to find the cheapest faithful reproduction.
 
 ### Ways to construct one — try them in roughly this order
 
@@ -34,14 +35,14 @@ Spend disproportionate effort here. **Be aggressive. Be creative. Refuse to give
 2. **Curl / HTTP script** against a running dev server.
 3. **CLI invocation** with a fixture input, diffing stdout against a known-good snapshot.
 4. **Headless browser script** (Playwright / Puppeteer) — drives the UI, asserts on DOM/console/network.
-5. **Replay a captured trace.** Save a real network request / payload / event log to disk; replay it through the code path in isolation.
+5. **Replay a captured trace.** Use a minimal sanitised fixture in isolation with outbound side effects disabled.
 6. **Throwaway harness.** Spin up a minimal subset of the system (one service, mocked deps) that exercises the bug code path with a single function call.
 7. **Property / fuzz loop.** If the bug is "sometimes wrong output", run 1000 random inputs and look for the failure mode.
 8. **Bisection harness.** If the bug appeared between two known states (commit, dataset, version), automate "boot at state X, check, repeat" so you can `git bisect run` it.
 9. **Differential loop.** Run the same input through old-version vs new-version (or two configs) and diff outputs.
 10. **HITL bash script.** Last resort. If a human must click, drive _them_ with `scripts/hitl-loop.template.sh` so the loop is still structured. Captured output feeds back to you.
 
-Build the right feedback loop, and the bug is 90% fixed.
+
 
 ### Tighten the loop
 
@@ -55,22 +56,22 @@ A 30-second flaky loop is barely better than no loop; a 2-second deterministic o
 
 ### Non-deterministic bugs
 
-The goal is not a clean repro but a **higher reproduction rate**. Loop the trigger 100×, parallelise, add stress, narrow timing windows, inject sleeps. A 50%-flake bug is debuggable; 1% is not — keep raising the rate until it's debuggable.
+Measure failures per attempt and record seed, timing and conditions. Use bounded retries in an isolated environment. Compare the same workload before and after the fix.
 
-### When you genuinely cannot build a loop
+### When direct reproduction is unavailable
 
-Stop and say so explicitly. List what you tried. Ask the user for: (a) access to whatever environment reproduces it, (b) a captured artifact (HAR file, log dump, core dump, screen recording with timestamps), or (c) permission to add temporary production instrumentation. Do **not** proceed to hypothesise without a loop.
+Continue with logs, history and safe local tests. Report what each establishes, label hypotheses and identify the smallest missing observation. Seek additional access only if necessary. Never claim a production fix from a simulation alone.
 
 ### Completion criterion — a tight loop that goes red
 
-Phase 1 is done when the loop is **tight** and **red-capable**: you can name **one command** — a script path, a test invocation, a curl — that you have **already run at least once** (paste the invocation and its output), and that is:
+Phase 1 is done when the loop is **tight** and **red-capable**: you can name **one command** — a script path, a test invocation, a curl — that you have **already run at least once** (report a redacted invocation and the relevant output), and that is:
 
 - [ ] **Red-capable** — it drives the actual bug code path and asserts the **user's exact symptom**, so it can go red on this bug and green once fixed. Not "runs without erroring" — it must be able to _catch this specific bug_.
 - [ ] **Deterministic** — same verdict every run (flaky bugs: a pinned, high reproduction rate, per above).
 - [ ] **Fast** — seconds, not minutes.
 - [ ] **Agent-runnable** — you can run it unattended; a human in the loop only via `scripts/hitl-loop.template.sh`.
 
-If you catch yourself reading code to build a theory before this command exists, **stop — jumping straight to a hypothesis is the exact failure this skill prevents.** No red-capable command, no Phase 2.
+If the original environment remains inaccessible, retain that limitation in the final report.
 
 ## Phase 2 — Reproduce + minimise
 
@@ -90,7 +91,7 @@ Why bother: a minimal repro shrinks the hypothesis space in Phase 3 (fewer movin
 
 Done when **every remaining element is load-bearing** — removing any one of them makes the loop go green.
 
-Do not proceed until you have reproduced **and** minimised.
+Keep a copy of the original scenario for the final check.
 
 ## Phase 3 — Hypothesise
 
@@ -103,6 +104,8 @@ Each hypothesis must be **falsifiable**: state the prediction it makes.
 If you cannot state the prediction, the hypothesis is a vibe — discard or sharpen it.
 
 **Show the ranked list to the user before testing.** They often have domain knowledge that re-ranks instantly ("we just deployed a change to #3"), or know hypotheses they've already ruled out. Cheap checkpoint, big time saver. Don't block on it — proceed with your ranking if the user is AFK.
+
+If repeated fixes fail, revisit the assumed system boundary and trace where the bad state first appears before trying another patch.
 
 ## Phase 4 — Instrument
 
@@ -131,7 +134,7 @@ A correct seam is one where the test exercises the **real bug pattern** as it oc
 If a correct seam exists:
 
 1. Turn the minimised repro into a failing test at that seam.
-2. Watch it fail.
+2. Watch it fail for the expected reason. If forcing a failure, diff the temporary change against a clean fixture and restore it before verifying the fix.
 3. Apply the fix — at the root cause, not the symptom.
 4. Watch it pass.
 5. Re-run the Phase 1 feedback loop against the original (un-minimised) scenario.

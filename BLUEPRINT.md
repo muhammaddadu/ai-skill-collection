@@ -56,7 +56,7 @@ flowchart LR
 | | | Dev Ready Design | `design-signal` (90%) |
 | | | Dev Ready Architecture | `tech-spec` (+ settled `adr`s, `api-design`) |
 | | | PRD — Commitment-Ready | `pi-planning` |
-| | | Epics / Tickets | `pi-planning` (+ `user-story`, `user-story-splitting`, `epic-breakdown-advisor`) |
+| | | Epics / Tickets | `pi-planning` (+ `user-story`, `user-story-splitting`) |
 | Delivery | `3-delivery/` | Build / test / release | framework packs (`cleanui`, Tailwind, Expo, NestJS, `ralph`, `agent-docs`) + `test-strategy` + `release-readiness` |
 | | | PRD — Live | `release-readiness` |
 | Learn & Iterate | `4-iteration/` | Insights + adjustments | `learn-iterate` (+ metrics skills, `incident-postmortem`) |
@@ -71,7 +71,7 @@ the other skills in each row feed it.
 | Lane | Accountable for | Core skills |
 |---|---|---|
 | **Product** | Problem framing, prioritization, PRD readiness | `product-brief`, `prioritization-advisor`, `problem-statement`, `problem-framing-canvas`, `opportunity-solution-tree`, `jobs-to-be-done`, `prd-development`, `pi-planning`, `learn-iterate` |
-| **Design** | Experience confidence, usability risk closure — Discovery → Design Signal 30% → 60% → 90% | `design-signal`, `customer-journey-map`, `customer-journey-mapping-workshop`, `proto-persona`, `storyboard`, `lean-ux-canvas` |
+| **Design** | Experience confidence, usability risk closure — Discovery → Design Signal 30% → 60% → 90% | `design-signal`, `customer-journey-map`, `proto-persona`, `storyboard`, `lean-ux-canvas` |
 | **Eng Lead** | Feasibility, architectural impact — Consult → Investigation/spike → Architecture Change Record → Consult | `eng-feasibility-spike`, `adr`, `tech-spec`, `api-design` |
 | **Engineering** | Delivery execution | `test-strategy`, `release-readiness`, `agent-docs`, framework packs (`cleanui`, Tailwind, Expo, NestJS), `ralph` |
 

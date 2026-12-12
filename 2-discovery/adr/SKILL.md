@@ -1,8 +1,9 @@
 ---
 name: adr
 description: "Record one architecture decision—context, options, choice, and consequences—in an append-only ADR log. Use for durable technology or pattern choices and explaining why X was chosen; use `tech-spec` for full system designs and `prd-development` for product decisions."
-type: component
-domain: 2-discovery
+metadata:
+  type: component
+  domain: 2-discovery
 ---
 
 # adr — Architecture Decision Records

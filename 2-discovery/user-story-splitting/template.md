@@ -22,12 +22,12 @@ Adapted from `prompts/user-story-splitting-prompt-template.md` in the `https://g
 ## Output Template
 ```markdown
 ### Original Story
-[Story written using `skills/user-story/template.md`]
+[Story written using [user story template](../user-story/template.md)]
 
 ### Suggested Splits
 1. Split 1 using **[rule name]**:
-   - [Left split story, using `skills/user-story/template.md`]
-   - [Right split story, using `skills/user-story/template.md`]
+   - [Left split story, using [user story template](../user-story/template.md)]
+   - [Right split story, using [user story template](../user-story/template.md)]
 2. Split 2 using **[rule name]**:
    - [Left split story]
    - [Right split story]

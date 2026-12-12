@@ -1,17 +1,18 @@
 ---
 name: problem-framing-canvas
-description: Guide teams through MITRE's Problem Framing Canvas. Use when you need a clearer problem statement before jumping to solutions.
-intent: >-
-  Guide product managers through the MITRE Problem Framing Canvas process by asking structured questions across three phases: Look Inward (examine your own assumptions and biases), Look Outward (understand who experiences the problem and who doesn't), and Reframe (synthesize insights into an actionable problem statement and "How Might We" question). Use this to ensure you're solving the right problem before jumping to solutions—avoiding confirmation bias, overlooked stakeholders, and solution-first thinking.
-type: interactive
-best_for:
-  - "Clarifying a messy problem before solutioning"
-  - "Surfacing assumptions and overlooked stakeholders"
-  - "Creating a bias-resistant problem statement in a workshop"
-scenarios:
-  - "Run a Problem Framing Canvas for our mobile retention issue"
-  - "Help me reframe this stakeholder request before we build anything"
-  - "We need a clearer problem statement for onboarding drop-off"
+description: "Facilitate a MITRE Problem Framing Canvas when the problem, context, stakeholders or boundaries are unresolved. Use problem-statement for direct drafting."
+metadata:
+  intent: >-
+    Guide product managers through the MITRE Problem Framing Canvas process by asking structured questions across three phases: Look Inward (examine your own assumptions and biases), Look Outward (understand who experiences the problem and who doesn't), and Reframe (synthesize insights into an actionable problem statement and "How Might We" question). Use this to ensure you're solving the right problem before jumping to solutions—avoiding confirmation bias, overlooked stakeholders, and solution-first thinking.
+  type: interactive
+  best_for:
+    - "Clarifying a messy problem before solutioning"
+    - "Surfacing assumptions and overlooked stakeholders"
+    - "Creating a bias-resistant problem statement in a workshop"
+  scenarios:
+    - "Run a Problem Framing Canvas for our mobile retention issue"
+    - "Help me reframe this stakeholder request before we build anything"
+    - "We need a clearer problem statement for onboarding drop-off"
 ---
 
 
@@ -369,9 +370,9 @@ After completing the flow, the agent outputs:
 
 ## Next Steps
 
-1. **Validate with users:** Use `skills/discovery-interview-prep/SKILL.md` to test reframed problem with customers
-2. **Generate solutions:** Use `skills/opportunity-solution-tree/SKILL.md` to explore solution space
-3. **Create problem statement:** Use `skills/problem-statement/SKILL.md` to formalize for PRD/roadmap
+1. **Validate with users:** Use `discovery-interview-prep` to test reframed problem with customers
+2. **Generate solutions:** Use `opportunity-solution-tree` to explore solution space
+3. **Create problem statement:** Use `problem-statement` to formalize for PRD/roadmap
 4. **Identify opportunities:** Use HMW statement to brainstorm solution ideas
 
 ---
@@ -450,9 +451,9 @@ Mini example excerpt:
 ## References
 
 ### Related Skills
-- `skills/problem-statement/SKILL.md` — Converts reframed problem into formal problem statement
-- `skills/opportunity-solution-tree/SKILL.md` — Uses HMW statement to generate solution options
-- `skills/discovery-interview-prep/SKILL.md` — Validates reframed problem with customers
+- `problem-statement` — Converts reframed problem into formal problem statement
+- `opportunity-solution-tree` — Uses HMW statement to generate solution options
+- `discovery-interview-prep` — Validates reframed problem with customers
 
 ### External Frameworks
 - MITRE Innovation Toolkit, "Problem Framing Canvas v3" (2021) — Origin of canvas, equity-driven design thinking
@@ -464,6 +465,4 @@ Mini example excerpt:
 ---
 
 **Skill type:** Interactive
-**Suggested filename:** `problem-framing-canvas.md`
-**Suggested placement:** `/skills/interactive/`
-**Dependencies:** Uses `skills/problem-statement/SKILL.md`
+**Dependencies:** Uses `problem-statement`

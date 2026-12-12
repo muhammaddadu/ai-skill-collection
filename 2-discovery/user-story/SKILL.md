@@ -1,18 +1,19 @@
 ---
 name: user-story
 description: Create user stories with Mike Cohn format and Gherkin acceptance criteria. Use when turning user needs into development-ready work with clear outcomes and testable conditions.
-intent: >-
-  Create clear, concise user stories that combine Mike Cohn's user story format with Gherkin-style acceptance criteria. Use this to translate user needs into actionable development work that focuses on outcomes, ensures shared understanding between product and engineering, and provides testable success criteria.
-type: component
-theme: pm-artifacts
-best_for:
-  - "Writing user stories with proper acceptance criteria"
-  - "Converting requirements into development-ready stories"
-  - "Establishing story quality standards across your team"
-scenarios:
-  - "I need to write a user story for a new notification system in our B2B SaaS app"
-  - "Convert this PRD requirement into a properly formatted user story with Gherkin acceptance criteria"
-estimated_time: "5-10 min"
+metadata:
+  intent: >-
+    Create clear, concise user stories that combine Mike Cohn's user story format with Gherkin-style acceptance criteria. Use this to translate user needs into actionable development work that focuses on outcomes, ensures shared understanding between product and engineering, and provides testable success criteria.
+  type: component
+  theme: pm-artifacts
+  best_for:
+    - "Writing user stories with proper acceptance criteria"
+    - "Converting requirements into development-ready stories"
+    - "Establishing story quality standards across your team"
+  scenarios:
+    - "I need to write a user story for a new notification system in our B2B SaaS app"
+    - "Convert this PRD requirement into a properly formatted user story with Gherkin acceptance criteria"
+  estimated_time: "5-10 min"
 ---
 
 
@@ -65,7 +66,7 @@ A user story combines:
 
 ### When NOT to Use This
 - For pure technical debt or refactoring (use engineering tasks instead)
-- When stories are too large (split first—see `skills/user-story-splitting/SKILL.md`)
+- When stories are too large (split first—see `user-story-splitting`)
 - Before understanding the user problem (write a problem statement first)
 
 ---
@@ -74,8 +75,8 @@ A user story combines:
 
 ### Step 1: Gather Context
 Before writing a story, ensure you have:
-- **User persona:** Who is this for? (reference `skills/proto-persona/SKILL.md`)
-- **Problem understanding:** What need does this address? (reference `skills/problem-statement/SKILL.md`)
+- **User persona:** Who is this for? (reference `proto-persona`)
+- **Problem understanding:** What need does this address? (reference `problem-statement`)
 - **Desired outcome:** What does success look like?
 - **Constraints:** Technical, time, or scope limitations
 
@@ -145,7 +146,7 @@ Fill in the template:
 - **Alignment:** Does "When" match "I want to"? Does "Then" match "so that"?
 
 **Red flags:**
-- **Multiple Whens/Thens:** Sign of scope creep—split the story (reference `skills/user-story-splitting/SKILL.md`)
+- **Multiple Whens/Thens:** Sign of scope creep—split the story (reference `user-story-splitting`)
 - **Vague Thens:** "Then I see improved performance" (unmeasurable—make it specific)
 
 ---
@@ -169,7 +170,7 @@ Write a short, memorable summary that captures the story's value:
 
 - **Read aloud to the team:** Does everyone understand who, what, why?
 - **Test acceptance criteria:** Can QA write test cases from this?
-- **Check for splitting:** If the story feels too big, use `skills/user-story-splitting/SKILL.md`
+- **Check for splitting:** If the story feels too big, use `user-story-splitting`
 - **Ensure testability:** Can you prove "Then" happened?
 
 ---
@@ -216,7 +217,7 @@ Mini example excerpt:
 
 **Consequence:** No persona clarity. Different users have different needs.
 
-**Fix:** Use specific personas: "As a trial user," "As a paid subscriber," "As an admin," etc. (reference `skills/proto-persona/SKILL.md`)
+**Fix:** Use specific personas: "As a trial user," "As a paid subscriber," "As an admin," etc. (reference `proto-persona`)
 
 ---
 
@@ -234,7 +235,7 @@ Mini example excerpt:
 
 **Consequence:** Story is too big. Likely multiple features bundled together.
 
-**Fix:** Split the story using `skills/user-story-splitting/SKILL.md`. Each When/Then pair should be its own story (or at least evaluated for splitting).
+**Fix:** Split the story using `user-story-splitting`. Each When/Then pair should be its own story (or at least evaluated for splitting).
 
 ---
 
@@ -248,7 +249,7 @@ Mini example excerpt:
 ---
 
 ## Prerequisites
-- A right-sized piece of work — `epic-breakdown-advisor` splits epics into story candidates first
+- A right-sized piece of work — `user-story-splitting` splits epics into story candidates first
 
 ## Next steps
 - `test-strategy` — the acceptance criteria feed directly into the test plan
@@ -256,21 +257,18 @@ Mini example excerpt:
 ## References
 
 ### Related Skills
-- `skills/user-story-splitting/SKILL.md` — How to break large stories into smaller ones
-- `skills/proto-persona/SKILL.md` — Defines the "As a [persona]" section
-- `skills/problem-statement/SKILL.md` — Stories should address validated problems
-- `skills/epic-hypothesis/SKILL.md` — Epics decompose into user stories
+- `user-story-splitting` — How to break large stories into smaller ones
+- `proto-persona` — Defines the "As a [persona]" section
+- `problem-statement` — Stories should address validated problems
+- `epic-hypothesis` — Epics decompose into user stories
 
 ### Optional Helpers
-- `skills/user-story/scripts/user-story-template.py` — Deterministic Markdown stub generator (no network access)
+- `scripts/user-story-template.py` — Deterministic Markdown stub generator (no network access)
 
 ### External Frameworks
 - Mike Cohn, *User Stories Applied* (2004) — Origin of the "As a / I want / so that" format
 - Gherkin (Cucumber) — "Given/When/Then" acceptance criteria format
 - INVEST criteria (Independent, Negotiable, Valuable, Estimable, Small, Testable)
-
-### Dean's Work
-- [Link to relevant Dean Peters' Substack articles if applicable]
 
 ### Provenance
 - Adapted from `prompts/user-story-prompt-template.md` in the `https://github.com/deanpeters/product-manager-prompts` repo.
@@ -278,7 +276,5 @@ Mini example excerpt:
 ---
 
 **Skill type:** Component
-**Suggested filename:** `user-story.md`
-**Suggested placement:** `/skills/components/`
-**Dependencies:** References `skills/proto-persona/SKILL.md`, `skills/problem-statement/SKILL.md`
-**Used by:** `skills/user-story-splitting/SKILL.md`, `skills/epic-hypothesis/SKILL.md`
+**Dependencies:** References `proto-persona`, `problem-statement`
+**Used by:** `user-story-splitting`, `epic-hypothesis`

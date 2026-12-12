@@ -1,0 +1,1 @@
+2026-12-12: Adapted release detection from https://github.com/expo/skills/blob/6ec5639dbb9c75b2e5ee89ff7f0b2c1c0bae9f1f/plugins/expo/skills/expo-upgrade/SKILL.md. Local process preserves native work and project package manager.

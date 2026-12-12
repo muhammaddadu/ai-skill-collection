@@ -1,9 +1,10 @@
 ---
 name: expo-cicd-workflows
-description: Helps understand and write EAS workflow YAML files for Expo projects. Use this skill when the user asks about CI/CD or workflows in an Expo or EAS context, mentions .eas/workflows/, or wants help with EAS build pipelines or deployment automation.
+description: "Write or troubleshoot EAS workflow YAML in .eas/workflows for Expo build, test and deployment automation."
 allowed-tools: "Read,Write,Bash(node:*)"
-version: 1.0.0
 license: MIT License
+metadata:
+  version: 1.0.0
 ---
 
 # EAS Workflows Skill

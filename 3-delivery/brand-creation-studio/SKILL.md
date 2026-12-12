@@ -9,6 +9,8 @@ metadata:
 
 # Brand Creation Studio
 
+Use British English for new copy unless the brief or target locale requires another variety. Preserve approved wording, proper names and exact product labels.
+
 ## Purpose
 
 Use this skill to create a new brand, rebrand an organisation, refresh an identity, explore visual directions, or produce a brand-identity presentation that shows the full creative journey.

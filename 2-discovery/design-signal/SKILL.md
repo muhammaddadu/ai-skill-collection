@@ -1,8 +1,9 @@
 ---
 name: design-signal
-description: "Declare design confidence at a 30/60/90% Design Signal checkpoint with the evidence that justifies it, so design risk closes in step with the PRD. Use when running a design checkpoint, assessing design readiness, or gating the move to PRD Storming/Norming/PI Planning. Do NOT use for building UI (cleanui) or writing the PRD (prd-development)."
-type: component
-domain: 2-discovery
+description: "Assess evidence for the 30/60/90% Design Signal checkpoints, identify unresolved design risk and advise on readiness for PRD or planning milestones."
+metadata:
+  type: component
+  domain: 2-discovery
 ---
 
 # Design Signal (30/60/90 checkpoints)

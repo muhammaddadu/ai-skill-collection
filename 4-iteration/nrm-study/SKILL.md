@@ -1,8 +1,9 @@
 ---
 name: nrm-study
-description: "Plan and run a net revenue management (NRM) study for a restaurant or retail business: data foundation, consumer research, menu architecture, pricing, promotions, and an owned, tested initiative plan. Use when asked to run an NRM, pricing, menu-mix or promo study. Do NOT use for SaaS pricing (finance-based-pricing-advisor)."
-type: workflow
-domain: 4-iteration
+description: "Run a restaurant or retail net revenue management study covering menu mix, pricing, promotions and pilot measurement. Use finance-based-pricing-advisor for SaaS pricing."
+metadata:
+  type: workflow
+  domain: 4-iteration
 ---
 
 # NRM study

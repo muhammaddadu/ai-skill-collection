@@ -1,8 +1,9 @@
 ---
 name: tech-spec
-description: "Write an engineering tech spec (design doc / RFC) that turns an approved PRD into an implementable design. Use when turning a PRD or epic into a design doc, writing an RFC, or answering 'how should we build this'. Do NOT use for product requirements (prd-development) or recording a single architectural decision (adr)."
-type: component
-domain: 2-discovery
+description: "Write an engineering design document, RFC or technical specification for a feature or PRD. Use adr for a single decision and api-design for a contract."
+metadata:
+  type: component
+  domain: 2-discovery
 ---
 
 # Tech Spec

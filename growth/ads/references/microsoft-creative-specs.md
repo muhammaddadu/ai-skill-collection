@@ -2,7 +2,7 @@
 
 <!-- Updated: 2026-03-12 -->
 <!-- Source: platform-specs.md + Microsoft Advertising requirements -->
-<!-- Used by: ads-generate, visual-designer agent -->
+<!-- Used by: /ads generate, visual-designer agent -->
 
 ## Purpose
 

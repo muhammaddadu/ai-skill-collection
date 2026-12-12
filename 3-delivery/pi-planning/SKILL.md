@@ -1,8 +1,9 @@
 ---
 name: pi-planning
-description: "Convert a signed-off, normed PRD into a committed increment: verify design/architecture dev-readiness, draw the MVP cut-line, sequence by risk, cut epics and tickets, mark the PRD Commitment-Ready. Use when planning an increment after Sign-Off 2. Do NOT use for writing the PRD (prd-development) or splitting one epic (epic-breakdown-advisor)."
-type: component
-domain: 3-delivery
+description: "Plan an increment after Sign-Off 2. Check readiness, set the MVP boundary and sequence epics and tickets from the approved PRD."
+metadata:
+  type: component
+  domain: 3-delivery
 ---
 
 # PI Planning
@@ -133,9 +134,7 @@ re-read in week three.
 
 Turn the sequenced slice into tracker-ready work:
 
-1. **Epics** come from `epic-breakdown-advisor` output — one epic per
-   coherent, independently-valuable chunk of the sequence. If an epic fails
-   the INVEST pre-check there, split before ticketing, not after.
+1. **Epics** group coherent outcomes from the agreed sequence. Apply `user-story-splitting` to oversized items before ticketing.
 2. **Stories** follow `user-story` — Mike Cohn format with **Gherkin
    acceptance criteria**. Every ticket carries:
    - its acceptance criteria *in the ticket body* (not a link to a doc that
@@ -143,9 +142,7 @@ Turn the sequenced slice into tracker-ready work:
    - a **link back to the PRD section** it implements — the traceability that
      lets anyone ask "why does this ticket exist" and get the signed-off
      answer.
-3. **Create the tickets in the team's tracker** as part of this session — a
-   plan whose tickets exist only in the plan document is a plan nobody
-   executes.
+3. **Prepare tracker-ready tickets.** Create or update live tickets only when authorised. Check for existing IDs before writing and verify saved changes afterwards.
 4. **For AI-agent execution**, run `../ralph/` to convert the PRD into
    `prd.json` so the Ralph loop can pick up the committed scope directly.
    The ticket acceptance criteria and the prd.json stories must agree — same

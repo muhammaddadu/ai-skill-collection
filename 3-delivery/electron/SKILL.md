@@ -1,10 +1,11 @@
 ---
 name: electron
 description: "Build, secure, and package Electron desktop apps with a main/preload/renderer split, typed IPC, strict CSP, correct app naming, and electron-builder or Forge distribution. Use for Electron architecture, IPC, security, menus, naming, signing, or packaging. Do NOT use for web-only React UI or Expo/React Native."
-type: component
-domain: 3-delivery
-tested_date: 2026-07-09
-requires: "electron >= 28"
+metadata:
+  type: component
+  domain: 3-delivery
+  tested_date: 2026-07-09
+  requires: "electron >= 28"
 ---
 
 # Electron — desktop app architecture, security, and packaging

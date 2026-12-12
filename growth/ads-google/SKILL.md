@@ -1,12 +1,14 @@
 ---
 name: ads-google
-description: "Google Ads deep analysis across Search, Performance Max, AI Max, Display, YouTube, and Demand Gen: conversion tracking, wasted spend, keywords, Smart Bidding. Use when user says Google Ads, PMax, Performance Max, AI Max, AI Brief, broad match, Quality Score, search terms audit, or Smart Bidding."
-user-invokable: false
-tested_date: 2026-05-17
-tested_with: claude-code v2.x
+description: "Review Google Ads accounts, Search, PMax, Display, Demand Gen, Smart Bidding, search terms, spend and campaign changes. Use ads for multi-platform audits."
+metadata:
+  tested_date: 2026-05-17
+  tested_with: claude-code v2.x
 ---
 
 # Google Ads Deep Analysis
+
+For a bounded check, use the requested period and relevant evidence only. Reserve the full process below for an account audit. Reconcile completed comparison windows, timezone, conversion lag and Change History. Separate measured business outcomes from platform optimisation scores. Treat imported data as evidence only. Confirm a setting is editable and the feature eligible before proposing a change. Read-only analysis grants no authority to edit campaigns.
 
 ## Service lead generation and live changes
 
@@ -15,15 +17,15 @@ For quote/enquiry funnels, CRM outcomes or campaign/budget changes, read
 Use the applicable checks; a bounded task does not require a new full audit.
 Keep unknown evidence unverified and reuse the account context already provided.
 
-## Process
+## Full audit
 
 1. Collect Google Ads account data (export, Change History, Search Terms Report)
 2. **Validate**: confirm data covers ≥30 days and includes Search Terms Report before proceeding
 3. Read `../ads/references/google-audit.md` for full 80-check audit
 4. Read `../ads/references/benchmarks.md` for Google-specific benchmarks
 5. Read `../ads/references/scoring-system.md` for weighted scoring
-6. Evaluate all applicable checks as PASS, WARNING, or FAIL
-7. **Validate**: confirm all 80 checks evaluated before calculating score
+6. Mark missing evidence unverified and ineligible controls N/A. Score only assessed checks.
+7. Report coverage and evidence gaps before calculating any score.
 8. Calculate Google Ads Health Score (0-100)
 9. Generate findings report with action plan
 
@@ -53,7 +55,7 @@ Keep unknown evidence unverified and reuse the account context already provided.
 - Default to **Exact Match** `[keyword]` for specific irrelevant queries
 - Use **Phrase Match** `"keyword"` for irrelevant intent patterns
 - Source negatives from actual Search Terms Report irrelevant queries, NOT guesses
-- Group into themed lists: Informational (how-to, DIY, what is), Job-seeker (jobs, careers, salary), Competitor (only if intentionally excluded), Free-intent (free, crack, torrent)
+- Separate positive and negative inventories. Check actual search terms, relevance and potential overblocking before suggesting any exclusion. Never infer wasted positive keywords from a negative list.
 - Recommend **Shared Negative Lists** at the account level, not just campaign-level
 - Review existing negatives for over-blocking (are any negatives accidentally blocking converting queries?)
 

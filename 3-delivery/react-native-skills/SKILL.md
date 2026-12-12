@@ -1,9 +1,10 @@
 ---
 name: react-native-skills
-description: "Impact-ranked React Native/Expo performance rules from Vercel — list/scroll performance, Reanimated animations, images, native modules, navigation. Use when building or optimizing React Native/Expo app code. Do NOT use for Expo APIs, builds, or deployment (the `expo-*` skills) or React web (`react-best-practices`)."
-type: component
-domain: 3-delivery
+description: "Optimise React Native and Expo performance, lists, images, animations and native interactions. Use building-native-ui to construct Expo Router screens."
 license: MIT
+metadata:
+  type: component
+  domain: 3-delivery
 ---
 
 # React Native Skills

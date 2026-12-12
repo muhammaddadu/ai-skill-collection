@@ -1,7 +1,7 @@
 # Image Generation Providers
 
 <!-- Updated: 2026-04-01 -->
-<!-- Used by: ads-generate, ads-photoshoot, visual-design phase -->
+<!-- Used by: /ads generate, /ads photoshoot, visual-design phase -->
 
 ## Codex default: imagegen
 
@@ -86,7 +86,7 @@ Note: Gemini does not natively support 1.91:1. Use 16:9 and crop to 1200x628 for
 ### Brand Presets
 
 banana supports brand presets stored at `~/.banana/presets/NAME.json`.
-The ads-generate skill auto-creates a preset from brand-profile.json before generation.
+When supported, /ads generate creates a preset from brand-profile.json before generation.
 
 Preset schema:
 - colors: array of hex values from brand DNA
@@ -98,7 +98,7 @@ Preset schema:
 ### Cost Tracking
 
 banana logs all generations to `~/.banana/costs.json`.
-ads-generate reads this after generation and includes cost summary in generation-manifest.json.
+/ads generate reads this after generation and includes cost summary in generation-manifest.json.
 
 ---
 

@@ -1,9 +1,10 @@
 ---
 name: postgres-best-practices
-description: "Priority-ranked Postgres best practices: query performance and indexing, connection management and pooling, schema design, Row-Level Security, locking and concurrency. Use when writing or reviewing SQL or Postgres schema, fixing slow queries, or planning migrations. Do NOT use for API contract design (`api-design`) or managed-DB provisioning."
-type: component
-domain: 3-delivery
+description: "Optimise PostgreSQL queries, indexes, schema, locking, pooling and row-level security. Use for SQL reviews, performance investigations and migrations."
 license: MIT
+metadata:
+  type: component
+  domain: 3-delivery
 ---
 
 # Postgres Best Practices

@@ -1,9 +1,11 @@
 ---
 name: design-taste-frontend
-description: "Design, implement and critique public-facing marketing websites, landing pages, campaigns and portfolios. Use for brand-led redesigns, service enquiries, conversion journeys and editorial, industrial, tactile or cinematic art direction. Includes marketing mockups, implementation from an approved visual, and copy and accessibility review."
+description: "Design, implement or critique marketing websites, landing pages and portfolios. Replace generic AI styling with distinctive brand-led composition, copy and motion. Includes mockups, implementation from an approved reference, accessibility and ADHD-friendly reading flow."
 ---
 
 # Marketing sites and portfolios
+
+Use British English for new copy unless the brief or target locale requires another variety. Preserve approved wording, proper names and exact product labels.
 
 ## When the requested output is narrower
 
@@ -16,6 +18,8 @@ Use the matching procedure within this skill. Stop when the user has the request
 | Audit web source for accessibility and interaction issues | [Review the guidelines and reproduce findings](../cleanui/references/accessibility-audit.md) |
 | Find palette, typography, chart or platform options | [Search the local catalog](../cleanui/references/catalog.md) |
 | Document an existing system as DESIGN.md | [Extract tokens and component behavior](../cleanui/references/document-system.md) |
+
+For a page that feels generic or AI-generated, test what still identifies the offer when the logo is covered. Give the strongest real evidence a layout suited to its content. Use the [attention and anti-slop review](../cleanui/references/attention-and-specificity.md) for these requests.
 
 ## Build or redesign the page
 

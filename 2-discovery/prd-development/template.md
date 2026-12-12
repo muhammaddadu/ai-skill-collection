@@ -43,10 +43,10 @@
 > | **TAM/SAM/SOM Calculator** (`tam-sam-som-calculator`) | Section 4 — Strategic Context |
 > | **Positioning Statement** (`positioning-statement`) | Section 4 — Strategic Context |
 > | **Opportunity Solution Tree** (`opportunity-solution-tree`) | Section 1 — Executive Summary; Section 5 — Solution Overview |
-> | **User Story Mapping Workshop** (`user-story-mapping-workshop`) | Section 5 — Solution Overview; Section 7 — User Stories |
+> | **User Story Mapping Workshop** (`user-story-mapping`) | Section 5 — Solution Overview; Section 7 — User Stories |
 > | **PESTEL Analysis** (`pestel-analysis`) | Section 9 — Dependencies & Risks |
 > | **Epic Hypothesis** (`epic-hypothesis`) | Section 7 — User Stories & Requirements |
-> | **Epic Breakdown Advisor** (`epic-breakdown-advisor`) | Section 7 — User Stories & Requirements |
+> | **Epic Breakdown Advisor** (`user-story-splitting`) | Section 7 — User Stories & Requirements |
 > | **User Story** (`user-story`) | Section 7 — User Stories & Requirements |
 > | **Recommendation Canvas** (`recommendation-canvas`) | Stakeholder alignment (pre-PRD or appendix) |
 > | **Stakeholder Mapping** (`stakeholder-mapping`) | Stakeholder alignment (pre-PRD or appendix) |
@@ -326,7 +326,7 @@
 ##### **Contributing Skills:**
 
 > - **Opportunity Solution Tree** (`opportunity-solution-tree`): Generates opportunities and solutions, then recommends the best proof-of-concept to test first. Use as a cross-check — the solution described here should trace back to a validated opportunity on the tree.
-> - **User Story Mapping Workshop** (`user-story-mapping-workshop`): Decomposes the solution into activities, steps, and details to identify release slices. Use for complex features with multiple delivery phases.
+> - **User Story Mapping Workshop** (`user-story-mapping`): Decomposes the solution into activities, steps, and details to identify release slices. Use for complex features with multiple delivery phases.
 
 ##### **Section Activities:**
 
@@ -353,7 +353,7 @@
 
 ### Story Map (optional)
 
-- [Link to story map output from `user-story-mapping-workshop`]
+- [Link to story map output from `user-story-mapping`]
 
 ##### **Before moving on — Section 5 → Section 6:**
 
@@ -437,7 +437,7 @@
 ##### **Contributing Skills:**
 
 > - **Epic Hypothesis** (`epic-hypothesis`): Structures the testable hypothesis that connects the feature to expected outcomes. Write this before breaking down stories.
-> - **Epic Breakdown Advisor** (`epic-breakdown-advisor`): Splits large epics using Richard Lawrence's 9 patterns — workflow steps, business rule variations, CRUD operations, etc.
+> - **Epic Breakdown Advisor** (`user-story-splitting`): Splits large epics using the story splitting patterns — workflow steps, business rule variations, CRUD operations, etc.
 > - **User Story** (`user-story`): Mike Cohn format with Gherkin acceptance criteria and anti-pattern checks.
 > - **User Story Splitting** (`user-story-splitting`): Further decomposes stories that are still too large for a single sprint.
 
@@ -561,7 +561,7 @@ As a [persona], I want [capability], so that [outcome].
 
 > - **PESTEL Analysis** (`pestel-analysis`): Surfaces political, economic, social, technological, environmental, and legal risks from the external environment. Use to identify which external factors are most likely to shift during the product lifecycle.
 > - **Feature Investment Advisor** (`feature-investment-advisor`): Assesses feasibility and viability risks as part of the build/don't-build recommendation.
-> - **POL Probe Advisor** (`pol-probe-advisor`): Recommends which prototype type to run based on your hypothesis and risk level — useful for mitigating value and usability risks cheaply before committing to full build.
+> - **POL Probe Advisor** (`pol-probe`): Recommends which prototype type to run based on your hypothesis and risk level — useful for mitigating value and usability risks cheaply before committing to full build.
 
 ##### **Section Activities:**
 

@@ -1,9 +1,10 @@
 ---
 name: recommendation-canvas
 description: Evaluate an AI product idea across outcomes, hypotheses, risks, and positioning. Use when deciding whether an AI solution deserves investment or recommendation.
-intent: >-
-  Evaluate and propose AI product solutions using a structured canvas that assesses business outcomes, customer outcomes, problem framing, solution hypotheses, positioning, risks, and value justification. Use this to build a comprehensive, defensible recommendation for stakeholders and decision-makers—especially when proposing AI-powered features or products that carry higher uncertainty and risk.
-type: component
+metadata:
+  intent: >-
+    Evaluate and propose AI product solutions using a structured canvas that assesses business outcomes, customer outcomes, problem framing, solution hypotheses, positioning, risks, and value justification. Use this to build a comprehensive, defensible recommendation for stakeholders and decision-makers—especially when proposing AI-powered features or products that carry higher uncertainty and risk.
+  type: component
 ---
 
 
@@ -67,8 +68,8 @@ Use `template.md` for the full fill-in structure.
 
 ### Step 1: Gather Context
 Before filling out the canvas, ensure you have:
-- **Problem understanding:** User research, pain points (reference `skills/problem-statement/SKILL.md`)
-- **Persona clarity:** Who experiences the problem? (reference `skills/proto-persona/SKILL.md`)
+- **Problem understanding:** User research, pain points (reference `problem-statement`)
+- **Persona clarity:** Who experiences the problem? (reference `proto-persona`)
 - **Market context:** Competitive landscape, category positioning
 - **Business constraints:** Budget, timelines, strategic priorities
 
@@ -116,7 +117,7 @@ What's in it for the customer? Use this format:
 ---
 
 ### Step 3: Frame the Problem
-Use the problem framing narrative from `skills/problem-statement/SKILL.md`:
+Use the problem framing narrative from `problem-statement`:
 
 ```markdown
 ## The Problem Statement
@@ -136,7 +137,7 @@ Use the problem framing narrative from `skills/problem-statement/SKILL.md`:
 ### Step 4: Define the Solution Hypothesis
 
 #### Hypothesis Statement
-Use the epic hypothesis format from `skills/epic-hypothesis/SKILL.md`:
+Use the epic hypothesis format from `epic-hypothesis`:
 
 ```markdown
 ## Solution Hypothesis
@@ -184,7 +185,7 @@ Define validation measures:
 ---
 
 ### Step 5: Define Positioning
-Use the positioning statement format from `skills/positioning-statement/SKILL.md`:
+Use the positioning statement format from `positioning-statement`:
 
 ```markdown
 ## Positioning Statement
@@ -363,11 +364,11 @@ Mini example excerpt:
 ## References
 
 ### Related Skills
-- `skills/problem-statement/SKILL.md` — Informs the problem narrative
-- `skills/epic-hypothesis/SKILL.md` — Informs the solution hypothesis structure
-- `skills/positioning-statement/SKILL.md` — Informs positioning section
-- `skills/proto-persona/SKILL.md` — Defines target persona
-- `skills/jobs-to-be-done/SKILL.md` — Informs customer outcomes
+- `problem-statement` — Informs the problem narrative
+- `epic-hypothesis` — Informs the solution hypothesis structure
+- `positioning-statement` — Informs positioning section
+- `proto-persona` — Defines target persona
+- `jobs-to-be-done` — Informs customer outcomes
 
 ### External Frameworks
 - Osterwalder's Value Proposition Canvas — Influences problem/solution framing
@@ -383,6 +384,4 @@ Mini example excerpt:
 ---
 
 **Skill type:** Component
-**Suggested filename:** `recommendation-canvas.md`
-**Suggested placement:** `/skills/components/`
-**Dependencies:** References `skills/problem-statement/SKILL.md`, `skills/epic-hypothesis/SKILL.md`, `skills/positioning-statement/SKILL.md`, `skills/proto-persona/SKILL.md`, `skills/jobs-to-be-done/SKILL.md`
+**Dependencies:** References `problem-statement`, `epic-hypothesis`, `positioning-statement`, `proto-persona`, `jobs-to-be-done`

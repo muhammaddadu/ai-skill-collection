@@ -1,8 +1,9 @@
 ---
 name: learn-iterate
-description: "Run the post-release learning checkpoint: score what shipped against the PRD's success criteria, extract insights, decide persevere/iterate/expand/kill, and update the PRD so the next cycle starts from evidence. Use when a release is past its post-launch checkpoint date. Do NOT use for operational incidents (incident-postmortem)."
-type: component
-domain: 4-iteration
+description: "Evaluate a release against PRD success criteria, decide whether to iterate, expand or stop, and record evidence for the next cycle."
+metadata:
+  type: component
+  domain: 4-iteration
 ---
 
 # Learn & Iterate

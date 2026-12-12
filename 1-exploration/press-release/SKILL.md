@@ -1,11 +1,14 @@
 ---
 name: press-release
 description: Write an Amazon-style press release that defines customer value before building. Use when aligning stakeholders on a new product, feature, or strategic bet.
-intent: >-
-  Create a visionary press release following Amazon's "Working Backwards" methodology to define and communicate a product or feature before building it. Use this to align stakeholders on the customer value proposition, clarify the problem being solved, and test if the product story resonates—treating the press release as a forcing function for clarity and customer-centricity.
-type: component
+metadata:
+  intent: >-
+    Create a visionary press release following Amazon's "Working Backwards" methodology to define and communicate a product or feature before building it. Use this to align stakeholders on the customer value proposition, clarify the problem being solved, and test if the product story resonates—treating the press release as a forcing function for clarity and customer-centricity.
+  type: component
 ---
 
+
+Use British English for new copy unless the brief or target locale requires another variety. Preserve approved wording, proper names and exact product labels.
 
 ## Purpose
 Create a visionary press release following Amazon's "Working Backwards" methodology to define and communicate a product or feature before building it. Use this to align stakeholders on the customer value proposition, clarify the problem being solved, and test if the product story resonates—treating the press release as a forcing function for clarity and customer-centricity.
@@ -73,10 +76,10 @@ Use `template.md` for the full fill-in structure.
 ### Step 1: Gather Context
 Before drafting, ensure you have:
 - **Product/feature description:** What are you building?
-- **Target customer/persona:** Who is this for? (reference `skills/proto-persona/SKILL.md`)
-- **Problem statement:** What customer problem does this solve? (reference `skills/problem-statement/SKILL.md`)
+- **Target customer/persona:** Who is this for? (reference `proto-persona`)
+- **Problem statement:** What customer problem does this solve? (reference `problem-statement`)
 - **Key benefits:** What outcomes does it deliver?
-- **Competitive context:** How is this different from alternatives? (reference `skills/positioning-statement/SKILL.md`)
+- **Competitive context:** How is this different from alternatives? (reference `positioning-statement`)
 - **Company mission/values:** How does this fit the company's vision?
 
 **If missing context:** Run discovery, define the problem statement, or clarify positioning first.
@@ -257,10 +260,10 @@ Mini example excerpt:
 ## References
 
 ### Related Skills
-- `skills/problem-statement/SKILL.md` — Defines the customer problem the press release highlights
-- `skills/positioning-statement/SKILL.md` — Informs the differentiation and value proposition
-- `skills/proto-persona/SKILL.md` — Defines the target customer mentioned in the press release
-- `skills/jobs-to-be-done/SKILL.md` — Informs the customer benefits and outcomes
+- `problem-statement` — Defines the customer problem the press release highlights
+- `positioning-statement` — Informs the differentiation and value proposition
+- `proto-persona` — Defines the target customer mentioned in the press release
+- `jobs-to-be-done` — Informs the customer benefits and outcomes
 
 ### External Frameworks
 - Amazon's Working Backwards process — Origin of the press release-first methodology
@@ -276,6 +279,4 @@ Mini example excerpt:
 ---
 
 **Skill type:** Component
-**Suggested filename:** `press-release.md`
-**Suggested placement:** `/skills/components/`
-**Dependencies:** References `skills/problem-statement/SKILL.md`, `skills/positioning-statement/SKILL.md`, `skills/proto-persona/SKILL.md`, `skills/jobs-to-be-done/SKILL.md`
+**Dependencies:** References `problem-statement`, `positioning-statement`, `proto-persona`, `jobs-to-be-done`

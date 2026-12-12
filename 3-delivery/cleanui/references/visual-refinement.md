@@ -19,6 +19,10 @@ directions before spending on polish. Reuse the user's taste reactions to steer
 the next version. Where selection is delegated, proceed with explicit assumptions
 and a recommendation instead of inserting a new mandatory pause.
 
+## Specificity and focus
+
+During a substantial UI review, apply the relevant [attention and specificity checks](attention-and-specificity.md). Check what the page communicates without its logo, whether the most prominent element deserves that emphasis, and how a person resumes a task. Keep a familiar pattern when it helps. Compare one concrete alternative if the result looks interchangeable. For static concepts limit findings to visible evidence.
+
 ## Evidence before critique
 
 Capture the actual built or generated result, with viewport and state identified.

@@ -12,6 +12,7 @@ Checks:
   5. local Markdown links and explicit script/reference paths resolve
   6. manifests exactly cover every real skill dir
   7. no duplicate skill names across domains
+  8. merged procedures remain reachable and legacy paths stay retired
 
 Exit 0 clean, 1 on any failure. Run from anywhere: `python3 scripts/lint.py`.
 """
@@ -93,6 +94,27 @@ def main():
             elif len(desc) > DESC_CAP:
                 errors.append(f"description {len(desc)}ch > {DESC_CAP}: {rel}")
 
+    merged = {}
+    with open(os.path.join(REPO, "retired", "merged.tsv"), encoding="utf-8") as rows:
+        for row in rows:
+            if not row.strip() or row.startswith("#"):
+                continue
+            parts = row.split()
+            if len(parts) != 4:
+                errors.append(f"invalid migration row: {row.strip()}")
+                continue
+            domain, old, owner, procedure = parts
+            if (old in merged or old in skill_domain or skill_domain.get(owner) != domain
+                    or not re.fullmatch(r"[a-z0-9-]+", old)
+                    or not re.fullmatch(r"[a-z0-9-]+[.]md", procedure)):
+                errors.append(f"invalid migration: {row.strip()}")
+                continue
+            merged[old] = owner
+            resource = f"references/{procedure}"
+            entry = os.path.join(REPO, domain, owner, "SKILL.md")
+            if not os.path.isfile(entry) or f"]({resource})" not in open(entry, encoding="utf-8").read():
+                errors.append(f"missing route for {old}: {owner} -> {resource}")
+
     # content checks: absolute paths, cross-domain refs, and local links
     for s, d in skill_domain.items():
         sdir = os.path.join(REPO, d, s)
@@ -103,6 +125,11 @@ def main():
                 path = os.path.join(root, f)
                 rel = os.path.relpath(path, REPO)
                 text = open(path, encoding="utf-8", errors="ignore").read()
+                for old in re.findall(r"`([a-z0-9-]+)`", text):
+                    if old in merged:
+                        errors.append(f"retired skill in {rel}: {old} (use {merged[old]})")
+                if re.search(r"(?<![/\w])skills/[a-z0-9-]+/SKILL[.]md", text):
+                    errors.append(f"stale installation path in {rel}: use the installed skill name")
                 if ABS_PATH.search(text) and rel not in ABS_PATH_ALLOWLIST:
                     errors.append(f"absolute skill-root path in {rel}")
                 for m in CROSS_REF.finditer(text):

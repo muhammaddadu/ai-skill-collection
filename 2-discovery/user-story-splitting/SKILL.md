@@ -1,18 +1,24 @@
 ---
 name: user-story-splitting
-description: The reference for Humanizing Work story-split patterns — full definitions, examples, anti-patterns, and validation checks for all 12 splitting patterns. Use to look up or apply a specific split pattern to a story or epic. Do NOT use for a guided, question-by-question breakdown session — use epic-breakdown-advisor for that.
-intent: >-
-  Break down large user stories, epics, or features into smaller, independently deliverable stories using systematic splitting patterns. This is the canonical pattern reference: every split pattern is defined here with examples, validation checks, and anti-patterns. Use this to make work more manageable, reduce risk, enable faster feedback cycles, and maintain flow in agile development. This skill applies to user stories, epics, and any work that's too large to complete in a single sprint. For a facilitated, interactive breakdown session, use epic-breakdown-advisor, which delegates pattern definitions to this skill.
-type: component
+description: "Split a large user story or epic into independently deliverable slices. Look up a split pattern, apply it directly or guide an epic breakdown with INVEST checks."
+metadata:
+  intent: >-
+    Break down large user stories, epics, or features into smaller, independently deliverable stories using systematic splitting patterns. This is the canonical pattern reference: every split pattern is defined here with examples, validation checks, and anti-patterns. Use this to make work more manageable, reduce risk, enable faster feedback cycles, and maintain flow in agile development. This skill applies to user stories, epics, and any work that's too large to complete in a single sprint.
+  type: component
 ---
 
+
+## Choose the approach
+
+Use the patterns below for a direct split or lookup. For guided epic breakdown, follow the [INVEST check and diagnostic questions](references/guided.md). Compare the slices with the original acceptance criteria and account for deferred work. Keep required privacy, security and accessibility in every slice.
+
+Reuse decisions and evidence already supplied. For a requested workshop, read `workshop-facilitation` and ask only unresolved questions. For a one-pass result, label assumptions and surface any decision still needed.
 
 ## Purpose
 Break down large user stories, epics, or features into smaller, independently deliverable stories using systematic splitting patterns. Use this to make work more manageable, reduce risk, enable faster feedback cycles, and maintain flow in agile development. This skill applies to user stories, epics, and any work that's too large to complete in a single sprint.
 
 This is not arbitrary slicing—it's strategic decomposition that preserves user value while reducing complexity.
 
-**This skill is the canonical pattern reference.** For a guided, question-by-question session that walks an epic through pattern selection, use [`epic-breakdown-advisor`](../epic-breakdown-advisor/SKILL.md) — it facilitates; this file defines the patterns.
 
 ## Outputs
 **Artifact:** Split recommendation — smaller, independently deliverable stories from an applied split pattern
@@ -68,14 +74,13 @@ Based on Richard Lawrence and Peter Green's "Humanizing Work Guide to Splitting 
 - Story is already small and well-scoped (don't over-split)
 - Splitting would create dependencies that slow delivery
 - The story is a technical task (use engineering task breakdown instead)
-- You want a facilitated conversation rather than a reference — use `epic-breakdown-advisor`
 
 ---
 
 ## Application
 
 ### Step 1: Identify the Original Story
-Start with the story/epic/feature that needs splitting. Ensure it's written using the user story format (reference `skills/user-story/SKILL.md` or `skills/epic-hypothesis/SKILL.md`).
+Start with the story/epic/feature that needs splitting. Ensure it's written using the user story format (reference `user-story` or `epic-hypothesis`).
 
 ```markdown
 ### Original Story:
@@ -233,7 +238,7 @@ Work through the 12 splitting patterns in order. Stop when you find one that app
 ---
 
 #### Pattern 11: Defer Performance
-**Ask:** Can you deliver functional value first and optimize performance/security/scalability later? Split "make it work" from "make it fast."
+**Ask:** Can you deliver functional value first and defer optional performance work while meeting baseline requirements? Split "make it work" from "make it fast."
 
 **Example:**
 - Original: "Real-time search with <100ms response time"
@@ -262,7 +267,7 @@ A spike/TAD answers questions like: Is this technically feasible? Which approach
 
 ### Step 3: Write the Split Stories
 
-For each split, write a complete user story using the format from `skills/user-story/SKILL.md`:
+For each split, write a complete user story using the format from `user-story`:
 
 ```markdown
 ### Split 1 using [Pattern Name]:
@@ -374,15 +379,13 @@ As a team admin, I want to manage team members so that I can control access.
 
 ## Prerequisites
 - A story or epic too large to complete in a single sprint
-- `epic-breakdown-advisor` — the facilitated twin for a guided, question-by-question session
 
 ## References
 
 ### Related Skills
-- `skills/epic-breakdown-advisor/SKILL.md` — Interactive facilitated session that walks an epic through these patterns (INVEST pre-check, guided pattern selection, split evaluation)
-- `skills/user-story/SKILL.md` — Format for writing the split stories
-- `skills/epic-hypothesis/SKILL.md` — Epics often need splitting before becoming stories
-- `skills/jobs-to-be-done/SKILL.md` — Helps identify meaningful splits along user jobs
+- `user-story` — Format for writing the split stories
+- `epic-hypothesis` — Epics often need splitting before becoming stories
+- `jobs-to-be-done` — Helps identify meaningful splits along user jobs
 
 ### External Frameworks
 - Richard Lawrence & Peter Green, *The Humanizing Work Guide to Splitting User Stories* — Origin of the splitting patterns (https://www.humanizingwork.com/the-humanizing-work-guide-to-splitting-user-stories/)
@@ -398,7 +401,4 @@ As a team admin, I want to manage team members so that I can control access.
 ---
 
 **Skill type:** Component
-**Suggested filename:** `user-story-splitting.md`
-**Suggested placement:** `/skills/components/`
-**Dependencies:** References `skills/user-story/SKILL.md`, `skills/epic-hypothesis/SKILL.md`; referenced by `skills/epic-breakdown-advisor/SKILL.md`
 **Applies to:** User stories, epics, and any work that's too large to complete in a single sprint

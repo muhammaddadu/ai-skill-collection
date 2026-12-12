@@ -1,9 +1,10 @@
 ---
 name: epic-hypothesis
 description: Frame an epic as a testable hypothesis with target user, expected outcome, and validation method. Use when defining a major initiative before roadmap, discovery, or delivery planning.
-intent: >-
-  Frame epics as testable hypotheses using an if/then structure that articulates the action or solution, the target beneficiary, the expected outcome, and how you'll validate success. Use this to manage uncertainty in product development by making assumptions explicit, defining lightweight experiments ("tiny acts of discovery"), and establishing measurable success criteria before committing to full build-out.
-type: component
+metadata:
+  intent: >-
+    Frame epics as testable hypotheses using an if/then structure that articulates the action or solution, the target beneficiary, the expected outcome, and how you'll validate success. Use this to manage uncertainty in product development by making assumptions explicit, defining lightweight experiments ("tiny acts of discovery"), and establishing measurable success criteria before committing to full build-out.
+  type: component
 ---
 
 
@@ -73,9 +74,9 @@ Use `template.md` for the full fill-in structure.
 
 ### Step 1: Gather Context
 Before drafting an epic hypothesis, ensure you have:
-- **Problem understanding:** What user problem does this address? (reference `skills/problem-statement/SKILL.md`)
-- **Target persona:** Who benefits? (reference `skills/proto-persona/SKILL.md`)
-- **Jobs-to-be-Done:** What outcome are they trying to achieve? (reference `skills/jobs-to-be-done/SKILL.md`)
+- **Problem understanding:** What user problem does this address? (reference `problem-statement`)
+- **Target persona:** Who benefits? (reference `proto-persona`)
+- **Jobs-to-be-Done:** What outcome are they trying to achieve? (reference `jobs-to-be-done`)
 - **Current alternatives:** What do users do today? (competitors, workarounds, doing nothing)
 
 **If missing context:** Run discovery interviews or problem validation work first.
@@ -96,7 +97,7 @@ Fill in the template:
 
 **Quality checks:**
 - **"If we" is specific:** Not "improve the product" but "add one-click Slack notifications when tasks are assigned"
-- **"For" is a clear persona:** Not "users" but "remote project managers juggling 3+ distributed teams" (reference `skills/proto-persona/SKILL.md`)
+- **"For" is a clear persona:** Not "users" but "remote project managers juggling 3+ distributed teams" (reference `proto-persona`)
 - **"Then we will" is an outcome:** Not "users will have notifications" but "users will respond to task assignments 50% faster"
 
 **Examples:**
@@ -185,7 +186,7 @@ Once the hypothesis is validated, break the epic into user stories:
 ### Epic: [Epic Name]
 
 **Stories:**
-1. [User Story 1 - reference `skills/user-story/SKILL.md`]
+1. [User Story 1 - reference `user-story`]
 2. [User Story 2]
 3. [User Story 3]
 ```
@@ -258,16 +259,16 @@ Mini example excerpt:
 
 ## Next steps
 - `roadmap-planning` — sequence the validated epic against the rest of the roadmap
-- `epic-breakdown-advisor` — split the validated epic into development-ready stories
+- `user-story-splitting` — split the validated epic into development-ready stories
 
 ## References
 
 ### Related Skills
-- `skills/problem-statement/SKILL.md` — Hypothesis should address a validated problem
-- `skills/proto-persona/SKILL.md` — Defines the "for [persona]" section
-- `skills/jobs-to-be-done/SKILL.md` — Informs the "then we will" outcome
-- `skills/user-story/SKILL.md` — Validated epics decompose into user stories
-- `skills/user-story-splitting/SKILL.md` — How to break validated epics into stories
+- `problem-statement` — Hypothesis should address a validated problem
+- `proto-persona` — Defines the "for [persona]" section
+- `jobs-to-be-done` — Informs the "then we will" outcome
+- `user-story` — Validated epics decompose into user stories
+- `user-story-splitting` — How to break validated epics into stories
 
 ### External Frameworks
 - Tim Herbig, *Lean UX Hypothesis Statement* — Origin of if/then hypothesis format
@@ -284,7 +285,5 @@ Mini example excerpt:
 ---
 
 **Skill type:** Component
-**Suggested filename:** `epic-hypothesis.md`
-**Suggested placement:** `/skills/components/`
-**Dependencies:** References `skills/problem-statement/SKILL.md`, `skills/proto-persona/SKILL.md`, `skills/jobs-to-be-done/SKILL.md`
-**Used by:** `skills/user-story/SKILL.md`, `skills/user-story-splitting/SKILL.md`
+**Dependencies:** References `problem-statement`, `proto-persona`, `jobs-to-be-done`
+**Used by:** `user-story`, `user-story-splitting`

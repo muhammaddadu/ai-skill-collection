@@ -1,9 +1,10 @@
 ---
 name: tam-sam-som-calculator
 description: Calculate TAM, SAM, and SOM with explicit assumptions, methods, and caveats. Use when sizing a market for a product idea, business case, or executive review.
-intent: >-
-  Guide product managers through calculating Total Addressable Market (TAM), Serviceable Available Market (SAM), and Serviceable Obtainable Market (SOM) for a product idea by asking adaptive, contextually relevant questions. Use this to build defensible market size estimates backed by real-world citations, economic projections, and population data—essential for pitching to investors, securing budget, or validating product-market fit.
-type: interactive
+metadata:
+  intent: >-
+    Guide product managers through calculating Total Addressable Market (TAM), Serviceable Available Market (SAM), and Serviceable Obtainable Market (SOM) for a product idea by asking adaptive, contextually relevant questions. Use this to build defensible market size estimates backed by real-world citations, economic projections, and population data—essential for pitching to investors, securing budget, or validating product-market fit.
+  type: interactive
 ---
 
 
@@ -368,12 +369,12 @@ Mini example excerpt:
 ## References
 
 ### Related Skills
-- `skills/positioning-statement/SKILL.md` — TAM/SAM/SOM informs "For [target]" segment size
-- `skills/problem-statement/SKILL.md` — Problem space defines the market
-- `skills/recommendation-canvas/SKILL.md` — Market sizing informs business outcome projections
+- `positioning-statement` — TAM/SAM/SOM informs "For [target]" segment size
+- `problem-statement` — Problem space defines the market
+- `recommendation-canvas` — Market sizing informs business outcome projections
 
 ### Optional Helpers
-- `skills/tam-sam-som-calculator/scripts/market-sizing.py` — Deterministic TAM/SAM/SOM calculator (no network access)
+- `scripts/market-sizing.py` — Deterministic TAM/SAM/SOM calculator (no network access)
 
 ### External Frameworks
 - Steve Blank, *The Four Steps to the Epiphany* (2005) — Market sizing for startups
@@ -390,6 +391,4 @@ Mini example excerpt:
 ---
 
 **Skill type:** Interactive
-**Suggested filename:** `tam-sam-som-calculator.md`
-**Suggested placement:** `/skills/interactive/`
 **Dependencies:** None (standalone interactive skill)

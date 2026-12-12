@@ -1,8 +1,9 @@
 ---
 name: upgrading-expo
-description: Guidelines for upgrading Expo SDK versions and fixing dependency issues
-version: 1.0.0
+description: "Upgrade an Expo SDK, resolve incompatible dependencies and plan native migrations. Use expo-deployment for shipping a build."
 license: MIT
+metadata:
+  version: 1.0.0
 ---
 
 ## References
@@ -15,34 +16,13 @@ license: MIT
 - ./references/expo-av-to-video.md -- SDK +55: Migrate video playback from expo-av to expo-video
 - ./references/react-navigation-to-expo-router.md -- SDK +56: Migrate `@react-navigation/*` imports to `expo-router` entry points (codemod + manual mapping)
 
-## Beta/Preview Releases
+## Select the release
 
-Beta versions use `.preview` suffix (e.g., `55.0.0-preview.2`), published under `@next` tag.
+Inspect the installed SDK, package manager, lockfile, workspace, native ownership and requested target. Check [Expo upgrade guidance](https://docs.expo.dev/workflow/upgrading-expo-sdk-walkthrough/) and release notes for each major. Compare `npm view expo dist-tags` with the target and the [Expo versions](https://exp.host/--/api/v2/versions) entry. Preview versions can lack a suffix. Use a preview only when requested.
 
-Check if latest is beta: https://exp.host/--/api/v2/versions (look for `-preview` in `expoVersion`)
+## Upgrade and verify
 
-```bash
-npx expo install expo@next --fix  # install beta
-```
-
-## Step-by-Step Upgrade Process
-
-1. Upgrade Expo and dependencies
-
-```bash
-npx expo install expo@latest
-npx expo install --fix
-```
-
-2. Run diagnostics: `npx expo-doctor`
-
-3. Clear caches and reinstall
-
-```bash
-npx expo export -p ios --clear
-rm -rf node_modules .expo
-watchman watch-del-all
-```
+Upgrade one supported SDK step at a time. Install the selected Expo range with the project's package manager, then run `npx expo install --fix` and `npx expo-doctor`. Review dependency and lockfile changes. Run project tests, export or build affected targets and exercise changed native features. Record which devices or simulators were actually tested. Investigate specific cache failures locally before clearing caches. Avoid resetting unrelated projects or global watchers.
 
 ## Breaking Changes Checklist
 
@@ -52,35 +32,11 @@ watchman watch-del-all
 - Test all camera, audio, and video features
 - Verify navigation still works correctly
 
-## Prebuild for Native Changes
+## Native projects and cleanup
 
-**First check if `ios/` and `android/` directories exist in the project.** If neither directory exists, the project uses Continuous Native Generation (CNG) and native projects are regenerated at build time — skip this section and "Clear caches for bare workflow" entirely.
+Check whether native folders are generated or maintained by hand using version control, build scripts, plugins and project documentation. Directory presence alone is inconclusive. Use a clean prebuild only for reproducible generated projects with recoverable changes and authority to regenerate. For hand-maintained native code, apply the appropriate native upgrade diff and verify platform builds.
 
-If upgrading requires native changes:
-
-```bash
-npx expo prebuild --clean
-```
-
-This regenerates the `ios` and `android` directories. Ensure the project is not a bare workflow app before running this command.
-
-## Clear caches for bare workflow
-
-These steps only apply when `ios/` and/or `android/` directories exist in the project:
-
-- Clear the cocoapods cache for iOS: `cd ios && pod install --repo-update`
-- Clear derived data for Xcode: `npx expo run:ios --no-build-cache`
-- Clear the Gradle cache for Android: `cd android && ./gradlew clean`
-
-## Housekeeping
-
-- Review release notes for the target SDK version at https://expo.dev/changelog
-- If using Expo SDK 54 or later, ensure react-native-worklets is installed — this is required for react-native-reanimated to work.
-- Enable React Compiler in SDK 54+ by adding `"experiments": { "reactCompiler": true }` to app.json — it's stable and recommended
-- Delete sdkVersion from `app.json` to let Expo manage it automatically
-- Remove implicit packages from `package.json`: `@babel/core`, `babel-preset-expo`, `expo-constants`.
-- If the babel.config.js only contains 'babel-preset-expo', delete the file
-- If the metro.config.js only contains expo defaults, delete the file
+Treat the notes below as version-specific migration candidates. Check usage and the target release notes before replacing packages or removing patches, configuration or dependencies. Keep optional compiler and engine changes separate from the upgrade.
 
 ## Deprecated Packages
 

@@ -2,7 +2,7 @@
 
 <!-- Updated: 2026-03-12 -->
 <!-- Source: platform-specs.md + Google Ads YouTube requirements -->
-<!-- Used by: ads-generate, visual-designer agent -->
+<!-- Used by: /ads generate, visual-designer agent -->
 
 ## Purpose
 
@@ -130,5 +130,5 @@ Prompt modifier: `"single clear message, product/brand front and center, high re
 Full video ads (MP4) cannot be generated with still image models. Use:
 - the active image-generation tool → thumbnail, companion banner, storyboard frames
 - `/ads generate` → static assets only
-- For video generation → use `/ads generate` with the `ads-youtube` video generation workflow
+- For video generation → use `/ads generate` with a supported video provider if available and authorised
   (requires a separate video-generation API, not covered by still-image tooling)

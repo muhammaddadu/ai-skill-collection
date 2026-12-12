@@ -29,7 +29,7 @@ writing or editing a skill, use these words — don't invent synonyms.
 - **PRD** — product requirements document: problem, users, solution, success
   criteria (`prd-development`).
 - **Epic** — a large initiative, framed as a testable hypothesis
-  (`epic-hypothesis`); split into stories via `epic-breakdown-advisor`.
+  (`epic-hypothesis`); split into stories via `user-story-splitting`.
 - **Story** — smallest development-ready unit with acceptance criteria
   (`user-story`); acceptance criteria are assertions, not vibes.
 - **Tech spec** — engineering design doc / RFC turning a PRD into an

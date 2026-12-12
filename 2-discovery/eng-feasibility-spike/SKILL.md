@@ -1,8 +1,9 @@
 ---
 name: eng-feasibility-spike
-description: "Run a time-boxed spike answering ONE engineering feasibility question with evidence — a throwaway POC, benchmark, or vendor-API probe — so the PRD storms on facts. Use when a PRD assumption needs technical proof or architectural impact must surface before Sign-Off 2. Do NOT use for product/demand validation (pol-probe) or full designs (tech-spec)."
-type: component
-domain: 2-discovery
+description: "Test a specific technical unknown with a time-boxed prototype, benchmark or integration check before committing to a design. Use pol-probe for demand validation."
+metadata:
+  type: component
+  domain: 2-discovery
 ---
 
 # Engineering Feasibility Spike

@@ -29,4 +29,4 @@ Adapted from `prompts/user-story-prompt-template.md` in the `https://github.com/
 
 ## Notes
 - Use only one **When** and one **Then**. Multiple When/Then pairs usually mean the story should be split.
-- If you need multiple outcomes, split the story with `skills/user-story-splitting/SKILL.md`.
+- If you need multiple outcomes, split the story with `user-story-splitting`.

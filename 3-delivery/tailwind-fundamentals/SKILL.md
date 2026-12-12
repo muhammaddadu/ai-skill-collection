@@ -1,9 +1,10 @@
 ---
 name: tailwind-fundamentals
-description: Tailwind CSS concepts and theory — v4 @theme directive, OKLCH colors, container queries, dark mode, responsive patterns — for any stack. Use when styling, theming, or configuring Tailwind itself. Do NOT use for React+shadcn setup (tailwind-v4-shadcn) or Expo (expo-tailwind-setup).
-version: 1.0.0
-tested_date: 2026-07-06
-requires: "Tailwind CSS >= 4, < 5"
+description: "Explain or configure Tailwind CSS themes, tokens, dark mode and responsive styles. Use tailwind-v4-shadcn for shadcn/ui setup and expo-tailwind-setup for Expo."
+metadata:
+  version: 1.0.0
+  tested_date: 2026-07-06
+  requires: "Tailwind CSS >= 4, < 5"
 ---
 
 # Tailwind CSS Development

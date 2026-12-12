@@ -1,20 +1,27 @@
 ---
 name: positioning-statement
-description: "Write a Geoffrey Moore positioning statement from known audience, need, category, benefit, and differentiation. Use to synthesize positioning; use `positioning-workshop` when those choices need discussion."
-intent: >-
-  Create a Geoffrey Moore-style positioning statement that clearly articulates who your product serves, what need it addresses, how it's categorized, what benefit it delivers, and how it differs from alternatives. Use this when you need to align stakeholders on product strategy, guide messaging, or test if your value proposition is crisp and defensible.
-type: component
-theme: strategy-positioning
-best_for:
-  - "Defining your product's market position clearly for the first time"
-  - "Differentiating from specific competitors in your messaging"
-  - "Aligning your team on who you serve, what problem you solve, and why you're different"
-scenarios:
-  - "I need to write a positioning statement for a new B2B SaaS product targeting mid-market HR teams"
-  - "Our positioning feels generic and I need to sharpen it against two specific competitors"
-estimated_time: "10-15 min"
+description: "Write a Geoffrey Moore positioning statement or run a positioning workshop to agree the target customer, need, category, benefit and differentiation."
+metadata:
+  intent: >-
+    Create a Geoffrey Moore-style positioning statement that clearly articulates who your product serves, what need it addresses, how it's categorized, what benefit it delivers, and how it differs from alternatives. Use this when you need to align stakeholders on product strategy, guide messaging, or test if your value proposition is crisp and defensible.
+  type: component
+  theme: strategy-positioning
+  best_for:
+    - "Defining your product's market position clearly for the first time"
+    - "Differentiating from specific competitors in your messaging"
+    - "Aligning your team on who you serve, what problem you solve, and why you're different"
+  scenarios:
+    - "I need to write a positioning statement for a new B2B SaaS product targeting mid-market HR teams"
+    - "Our positioning feels generic and I need to sharpen it against two specific competitors"
+  estimated_time: "10-15 min"
 ---
 
+
+## Choose the approach
+
+When the audience and alternatives are known, write the statement directly. For a positioning workshop, use the [guided questions](references/workshop.md) to resolve disputed choices. Test the differentiator against the strongest alternative, including doing nothing. Mark claims that still need customer evidence.
+
+Reuse decisions and evidence already supplied. For a requested workshop, read `workshop-facilitation` and ask only unresolved questions. For a one-pass result, label assumptions and surface any decision still needed.
 
 ## Purpose
 Create a Geoffrey Moore-style positioning statement that clearly articulates who your product serves, what need it addresses, how it's categorized, what benefit it delivers, and how it differs from alternatives. Use this when you need to align stakeholders on product strategy, guide messaging, or test if your value proposition is crisp and defensible.
@@ -76,7 +83,7 @@ Use `template.md` for the full fill-in structure.
 ### Step 1: Gather Context
 Before drafting, ensure you have:
 - **Target customer segment:** Demographics, behaviors, role (not just "SMBs" or "developers")
-- **Underserved need:** Pains, gains, jobs-to-be-done (reference `skills/jobs-to-be-done/SKILL.md` if needed)
+- **Underserved need:** Pains, gains, jobs-to-be-done (reference `jobs-to-be-done` if needed)
 - **Product category:** How buyers mentally file your solution (CRM, analytics platform, etc.)
 - **Competitive landscape:** Direct competitors AND substitute behaviors (e.g., "Excel" is often the real competitor)
 
@@ -216,23 +223,19 @@ Mini example excerpt:
 ## Next steps
 - `press-release` — turn the positioning into a working-backwards narrative
 - `roadmap-planning` — use the positioning as a strategic input to sequencing
-- `positioning-workshop` — the facilitated twin when inputs are still fuzzy
 
 ## References
 
 ### Related Skills
-- `skills/problem-statement/SKILL.md` — Defines the problem positioning addresses
-- `skills/jobs-to-be-done/SKILL.md` — Informs the "that need" statement
-- `skills/proto-persona/SKILL.md` — Defines the "For [target]" segment
-- `skills/press-release/SKILL.md` — Positioning informs press release messaging
+- `problem-statement` — Defines the problem positioning addresses
+- `jobs-to-be-done` — Informs the "that need" statement
+- `proto-persona` — Defines the "For [target]" segment
+- `press-release` — Positioning informs press release messaging
 
 ### External Frameworks
 - Geoffrey Moore, *Crossing the Chasm* (1991) — Origin of this framework
 - April Dunford, *Obviously Awesome* (2019) — Modern positioning playbook
 - Al Ries & Jack Trout, *Positioning: The Battle for Your Mind* (1981) — Foundational positioning theory
-
-### Dean's Work
-- [Link to relevant Dean Peters' Substack articles if applicable]
 
 ### Provenance
 - Adapted from `prompts/positioning-statement.md` in the `https://github.com/deanpeters/product-manager-prompts` repo.
@@ -240,6 +243,4 @@ Mini example excerpt:
 ---
 
 **Skill type:** Component
-**Suggested filename:** `positioning-statement.md`
-**Suggested placement:** `/skills/components/`
-**Dependencies:** References `skills/problem-statement/SKILL.md`, `skills/jobs-to-be-done/SKILL.md`, `skills/proto-persona/SKILL.md`
+**Dependencies:** References `problem-statement`, `jobs-to-be-done`, `proto-persona`

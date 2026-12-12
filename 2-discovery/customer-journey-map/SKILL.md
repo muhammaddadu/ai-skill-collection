@@ -1,20 +1,27 @@
 ---
 name: customer-journey-map
-description: "Create a customer journey map from available research: stages, touchpoints, actions, emotions, and metrics. Use when inputs are ready; use `customer-journey-mapping-workshop` to elicit missing journey context interactively."
-intent: >-
-  Create a comprehensive customer journey map that visualizes how customers interact with your brand across all stages—from awareness to loyalty—documenting their actions, touchpoints, emotions, KPIs, business goals, and teams involved at each stage. Use this to identify pain points, align cross-functional teams, and systematically improve the customer experience to achieve business objectives.
-type: component
-theme: workshops-facilitation
-best_for:
-  - "Mapping the full customer experience across all touchpoints"
-  - "Aligning cross-functional teams on the end-to-end customer journey"
-  - "Identifying pain points and opportunities by stage with measurable KPIs"
-scenarios:
-  - "I need to map the customer journey for our B2B SaaS onboarding experience from signup to first value"
-  - "Create a journey map for a PM leader evaluating our skills repo — from discovery through loyalty"
-estimated_time: "20-30 min"
+description: "Map customer experience across touchpoints, pain points, emotions and opportunities from research or a guided journey mapping workshop. For backlog release slices use user-story-mapping."
+metadata:
+  intent: >-
+    Create a comprehensive customer journey map that visualizes how customers interact with your brand across all stages—from awareness to loyalty—documenting their actions, touchpoints, emotions, KPIs, business goals, and teams involved at each stage. Use this to identify pain points, align cross-functional teams, and systematically improve the customer experience to achieve business objectives.
+  type: component
+  theme: workshops-facilitation
+  best_for:
+    - "Mapping the full customer experience across all touchpoints"
+    - "Aligning cross-functional teams on the end-to-end customer journey"
+    - "Identifying pain points and opportunities by stage with measurable KPIs"
+  scenarios:
+    - "I need to map the customer journey for our B2B SaaS onboarding experience from signup to first value"
+    - "Create a journey map for a PM leader evaluating our skills repo — from discovery through loyalty"
+  estimated_time: "20-30 min"
 ---
 
+
+## Choose the approach
+
+Map one actor and scenario from the supplied evidence. Use the [journey workshop](references/workshop.md) for guided discovery. Distinguish observed behaviour and quotes from inferred emotions. Label gaps and propose how to validate them.
+
+Reuse decisions and evidence already supplied. For a requested workshop, read `workshop-facilitation` and ask only unresolved questions. For a one-pass result, label assumptions and surface any decision still needed.
 
 ## Purpose
 Create a comprehensive customer journey map that visualizes how customers interact with your brand across all stages—from awareness to loyalty—documenting their actions, touchpoints, emotions, KPIs, business goals, and teams involved at each stage. Use this to identify pain points, align cross-functional teams, and systematically improve the customer experience to achieve business objectives.
@@ -81,7 +88,7 @@ Use `template.md` for the full fill-in structure.
 
 Before mapping, ensure you have:
 1. **Key stakeholders:** Marketing, sales, product, customer service representatives
-2. **Buyer personas:** Detailed personas with demographics, psychographics, goals, challenges (reference `skills/proto-persona/SKILL.md`)
+2. **Buyer personas:** Detailed personas with demographics, psychographics, goals, challenges (reference `proto-persona`)
 3. **Defined stages:** Main stages of your buying process (typically: Awareness, Consideration, Decision, Service, Loyalty)
 4. **Touchpoint inventory:** All places customers interact with your brand (website, social, email, store, support, etc.)
 
@@ -336,10 +343,10 @@ Mini example excerpt:
 ## References
 
 ### Related Skills
-- `skills/proto-persona/SKILL.md` — Defines the persona for the journey map
-- `skills/jobs-to-be-done/SKILL.md` — Informs customer actions and goals
-- `skills/problem-statement/SKILL.md` — Identifies pain points at each stage
-- `skills/user-story-mapping/SKILL.md` — Complementary (story mapping focuses on product usage, journey mapping covers all touchpoints)
+- `proto-persona` — Defines the persona for the journey map
+- `jobs-to-be-done` — Informs customer actions and goals
+- `problem-statement` — Identifies pain points at each stage
+- `user-story-mapping` — Complementary (story mapping focuses on product usage, journey mapping covers all touchpoints)
 
 ### External Frameworks
 - NNGroup, *Customer Journey Mapping* (2016) — Foundational framework
@@ -355,6 +362,4 @@ Mini example excerpt:
 ---
 
 **Skill type:** Component
-**Suggested filename:** `customer-journey-map.md`
-**Suggested placement:** `/skills/components/`
-**Dependencies:** References `skills/proto-persona/SKILL.md`, `skills/jobs-to-be-done/SKILL.md`, `skills/problem-statement/SKILL.md`
+**Dependencies:** References `proto-persona`, `jobs-to-be-done`, `problem-statement`

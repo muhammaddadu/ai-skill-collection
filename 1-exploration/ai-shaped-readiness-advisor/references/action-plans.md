@@ -119,7 +119,7 @@ If the user is at Level 1-2, first diagnose context stuffing symptoms:
 - Team can replicate workflow without the owner's involvement
 
 **Related Skills:**
-- `pol-probe-advisor` — Use orchestrated workflows for validation experiments
+- `pol-probe` — Use orchestrated workflows for validation experiments
 
 ---
 

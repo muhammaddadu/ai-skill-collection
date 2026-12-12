@@ -1,8 +1,9 @@
 ---
 name: native-data-fetching
 description: Implement or debug data fetching in React Native and Expo apps, including caching, offline support, authentication, and Expo Router loaders. Use for mobile client networking; use the relevant framework guidance for server or general web networking.
-version: 1.0.0
 license: MIT
+metadata:
+  version: 1.0.0
 ---
 
 # Expo Networking

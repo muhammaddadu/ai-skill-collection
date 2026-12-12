@@ -1,8 +1,9 @@
 ---
 name: expo-deployment
 description: "Deploy Expo apps with EAS to stores, TestFlight, and web; build dev clients, host Expo Router API routes, and monitor EAS Updates. Use when shipping or operating Expo releases; use `expo-cicd-workflows` for CI workflow design."
-version: 1.0.0
 license: MIT
+metadata:
+  version: 1.0.0
 ---
 
 # Deployment

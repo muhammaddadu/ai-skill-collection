@@ -1,12 +1,16 @@
 ---
 name: ads-create
-description: "Campaign concept and copy brief generator for paid ads: reads brand-profile.json and optional audit results, outputs campaign-brief.md. Run after /ads dna, before /ads generate. Use when user says create campaign, campaign brief, ad concepts, write ad copy, or creative brief."
-user-invokable: false
-tested_date: 2026-05-17
-tested_with: claude-code v2.x
+description: "Create paid ad concepts, campaign copy, brand profiles from existing sites, ad images or product photoshoots. Use ads to audit existing creative and brand-creation-studio for a new identity."
+metadata:
+  tested_date: 2026-05-17
+  tested_with: claude-code v2.x
 ---
 
 # Ads Create: Campaign Concept & Copy Brief Generator
+
+Use British English for new copy unless the brief or target locale requires another variety. Preserve approved wording, proper names and exact product labels.
+
+For `/ads dna`, [extract an existing brand](references/dna.md) into `brand-profile.json`. For `/ads generate`, [generate campaign images](references/generate.md). For `/ads photoshoot`, [produce product photography](references/photoshoot.md). Run only the requested steps. Reuse approved assets and respect provider, cost and publishing permissions. For `/ads create` or copy briefs, continue below.
 
 Generates structured campaign concepts and platform-specific copy from your brand
 profile and optional audit data. Outputs `campaign-brief.md` for use by `/ads generate`.

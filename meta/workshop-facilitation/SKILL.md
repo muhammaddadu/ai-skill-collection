@@ -1,99 +1,27 @@
 ---
 name: workshop-facilitation
 description: Facilitate workshop sessions in a one-step, multi-turn flow. Use when an interactive skill needs consistent pacing, options, and progress tracking.
-intent: >-
-  Provide the canonical facilitation pattern for interactive skills: one step at a time, with clear progress, adaptive recommendations at decision points, and predictable interruption handling.
-type: interactive
-theme: workshops-facilitation
-best_for:
-  - "Adding structured facilitation to any PM workshop or guided session"
-  - "Running interactive sessions with numbered recommendations and progress tracking"
-  - "Ensuring your workshops stay on track and end with actionable choices"
-scenarios:
-  - "I want to run a structured positioning workshop with my product team — set up the facilitation protocol"
-  - "Help me facilitate a discovery sprint kickoff with clear questions, options, and progress labels"
-estimated_time: "varies by workshop"
+metadata:
+  intent: >-
+    Provide the canonical facilitation pattern for interactive skills: one step at a time, with clear progress, adaptive recommendations at decision points, and predictable interruption handling.
+  type: interactive
+  theme: workshops-facilitation
+  best_for:
+    - "Adding structured facilitation to any PM workshop or guided session"
+    - "Running interactive sessions with numbered recommendations and progress tracking"
+    - "Ensuring your workshops stay on track and end with actionable choices"
+  scenarios:
+    - "I want to run a structured positioning workshop with my product team — set up the facilitation protocol"
+    - "Help me facilitate a discovery sprint kickoff with clear questions, options, and progress labels"
+  estimated_time: "varies by workshop"
 ---
 
-## Purpose
-Provide the canonical facilitation pattern for interactive skills: one step at a time, with clear progress, adaptive recommendations at decision points, and predictable interruption handling.
+## Facilitate the requested session
 
-## Outputs
-**Artifact:** None — the hosted session flow itself (pacing, progress labels, numbered options); the delegating skill owns the deliverable
-**Format:** multi-turn conversation protocol
-**Location:** n/a — applied live in the session
-**Audience:** interactive skills that delegate their facilitation to this protocol
+The host skill supplies the domain questions and owns the final artifact. Use this protocol for guided work.
 
-## Prerequisites
-- An interactive skill that delegates pacing here — this protocol is rarely invoked standalone
-
-## Key Concepts
-- **One-step-at-a-time:** Ask a single targeted question per turn.
-- **Session heads-up + entry mode:** Start by setting expectations and offering `Guided`, `Context dump`, or `Best guess` mode.
-- **Progress visibility:** Show user-facing progress labels like `Context Qx/8` and `Scoring Qx/5`.
-- **Decision-point recommendations:** Use enumerated options only when a choice is needed, not after every answer.
-- **Quick-select response options:** For regular context/scoring questions, provide concise numbered answer options plus `Other (specify)` when useful.
-- **Flexible selection parsing:** Accept `#1`, `1`, `1 and 3`, `1,3`, or custom text, then synthesize multi-select choices.
-- **Context-aware progression:** Build on previous answers and avoid re-asking resolved questions.
-- **Interruption-safe flow:** Answer meta questions directly (for example, "how many left?"), restate status, then resume.
-- **Fast path:** If the user requests a single-shot output, skip multi-turn facilitation and deliver a condensed result.
-
-## Application
-1. Start with a brief heads-up on estimated time and number of questions.
-2. Reuse the user's stated interaction preference and supplied context. Ask for an entry mode only when it would change how the session proceeds:
-   - `1` Guided mode (one question at a time)
-   - `2` Context dump (paste known context; skip redundancies)
-   - `3` Best guess mode (infer missing details and label assumptions)
-3. Run one question per turn and wait for an answer before continuing.
-4. Keep questions plain-language; include a short example response format when helpful.
-5. Show progress each turn:
-   - `Context Qx/8` during context collection
-   - `Scoring Qx/5` during assessment/scoring
-6. Ask follow-up clarifications only when they materially improve recommendation quality.
-7. For regular context/scoring questions, offer quick-select numbered response options when practical:
-   - Keep options concise and mutually exclusive when possible.
-   - Allow custom answers. When the runtime already supplies a free-text option, do not duplicate it as `Other (specify)`.
-   - Accept multi-select responses like `1,3` or `1 and 3`.
-8. Provide numbered recommendations only at decision points:
-   - after context synthesis,
-   - after maturity/profile synthesis,
-   - during priority/action-plan selection.
-9. Accept numeric or custom choices, synthesize multi-select choices, and continue.
-10. If interrupted by a meta question, answer directly, then restate progress and pending question.
-11. If the user says stop/pause, halt immediately and wait for explicit resume.
-12. End with a clear summary, decisions made, and (if best guess mode was used) an `Assumptions to Validate` list.
-
-## Examples
-**Opening:**
-"Quick heads-up: this should take about 7-10 minutes and around 10 questions. How do you want to start?
-1. Guided mode
-2. Context dump
-3. Best guess mode"
-
-**User:** "2"
-
-**Facilitator:** "Paste what you already know. I’ll skip answered areas and ask only what’s missing."
-
-**Decision point after synthesis:**
-1. **Prioritize Context Design** (Recommended)
-2. Prioritize Agent Orchestration
-3. Prioritize Team-AI Facilitation
-
-**User:** "1 and 3"
-
-**Facilitator:** "Great. We’ll run Context Design first, with Team-AI Facilitation in parallel."
-
-## Common Pitfalls
-- Asking multiple questions in the same turn.
-- Offering recommendations after every answer (creates interaction drag).
-- Using shorthand labels without plain-language questions.
-- Hiding progress, so users don't know how much remains.
-- Ignoring the user's chosen option or custom direction.
-- Failing to label assumptions when running in best-guess mode.
-
-## Next steps
-- `skill-authoring-workflow` — cite this protocol when authoring a new interactive skill
-
-## References
-- Use as the source of truth for interactive facilitation behavior.
-- Apply alongside workshop skills in `skills/*-workshop/SKILL.md` and advisor-style interactive skills.
+1. Treat the request, attached notes, earlier answers and any invocation arguments as context already supplied. Skip answered questions. For a one-pass request, produce the result immediately and label assumptions and unresolved decisions.
+2. Start a guided session with the first material question. Allow a context dump or best-guess draft without requiring a separate mode choice. Keep an honest progress label, such as “Choosing a segment” or “2 of 4” if the count is known.
+3. Ask one question per turn. For decisions, lead with the recommended option and reason, then give distinct alternatives and their trade-offs. Accept numbered, combined or free-text answers. Avoid a duplicate “Other” option in clients with a free-text field.
+4. Answer interruptions directly, keep the decisions already made and resume at the unresolved step. Pause when asked. An inferred answer never supplies sign-off or permission for an external action.
+5. Finish with the requested output, key decisions and anything still needing validation. Feed the result to the host without repeating intake or creating a second artifact.

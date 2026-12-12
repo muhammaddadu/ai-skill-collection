@@ -1,18 +1,19 @@
 ---
 name: roadmap-planning
 description: Plan a strategic roadmap across prioritization, epic definition, stakeholder alignment, and sequencing. Use when turning strategy into a release plan that teams can execute.
-intent: >-
-  Guide product managers through strategic roadmap planning by orchestrating prioritization, epic definition, stakeholder alignment, and release sequencing skills into a structured process. Use this to move from disconnected feature requests to a cohesive, outcome-driven roadmap that aligns stakeholders, sequences work logically, and communicates strategic intent—avoiding "feature factory" roadmaps that lack strategic narrative or customer-centric framing.
-type: workflow
-theme: strategy-positioning
-best_for:
-  - "Building a strategic roadmap that survives exec review"
-  - "Prioritizing competing initiatives across multiple teams"
-  - "Planning and sequencing work for the next quarter or half-year"
-scenarios:
-  - "I have 15 competing initiatives and need to build a Q2 roadmap my exec team will actually approve"
-  - "I'm planning our 6-month product roadmap and need to sequence work across 3 teams"
-estimated_time: "45-90 min"
+metadata:
+  intent: >-
+    Guide product managers through strategic roadmap planning by orchestrating prioritization, epic definition, stakeholder alignment, and release sequencing skills into a structured process. Use this to move from disconnected feature requests to a cohesive, outcome-driven roadmap that aligns stakeholders, sequences work logically, and communicates strategic intent—avoiding "feature factory" roadmaps that lack strategic narrative or customer-centric framing.
+  type: workflow
+  theme: strategy-positioning
+  best_for:
+    - "Building a strategic roadmap that survives exec review"
+    - "Prioritizing competing initiatives across multiple teams"
+    - "Planning and sequencing work for the next quarter or half-year"
+  scenarios:
+    - "I have 15 competing initiatives and need to build a Q2 roadmap my exec team will actually approve"
+    - "I'm planning our 6-month product roadmap and need to sequence work across 3 teams"
+  estimated_time: "45-90 min"
 ---
 
 
@@ -110,7 +111,7 @@ This workflow orchestrates **5 phases** over **1-2 weeks**, using multiple compo
 
 **2. Review Customer Problems (Discovery Insights)**
 - **Source:** Discovery interviews, support tickets, NPS feedback, churn surveys
-- **Use:** Insights from `skills/discovery-process/SKILL.md` (if recently completed)
+- **Use:** Insights from `discovery-process` (if recently completed)
 - **Questions:**
   - What are the top 3-5 customer pain points?
   - Which problems affect the most customers?
@@ -149,7 +150,7 @@ This workflow orchestrates **5 phases** over **1-2 weeks**, using multiple compo
 ### Activities
 
 **1. Define Epic Hypotheses**
-- **Use:** `skills/epic-hypothesis/SKILL.md` (component)
+- **Use:** `epic-hypothesis` (component)
 - **For each initiative:** Write hypothesis statement
 - **Format:** "We believe that [building X] for [persona] will achieve [outcome] because [assumption]."
 - **Participants:** PM
@@ -209,7 +210,7 @@ Target: 5% → 20%
 ### Activities
 
 **1. Choose Prioritization Framework**
-- **Use:** `skills/prioritization-advisor/SKILL.md` (interactive)
+- **Use:** `prioritization-advisor` (interactive)
 - **Participants:** PM
 - **Duration:** 30 minutes
 - **Output:** Recommended framework (RICE, ICE, Value/Effort, etc.)
@@ -376,12 +377,12 @@ Week 1:
 │  └─ Review stakeholder requests
 │
 ├─ Day 3-4: Define Initiatives (Epics)
-│  ├─ skills/epic-hypothesis/SKILL.md (60 min per epic)
+│  ├─ epic-hypothesis (60 min per epic)
 │  ├─ Estimate effort (90 min)
 │  └─ Map to business outcomes
 │
 ├─ Day 5: Prioritize Initiatives
-│  ├─ skills/prioritization-advisor/SKILL.md (30 min)
+│  ├─ prioritization-advisor (30 min)
 │  ├─ Score epics (120 min)
 │  └─ Adjust for strategic fit
 │
@@ -478,10 +479,10 @@ Later: Mobile workflows (DAU lift)
 ### Related Skills (Orchestrated by This Workflow)
 
 **Phase 2:**
-- `skills/epic-hypothesis/SKILL.md` (component)
+- `epic-hypothesis` (component)
 
 **Phase 3:**
-- `skills/prioritization-advisor/SKILL.md` (interactive)
+- `prioritization-advisor` (interactive)
 
 **Phase 4:**
 - (Dependencies mapped manually, no specific skill)
@@ -490,9 +491,9 @@ Later: Mobile workflows (DAU lift)
 - (Presentation created manually, no specific skill)
 
 **Optional/Related:**
-- `skills/product-strategy-session/SKILL.md` (workflow) — Run before roadmap planning to establish strategy
-- `skills/discovery-process/SKILL.md` (workflow) — Provides customer problem inputs for Phase 1
-- `skills/user-story-mapping-workshop/SKILL.md` (interactive) — For complex epics requiring release planning
+- `product-strategy-session` (workflow) — Run before roadmap planning to establish strategy
+- `discovery-process` (workflow) — Provides customer problem inputs for Phase 1
+- `user-story-mapping` (interactive) — For complex epics requiring release planning
 
 ### External Frameworks
 - Bruce McCarthy, *Product Roadmaps Relaunched* (2017) — Outcome-driven roadmaps
@@ -505,6 +506,4 @@ Later: Mobile workflows (DAU lift)
 ---
 
 **Skill type:** Workflow
-**Suggested filename:** `roadmap-planning.md`
-**Suggested placement:** `/skills/workflows/`
-**Dependencies:** Orchestrates `skills/epic-hypothesis/SKILL.md`, `skills/prioritization-advisor/SKILL.md`, plus manual activities
+**Dependencies:** Orchestrates `epic-hypothesis`, `prioritization-advisor`, plus manual activities

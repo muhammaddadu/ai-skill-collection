@@ -1,19 +1,20 @@
 ---
 name: discovery-interview-prep
 description: Plan customer discovery interviews with the right goal, segment, constraints, and method. Use when preparing interviews for problem validation, churn research, or new product ideas.
-intent: >-
-  Guide product managers through preparing for customer discovery interviews by asking adaptive questions about research goals, customer segments, constraints, and methodologies. Use this to design effective interview plans, craft targeted questions, avoid common biases, and maximize learning from limited customer access—ensuring discovery interviews yield actionable insights rather than confirmation bias or surface-level feedback.
-type: interactive
-theme: discovery-research
-best_for:
-  - "Designing a customer discovery interview plan"
-  - "Choosing the right interview methodology for your goals and constraints"
-  - "Preparing for research with limited customer access"
-scenarios:
-  - "I need to interview 5 enterprise customers about why they churned in the last 90 days"
-  - "I'm validating a new product idea with a 2-week deadline and cold outreach only"
-  - "I want to understand why users aren't activating on our core feature"
-estimated_time: "15-20 min"
+metadata:
+  intent: >-
+    Guide product managers through preparing for customer discovery interviews by asking adaptive questions about research goals, customer segments, constraints, and methodologies. Use this to design effective interview plans, craft targeted questions, avoid common biases, and maximize learning from limited customer access—ensuring discovery interviews yield actionable insights rather than confirmation bias or surface-level feedback.
+  type: interactive
+  theme: discovery-research
+  best_for:
+    - "Designing a customer discovery interview plan"
+    - "Choosing the right interview methodology for your goals and constraints"
+    - "Preparing for research with limited customer access"
+  scenarios:
+    - "I need to interview 5 enterprise customers about why they churned in the last 90 days"
+    - "I'm validating a new product idea with a 2-week deadline and cold outreach only"
+    - "I want to understand why users aren't activating on our core feature"
+  estimated_time: "15-20 min"
 ---
 
 
@@ -302,7 +303,7 @@ You'll know these interviews are successful if:
 **Synthesis:**
 - After each interview, write key insights immediately (memory fades fast)
 - After 5 interviews, look for patterns (common pains, jobs, workarounds)
-- Use `problem-statement.md` to frame findings
+- Use `problem-statement` to frame findings
 
 ---
 
@@ -393,9 +394,9 @@ You'll know these interviews are successful if:
 ## References
 
 ### Related Skills
-- `problem-statement.md` — Use interview insights to frame problem statement
-- `proto-persona.md` — Define interview target segment
-- `jobs-to-be-done.md` — JTBD methodology for interviews
+- `problem-statement` — Use interview insights to frame problem statement
+- `proto-persona` — Define interview target segment
+- `jobs-to-be-done` — JTBD methodology for interviews
 
 ### External Frameworks
 - Rob Fitzpatrick, *The Mom Test* (2013) — How to ask good questions without biasing answers
@@ -408,6 +409,4 @@ You'll know these interviews are successful if:
 ---
 
 **Skill type:** Interactive
-**Suggested filename:** `discovery-interview-prep.md`
-**Suggested placement:** `/skills/interactive/`
-**Dependencies:** Uses `problem-statement.md`, `proto-persona.md`, `jobs-to-be-done.md`
+**Dependencies:** Uses `problem-statement`, `proto-persona`, `jobs-to-be-done`

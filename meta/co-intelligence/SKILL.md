@@ -1,8 +1,9 @@
 ---
 name: co-intelligence
 description: "Decide whether and how to use AI on a task, choose a human-AI working mode, and review drafts for over-reliance. Use when delegating or dividing knowledge work with AI; not for prompt syntax, model selection, or artifact-specific critical review."
-type: advisor
-domain: meta
+metadata:
+  type: advisor
+  domain: meta
 ---
 
 # Co-intelligence

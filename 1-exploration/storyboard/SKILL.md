@@ -1,9 +1,10 @@
 ---
 name: storyboard
 description: Create a six-frame storyboard that shows a user's journey from problem to solution. Use when you need a fast narrative for alignment, concept reviews, or demos.
-intent: >-
-  Create a 6-frame visual narrative that tells the story of a user's journey from problem to solution, using the classic storytelling arc to build empathy, illustrate value, and make abstract product concepts concrete. Use this to align stakeholders, pitch features, communicate vision, or test if your solution resonates emotionally before building it.
-type: component
+metadata:
+  intent: >-
+    Create a 6-frame visual narrative that tells the story of a user's journey from problem to solution, using the classic storytelling arc to build empathy, illustrate value, and make abstract product concepts concrete. Use this to align stakeholders, pitch features, communicate vision, or test if your solution resonates emotionally before building it.
+  type: component
 ---
 
 
@@ -62,9 +63,9 @@ Use `template.md` for the full fill-in structure.
 
 ### Step 1: Gather Context
 Before creating the storyboard, ensure you have:
-- **Persona clarity:** Who is the main character? (reference `skills/proto-persona/SKILL.md`)
-- **Problem understanding:** What challenge do they face? (reference `skills/problem-statement/SKILL.md`)
-- **Solution definition:** What product/feature will help? (reference `skills/positioning-statement/SKILL.md`)
+- **Persona clarity:** Who is the main character? (reference `proto-persona`)
+- **Problem understanding:** What challenge do they face? (reference `problem-statement`)
+- **Solution definition:** What product/feature will help? (reference `positioning-statement`)
 - **Desired outcome:** What does success look like for the user?
 
 **If missing context:** Run discovery work first. Don't fabricate personas or problems.
@@ -241,10 +242,10 @@ Mini example excerpt:
 ## References
 
 ### Related Skills
-- `skills/proto-persona/SKILL.md` — Defines the main character
-- `skills/problem-statement/SKILL.md` — Frames the problem for Frame 2-3
-- `skills/positioning-statement/SKILL.md` — Informs the solution introduction in Frame 4
-- `skills/jobs-to-be-done/SKILL.md` — Informs the desired outcome in Frame 6
+- `proto-persona` — Defines the main character
+- `problem-statement` — Frames the problem for Frame 2-3
+- `positioning-statement` — Informs the solution introduction in Frame 4
+- `jobs-to-be-done` — Informs the desired outcome in Frame 6
 
 ### External Frameworks
 - Joseph Campbell, *The Hero's Journey* (1949) — Classic narrative structure
@@ -260,6 +261,4 @@ Mini example excerpt:
 ---
 
 **Skill type:** Component
-**Suggested filename:** `storyboard.md`
-**Suggested placement:** `/skills/components/`
-**Dependencies:** References `skills/proto-persona/SKILL.md`, `skills/problem-statement/SKILL.md`, `skills/positioning-statement/SKILL.md`, `skills/jobs-to-be-done/SKILL.md`
+**Dependencies:** References `proto-persona`, `problem-statement`, `positioning-statement`, `jobs-to-be-done`

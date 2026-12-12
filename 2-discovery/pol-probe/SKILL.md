@@ -1,18 +1,25 @@
 ---
 name: pol-probe
-description: Define a Proof of Life probe to test a risky hypothesis cheaply. Use when you need harsh truth before building real product.
-intent: >-
-  Define and document a **Proof of Life (PoL) probe**—a lightweight, disposable validation artifact designed to surface harsh truths before expensive development. Use this when you need to eliminate a specific risk or test a narrow hypothesis **without building production-quality software**. PoL probes are reconnaissance missions, not MVPs—they're meant to be deleted, not scaled.
-type: component
-best_for:
-  - "Documenting a lightweight validation artifact before build"
-  - "Testing a narrow hypothesis without shipping production software"
-  - "Reducing risk before spending engineering time"
-scenarios:
-  - "Define a Proof of Life probe for a new workflow automation idea"
-  - "Help me write a PoL probe for this pricing hypothesis"
-  - "Create a low-cost validation probe before we build this feature"
+description: "Choose and design a low-cost Proof of Life (PoL) experiment to test a risky product hypothesis. For a technical feasibility benchmark use eng-feasibility-spike."
+metadata:
+  intent: >-
+    Define and document a **Proof of Life (PoL) probe**—a lightweight, disposable validation artifact designed to surface harsh truths before expensive development. Use this when you need to eliminate a specific risk or test a narrow hypothesis **without building production-quality software**. PoL probes are reconnaissance missions, not MVPs—they're meant to be deleted, not scaled.
+  type: component
+  best_for:
+    - "Documenting a lightweight validation artifact before build"
+    - "Testing a narrow hypothesis without shipping production software"
+    - "Reducing risk before spending engineering time"
+  scenarios:
+    - "Define a Proof of Life probe for a new workflow automation idea"
+    - "Help me write a PoL probe for this pricing hypothesis"
+    - "Create a low-cost validation probe before we build this feature"
 ---
+
+## Choose the approach
+
+If the method is open, use the [probe selection guide](references/selection.md) to match the risk, resources and evidence needed. If the user only wants a method, finish with the choice and rationale. Otherwise define the probe below, including a failure threshold and the decision it changes. A plan gives no authority to contact participants or run a live experiment.
+
+Reuse decisions and evidence already supplied. For a requested workshop, read `workshop-facilitation` and ask only unresolved questions. For a one-pass result, label assumptions and surface any decision still needed.
 
 ## Purpose
 
@@ -204,7 +211,6 @@ Mini example excerpt:
 
 ## Prerequisites
 - A specific risky hypothesis to test cheaply
-- `pol-probe-advisor` — choose the right probe type first
 
 ## Next steps
 - Run the probe, capture the harsh truth, then dispose of the artifact
@@ -213,7 +219,6 @@ Mini example excerpt:
 ## References
 
 ### Related Skills
-- `pol-probe-advisor` (Interactive) — Decision framework for choosing which prototype type to use
 - `discovery-process` (Workflow) — Use PoL probes in validation phase
 - `problem-statement` (Component) — Define problem before creating PoL probe
 - `epic-hypothesis` (Component) — Frame hypothesis before testing with PoL probe

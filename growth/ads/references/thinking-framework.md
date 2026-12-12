@@ -125,7 +125,7 @@ moment of finding the hidden relationship between distinct variables.
 **In ads work.**
 - Andromeda creative similarity + Entity-ID retrieval + GEM embeddings =
   "creative is the new targeting" is mechanical, not slogan. See
-  `references/copy-frameworks.md` and `skills/ads-meta/SKILL.md`.
+  `references/copy-frameworks.md` and `/ads meta`.
 - AI Max keywordless + Demand Gen + PMax = the post-keyword era; treat
   match-type strategy as legacy in 2026.
 - iOS AdAttributionKit + Consent Mode V2 + sGTM/CAPI Gateway = the privacy

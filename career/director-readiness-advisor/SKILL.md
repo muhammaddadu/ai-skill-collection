@@ -1,19 +1,20 @@
 ---
 name: director-readiness-advisor
-description: Guide the PM-to-Director transition across preparing, interviewing, landing, and recalibrating. Use when leadership scope is changing and you need practical coaching.
-intent: >-
-  Guide PMs and Directors through the specific challenges of the PM-to-Director transition using adaptive questions and targeted coaching. Diagnoses where you are in the journey and delivers practical, war-story-backed guidance calibrated to your situation — not generic leadership advice.
-type: interactive
-theme: career-leadership
-best_for:
-  - "Preparing to make the leap to Director over the next 3-12 months"
-  - "Navigating your first 6 months in a new Director role"
-  - "Diagnosing what isn't working 12+ months into the Director role"
-scenarios:
-  - "I'm a senior PM preparing for Director interviews next quarter"
-  - "I just got promoted to Director and I can't stop jumping into the tactical work"
-  - "I've been a Director for 18 months and my exec relationships aren't working"
-estimated_time: "10-15 min"
+description: "Coach a PM preparing for or adjusting to a Director role, including interviews, leadership scope and early expectations."
+metadata:
+  intent: >-
+    Guide PMs and Directors through the specific challenges of the PM-to-Director transition using adaptive questions and targeted coaching. Diagnoses where you are in the journey and delivers practical, war-story-backed guidance calibrated to your situation — not generic leadership advice.
+  type: interactive
+  theme: career-leadership
+  best_for:
+    - "Preparing to make the leap to Director over the next 3-12 months"
+    - "Navigating your first 6 months in a new Director role"
+    - "Diagnosing what isn't working 12+ months into the Director role"
+  scenarios:
+    - "I'm a senior PM preparing for Director interviews next quarter"
+    - "I just got promoted to Director and I can't stop jumping into the tactical work"
+    - "I've been a Director for 18 months and my exec relationships aren't working"
+  estimated_time: "10-15 min"
 ---
 
 ## Purpose
@@ -46,7 +47,7 @@ Each situation has distinct coaching priorities. The biggest mistake is applying
 
 ### The Underlying Model
 
-This skill draws directly on the Altitude & Horizon Framework — see `skills/altitude-horizon-framework/SKILL.md` for the full mental model. Core concepts used here:
+This skill draws directly on the Altitude & Horizon Framework — see `altitude-horizon-framework` for the full mental model. Core concepts used here:
 - Altitude (scope) and Horizon (time) as the two axes that shift
 - The Waiter vs. Restaurant Operator distinction
 - Four transition zones: Thinking Altitude, Persona Shift, Hero Syndrome Recovery, Direction Creation
@@ -339,7 +340,7 @@ See `examples/conversation-flow.md` for a full end-to-end interaction, including
 ## References
 
 ### Related Skills
-- `skills/altitude-horizon-framework/SKILL.md` — The mental model this skill coaches on; includes the Cascading Context Map template
+- `altitude-horizon-framework` — The mental model this skill coaches on; includes the Cascading Context Map template
 - `workshop-facilitation` — Facilitation protocol for this interactive skill
 
 ### Future Skills

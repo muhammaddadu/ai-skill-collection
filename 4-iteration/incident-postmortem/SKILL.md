@@ -1,8 +1,9 @@
 ---
 name: incident-postmortem
-description: "Run a blameless postmortem: reconstruct the timeline, find contributing factors (never one root cause, never a person) and owned, dated action items. Use after an incident/outage/sev for a postmortem, incident review, 'what went wrong' or RCA. Do NOT use during an active incident (stabilize first; sentry-cli + runbooks) or for retro of normal work."
-type: interactive
-domain: 4-iteration
+description: "Write a blameless post-incident review with a timeline, evidence, contributing factors and owned follow-ups after stabilisation."
+metadata:
+  type: interactive
+  domain: 4-iteration
 ---
 
 # Incident Postmortem

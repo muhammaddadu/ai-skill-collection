@@ -109,7 +109,7 @@ to an already normalized platform aggregate.
 | Settings & Performance | 15% | CPC advantage tracking, conversion rate comparison (5 checks) |
 | Import Safety, Compliance & Video | N/A | v1.5: scheduled imports, Consent Mode, CTV, video (4 checks) |
 
-### Amazon Ads (v1.7 — inline in `skills/ads-amazon/SKILL.md`, not yet in catalog)
+### Amazon Ads (v1.7 — inline in `/ads amazon`, not yet in catalog)
 | Category | Weight | Rationale |
 |----------|--------|-----------|
 | Search-Term Harvesting & Negatives | 25% | Auto→Manual harvest cadence is the single biggest TACOS lever |
@@ -120,7 +120,7 @@ to an already normalized platform aggregate.
 | Sponsored Display | 10% | Audience vs contextual separation, off-Amazon SD |
 | Brand Analytics & Reporting | 5% | Top Search Terms, Repeat Purchase, Amazon Attribution |
 
-### Apple Ads (v1.7 — inline in `skills/ads-apple/SKILL.md`, not yet in catalog)
+### Apple Ads (v1.7 — inline in `/ads apple`, not yet in catalog)
 | Category | Weight | Rationale |
 |----------|--------|-----------|
 | MMP / AdAttributionKit Integration | 30% | Without proper dual attribution (SKAN + AAK), bid algorithms fly blind |
@@ -130,7 +130,7 @@ to an already normalized platform aggregate.
 | Budget Pacing | 10% | Daily caps appropriate to install volume + algorithm learning |
 | ATT Opt-in & Privacy Threshold | 10% | <30% opt-in shifts reliance to SKAN/AAK + privacy threshold |
 
-### Attribution + Server-side Tracking (v1.7 — inline in `skills/ads-attribution/SKILL.md` and `skills/ads-server-side-tracking/SKILL.md`)
+### Attribution + Server-side Tracking (v1.7 — inline in `ads-attribution` and `/ads tracking`)
 | Category | Weight | Rationale |
 |----------|--------|-----------|
 | Web Attribution (GA4 + Ads + CAPI) | 30% | Foundational signal for every web channel |
@@ -203,16 +203,12 @@ Report cross-platform checks separately from the spend-weighted aggregate to avo
 | Microsoft | 20 | 24 | 24 | — |
 | Cross-platform | 0 | 3 | 3 | — |
 | **Catalog-tracked total** | **190** | **212** | **212** | — |
-| Apple (SKILL.md inline) | — | — | 35+ | New in v1.7 weight table above |
-| Amazon (SKILL.md inline) | — | — | 30+ | New in v1.7 weight table above |
-| Attribution + Server-side (SKILL.md inline) | — | — | 25+ | New in v1.7 weight table above |
+| Apple (procedure) | — | — | 35+ | New in v1.7 weight table above |
+| Amazon (procedure) | — | — | 30+ | New in v1.7 weight table above |
+| Attribution + Server-side (procedure) | — | — | 25+ | New in v1.7 weight table above |
 | **Grand total (all sources)** | **190** | **212** | **~302+** | **+90+ new checks via inline thresholds** |
 
-Note: catalog-tracked checks are verified bidirectionally by the eval harness
-(`tests/audit/test_check_coverage.py`). Apple, Amazon, and Attribution +
-Server-side checks live inline in their respective SKILL.md files; their
-dedicated audit reference files (`apple-audit.md`, `amazon-audit.md`,
-`attribution-audit.md`) and catalog entries land in Wave 3.
+The counts above describe the upstream catalogue. Report checks actually assessed and list unavailable evidence separately.
 
 ---
 

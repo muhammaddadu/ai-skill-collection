@@ -4,6 +4,8 @@ Single source of truth for all agent Skills (Claude Code + Codex), organized as
 an SDLC portfolio. Tools consume skills via symlinks — edit here, commit, and
 every tool sees the change in its next session.
 
+The [portfolio review](SKILL_REVIEW.md#portfolio-review-2026-12-12) lists upstream comparisons and examples. For old invocation names, see the [merged procedures](retired/merged.tsv) and [earlier UI changes](retired/ui-skills.tsv). Use the current skill name and describe the task. Old standalone names are retired.
+
 ## Install
 
 ```bash
@@ -57,6 +59,18 @@ Global instruction locations follow the official
 [OpenCode](https://dev.opencode.ai/docs/rules/), and
 [Cursor](https://prod.cursor.com/help/customization/rules) documentation.
 
+## Check a change
+
+Use Python 3.10+ with PyYAML installed for the tests. Lint and installation verification use the standard library. Run the final command after installation.
+
+```sh
+python3 scripts/lint.py
+python3 -m unittest discover -s scripts
+python3 scripts/verify_install.py
+```
+
+The installer retires only its own old links after their replacements are readable. Unrelated files under the old names remain in place. The verifier checks both manifests, command links and stale repository links. Start fresh sessions for discovery.
+
 ## Layout
 
 Organized around the product blueprint — "Make Building Products Fun Again":
@@ -77,7 +91,7 @@ Exploration -> Sign-Off -> Discovery -> Sign-Off -> Delivery -> Learn & Iterate.
 | `commands/` | — | slash-command .md files (linked into both tools) |
 | `retired/` | — | history only; never linked |
 
-## Conventions (enforced by `TEMPLATE/SKILL.md`)
+## Conventions and selection
 
 Choose one primary workflow for the requested output. Add a specialist only for
 a distinct part of that work, and pass existing context forward instead of
@@ -85,16 +99,22 @@ repeating intake. Common overlaps are resolved as follows:
 
 | Need | Primary skill | Adjacent scope |
 |---|---|---|
-| Positioning from agreed inputs | `positioning-statement` | `positioning-workshop` elicits the inputs |
+| Positioning statement or workshop | `positioning-statement` | Use the guided questions only for unresolved choices |
 | Broad alternatives before choosing | `divergent-ideation` | Domain skills own implementation; `critical-review` challenges an existing artifact |
-| Customer experience map | `customer-journey-map` | `customer-journey-mapping-workshop` facilitates discovery |
-| Backlog and release slices | `user-story-mapping` | `user-story-mapping-workshop` facilitates planning |
+| Customer experience map | `customer-journey-map` | Includes the guided journey workshop |
+| Backlog and release slices | `user-story-mapping` | Includes the guided story mapping workshop |
 | Build, redesign or visually review a functional page (admin, forms, analytics, settings) | `cleanui` | Start with the task, its data and recovery states |
 | Build or restyle a marketing site, campaign or portfolio | `design-taste-frontend` | Includes editorial, tactile, industrial and cinematic treatments |
 | Build an Expo screen or route | `building-native-ui` | `expo-native-platform-ui` handles SDK-specific native views |
-| Complete identity journey | `brand-creation-studio` | `brandkit` produces a single overview board; `ads-dna` extracts an existing identity |
+| Complete identity journey | `brand-creation-studio` | `brandkit` produces a single overview board; `ads-create` extracts an existing identity |
 | Ordinary images in Codex | Built-in `imagegen` | `gpt-image` supports requested CLI/API execution or prompt-gallery consultation |
-| Paid-account health review | `ads-audit` | `ads` routes broad requests; channel skills handle one platform |
+| Split one epic or story | `user-story-splitting` | Includes guided INVEST and pattern selection |
+| Select or design a product experiment | `pol-probe` | Includes the method selection guide |
+| Identify and prioritise stakeholders | `stakeholder-mapping` | Use `stakeholder-engagement-advisor` for one relationship |
+| Paid-account reviews, competitor ads and landing pages | `ads` | Use `ads-google` for Google alone. All original `/ads` modes remain listed in `ads` |
+| Media planning, budget, calculations or experiments | `ads-plan` | `ads-attribution` handles conversion credit and server-side tracking |
+| Brand extraction, paid copy, images and product photos | `ads-create` | `ads` reviews existing creative |
+| Natural writing, personal tone or ADHD-friendly edits | `humanizer` | British English first. Use US English when requested or required by the publication |
 
 Choose by surface. A SaaS homepage goes to marketing and its billing settings to product UI. Both entry points include procedures for image mockups, reference implementation, accessibility audits, catalog search and DESIGN.md extraction. Use `cleanui` for a standalone audit or lookup without a named surface. See the [upstream comparisons and migration](SKILL_REVIEW.md#upstream-upgrades-and-two-entry-points).
 
@@ -118,7 +138,7 @@ catalogs in routed references rather than copying them into every entrypoint.
   resolve `..` physically into the repo dir).
 - **Outputs:** every skill declares artifact, format, save location, audience.
 - **Freshness:** anything pinned to a moving target (SDK, CLI, ad platform)
-  carries `tested_date:` and version constraints in frontmatter.
+  records actual test dates and version constraints under `metadata` when known.
 - Skills must not duplicate harness built-ins (`/code-review`,
   `/security-review`, `/verify`) or per-repo subagents (repo invariant
   guardians live in each repo's `.claude/agents/`).

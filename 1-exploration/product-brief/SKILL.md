@@ -1,8 +1,9 @@
 ---
 name: product-brief
-description: "Turn raw intake — a request, idea, or stakeholder ask — into the Product Brief that earns Sign-Off 1: intent framed, constraints and success criteria captured, priority argued. Use when a new ask arrives and Discovery must not start without a brief. Do NOT use for full requirements (prd-development) or problem framing alone (problem-statement)."
-type: component
-domain: 1-exploration
+description: "Turn a new request into a Product Brief for Sign-Off 1 with intent, constraints, priority and success criteria. Use prd-development for detailed requirements."
+metadata:
+  type: component
+  domain: 1-exploration
 ---
 
 # product-brief — Intake to Sign-Off 1
@@ -92,7 +93,7 @@ constraints and success criteria came from the author's imagination will pass
 its own sign-off and then collapse in Discovery when the real ones surface.
 
 Sit down with each requesting stakeholder (identify them all first — use
-`stakeholder-identification` if the map is unclear) and capture:
+`stakeholder-mapping` if the map is unclear) and capture:
 
 - **Intent as they state it** — in their words, per stakeholder. Divergent
   intents between stakeholders are a finding, not a formatting problem; record

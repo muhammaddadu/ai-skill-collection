@@ -1,25 +1,26 @@
 ---
 name: derisk-measurement-advisor
 description: Identify what to measure, test, or track to de-risk a product or AI idea. Use when stress-testing an idea across internal (DUFV) and external (PESTEL) dimensions.
-intent: >-
-  Guide product managers through a structured risk scan across **10 dimensions** — 4 internal
-  (Desirability, Usability, Feasibility, Viability) and 6 external (Political, Economic, Social,
-  Technological, Environmental, Legal) — to identify the most important things to measure, test,
-  or track before committing to a product or AI idea. Each surfaced risk gets triaged into
-  **act on immediately** or **start tracking**, producing a prioritized risk register with
-  concrete next steps.
-type: interactive
-best_for:
-  - "Stress-testing an AI or product idea before putting it on the roadmap"
-  - "Identifying the cheapest tests to run before committing teams and budget"
-  - "Scanning for external forces that could blindside your product plans"
-  - "Building a risk register with clear act-now vs. watch-and-track priorities"
-scenarios:
-  - "I have an AI product idea. What should I measure before we commit?"
-  - "Help me figure out what risks to act on now vs. track over time"
-  - "We're about to put this on the roadmap. What could go wrong internally and externally?"
-  - "Is this idea worth the squeeze? What should we test first?"
-estimated_time: "15-20 min"
+metadata:
+  intent: >-
+    Guide product managers through a structured risk scan across **10 dimensions** — 4 internal
+    (Desirability, Usability, Feasibility, Viability) and 6 external (Political, Economic, Social,
+    Technological, Environmental, Legal) — to identify the most important things to measure, test,
+    or track before committing to a product or AI idea. Each surfaced risk gets triaged into
+    **act on immediately** or **start tracking**, producing a prioritized risk register with
+    concrete next steps.
+  type: interactive
+  best_for:
+    - "Stress-testing an AI or product idea before putting it on the roadmap"
+    - "Identifying the cheapest tests to run before committing teams and budget"
+    - "Scanning for external forces that could blindside your product plans"
+    - "Building a risk register with clear act-now vs. watch-and-track priorities"
+  scenarios:
+    - "I have an AI product idea. What should I measure before we commit?"
+    - "Help me figure out what risks to act on now vs. track over time"
+    - "We're about to put this on the roadmap. What could go wrong internally and externally?"
+    - "Is this idea worth the squeeze? What should we test first?"
+  estimated_time: "15-20 min"
 ---
 
 ## Purpose
@@ -111,7 +112,7 @@ The triage applies equally to internal and external risks. A desirability gap yo
 **Don't use this when:**
 - You don't have a specific product idea yet (use `problem-framing-canvas` first)
 - You need a deep PESTEL analysis with data and citations (use `pestel-analysis` component skill)
-- You've already validated the idea and need to pick a validation method (use `pol-probe-advisor`)
+- You've already validated the idea and need to pick a validation method (use `pol-probe`)
 - The idea is already in production and you're optimizing, not de-risking
 
 ---
@@ -358,7 +359,7 @@ Starter prompts:
 "What would you like to do next?
 1. **Dig deeper on an act-now item** — I'll help you design the specific test or measurement
 2. **Run a full PESTEL analysis** — use the `pestel-analysis` skill for a deep external-forces dive
-3. **Pick a validation method** — use the `pol-probe-advisor` to choose the cheapest test for your top risk
+3. **Pick a validation method** — use the `pol-probe` to choose the cheapest test for your top risk
 4. **Export this register** — I'll format it as a Markdown document you can share with your team"
 
 ---
@@ -453,14 +454,14 @@ Start tracking (5 items):
 - A product or AI idea with a defined customer and context — e.g. a `problem-statement` or `lean-ux-canvas`
 
 ## Next steps
-- `pol-probe-advisor` — choose the cheapest validation method for the top act-now risk
+- `pol-probe` — choose the cheapest validation method for the top act-now risk
 - `recommendation-canvas` — structure a go/no-go recommendation from the register findings
 
 ## References
 
 ### Related Skills
 - **[pestel-analysis](../pestel-analysis/SKILL.md)** (Component) — Deep-dive PESTEL template with data-driven analysis across all 6 categories; use after this skill surfaces external risks worth investigating further
-- **`pol-probe-advisor`** (Interactive) — Choose the cheapest validation method for your highest-priority act-now risk
+- **`pol-probe`** (Interactive) — Choose the cheapest validation method for your highest-priority act-now risk
 - **`pol-probe`** (Component) — Document a Proof of Life probe for a specific risk
 - **[recommendation-canvas](../recommendation-canvas/SKILL.md)** (Component) — Structure a go/no-go recommendation using risk register findings
 - **[problem-framing-canvas](../problem-framing-canvas/SKILL.md)** (Interactive) — Frame the problem before scanning for risks

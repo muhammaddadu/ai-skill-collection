@@ -1,9 +1,10 @@
 ---
 name: mcp-builder
-description: "Build a high-quality MCP (Model Context Protocol) server exposing an external API or service to LLMs — TypeScript (MCP SDK) or Python (FastMCP): tool design, schemas, error handling, transport, testing, evaluations. Use when creating or extending an MCP server. Do NOT use for configuring or consuming existing MCP servers."
-type: component
-domain: 3-delivery
+description: "Build or extend an MCP server in TypeScript or Python, including tools, transport, schemas and client tests. Use for server development, not client configuration."
 license: Complete terms in LICENSE.txt
+metadata:
+  type: component
+  domain: 3-delivery
 ---
 
 # MCP Server Development Guide
@@ -66,9 +67,12 @@ Key pages to review:
 
 - **MCP Best Practices**: [📋 View Best Practices](./reference/mcp_best_practices.md) - Core guidelines
 
-**For TypeScript (recommended):**
-- **TypeScript SDK**: Use WebFetch to load `https://raw.githubusercontent.com/modelcontextprotocol/typescript-sdk/main/README.md`
-- [⚡ TypeScript Guide](./reference/node_mcp_server.md) - TypeScript patterns and examples
+**TypeScript**
+
+Check package.json, resolved versions and the project's transport before choosing examples. For a new project check the [official SDK](https://github.com/modelcontextprotocol/typescript-sdk) and the available stable packages first.
+
+- For `@modelcontextprotocol/server`, use the [v2 guide](./reference/node_mcp_server_v2.md) and matching client.
+- For `@modelcontextprotocol/sdk`, use the [v1 guide](./reference/node_mcp_server.md) and [v1 documentation](https://github.com/modelcontextprotocol/typescript-sdk/tree/v1.x). Keep the existing major unless migration is requested. Avoid mixing these imports.
 
 **For Python:**
 - **Python SDK**: Use WebFetch to load `https://raw.githubusercontent.com/modelcontextprotocol/python-sdk/main/README.md`
@@ -80,7 +84,7 @@ Key pages to review:
 Review the service's API documentation to identify key endpoints, authentication requirements, and data models. Use web search and WebFetch as needed.
 
 **Tool Selection:**
-Prioritize comprehensive API coverage. List endpoints to implement, starting with the most common operations.
+Start with the requested workflows and expose only the necessary operations. Separate reads from writes and enforce permissions on the server.
 
 ---
 
@@ -89,7 +93,7 @@ Prioritize comprehensive API coverage. List endpoints to implement, starting wit
 #### 2.1 Set Up Project Structure
 
 See language-specific guides for project setup:
-- [⚡ TypeScript Guide](./reference/node_mcp_server.md) - Project structure, package.json, tsconfig.json
+- Use the TypeScript guide selected in Phase 1 for the project structure and dependencies.
 - [🐍 Python Guide](./reference/python_mcp_server.md) - Module organization, dependencies
 
 #### 2.2 Implement Core Infrastructure
@@ -146,7 +150,7 @@ Review for:
 #### 3.2 Build and Test
 
 **TypeScript:**
-- Run `npm run build` to verify compilation
+- Run the project build. For v2 adapt the [client smoke test](./reference/node_mcp_server_v2.md#verify-your-server) to a local fixture. Check discovery, an expected result and an invalid input without mutating live data.
 - Test with MCP Inspector: `npx @modelcontextprotocol/inspector`
 
 **Python:**
@@ -219,7 +223,7 @@ Load these resources as needed during development:
 
 ### SDK Documentation (Load During Phase 1/2)
 - **Python SDK**: Fetch from `https://raw.githubusercontent.com/modelcontextprotocol/python-sdk/main/README.md`
-- **TypeScript SDK**: Fetch from `https://raw.githubusercontent.com/modelcontextprotocol/typescript-sdk/main/README.md`
+- **TypeScript SDK** — select the matching documentation in Phase 1.
 
 ### Language-Specific Implementation Guides (Load During Phase 2)
 - [🐍 Python Implementation Guide](./reference/python_mcp_server.md) - Complete Python/FastMCP guide with:
@@ -229,7 +233,7 @@ Load these resources as needed during development:
   - Complete working examples
   - Quality checklist
 
-- [⚡ TypeScript Implementation Guide](./reference/node_mcp_server.md) - Complete TypeScript guide with:
+- [TypeScript v2](./reference/node_mcp_server_v2.md) or [TypeScript v1](./reference/node_mcp_server.md), according to installed packages
   - Project structure
   - Zod schema patterns
   - Tool registration with `server.registerTool`

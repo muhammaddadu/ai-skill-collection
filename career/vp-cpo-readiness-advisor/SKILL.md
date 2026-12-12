@@ -1,19 +1,20 @@
 ---
 name: vp-cpo-readiness-advisor
-description: Guide the transition to VP or CPO across preparing, interviewing, landing, and recalibrating. Use when executive product scope is changing fast.
-intent: >-
-  Guide Directors and senior product leaders through the specific challenges of the transition to VP or CPO using adaptive questions and targeted coaching. Diagnoses where you are in the journey and delivers practical, lived-experience coaching calibrated to your situation — not generic executive advice.
-type: interactive
-theme: career-leadership
-best_for:
-  - "Preparing for the Director-to-VP or VP-to-CPO transition"
-  - "Evaluating a VP or CPO role before you accept it"
-  - "Recalibrating when something isn't working in an executive product role"
-scenarios:
-  - "I'm a Director preparing for VP roles and want to understand what actually changes"
-  - "I have a CPO offer I'm evaluating — what are the right questions to ask the CEO?"
-  - "I've been a VP for 18 months and my executive peer relationships aren't working"
-estimated_time: "15-20 min"
+description: "Coach a product leader on moving into VP or CPO scope, executive interviews and recalibration. Use executive-onboarding-playbook for a 30-60-90 day plan."
+metadata:
+  intent: >-
+    Guide Directors and senior product leaders through the specific challenges of the transition to VP or CPO using adaptive questions and targeted coaching. Diagnoses where you are in the journey and delivers practical, lived-experience coaching calibrated to your situation — not generic executive advice.
+  type: interactive
+  theme: career-leadership
+  best_for:
+    - "Preparing for the Director-to-VP or VP-to-CPO transition"
+    - "Evaluating a VP or CPO role before you accept it"
+    - "Recalibrating when something isn't working in an executive product role"
+  scenarios:
+    - "I'm a Director preparing for VP roles and want to understand what actually changes"
+    - "I have a CPO offer I'm evaluating — what are the right questions to ask the CEO?"
+    - "I've been a VP for 18 months and my executive peer relationships aren't working"
+  estimated_time: "15-20 min"
 ---
 
 ## Purpose
@@ -217,7 +218,7 @@ Choose a number to go deeper, or describe what you want to work on."
 
 "At VP/CPO level, you are interviewing the organization as much as it's interviewing you. The single biggest career mistake at this level is taking a role without probing the constraints, expectations, and organizational reality upfront. Here's the framework:
 
-1. **Run the five CEO interview questions before accepting** — These questions are in `skills/executive-onboarding-playbook/SKILL.md` (Phase 0), but the critical ones are: (a) 'What are you expecting from the product org in the first 90 days / first year?' — surfaces unrealistic transformation timelines; (b) 'What constraints am I working with that I should understand now?' — degrees of freedom are often much narrower than the job description implies; (c) 'Who are the all-stars on your product team, and why?' — reveals the CEO's talent lens and biases. They're often wrong, but it tells you what you're walking into.
+1. **Run the five CEO interview questions before accepting** — These questions are in `executive-onboarding-playbook` (Phase 0), but the critical ones are: (a) 'What are you expecting from the product org in the first 90 days / first year?' — surfaces unrealistic transformation timelines; (b) 'What constraints am I working with that I should understand now?' — degrees of freedom are often much narrower than the job description implies; (c) 'Who are the all-stars on your product team, and why?' — reveals the CEO's talent lens and biases. They're often wrong, but it tells you what you're walking into.
 
 2. **Listen for red flags with specific names** — 'You can't change the existing roadmap' is a loss of basic authority before you start. 'We need you to transform the culture in two quarters' sets you up to fail. 'The team just needs direction' often means 'the team has deep structural problems nobody wants to name.' If you hear these, probe further or walk away.
 
@@ -266,7 +267,7 @@ Choose a number to go deeper, or ask about something specific in your evaluation
 
 2. **Start the weekly executive alignment practice now** — Don't wait until you have a conflict. Establish brief, regular touchpoints with your key peer executives (CRO, CFO, CMO). The agenda: 'Here's what product is focused on this month. Here's the trade-off I'm navigating. Here's what I need from you.' Weekly builds understanding; quarterly leads to surprises.
 
-3. **Follow the full executive-onboarding-playbook** — `skills/executive-onboarding-playbook/SKILL.md` has the complete diagnostic process for Months 1–3. The reality-checking step (Phase 2) is specifically designed for where you are now: surfacing the gap between what you've heard in the organization and what your boss told you coming in.
+3. **Follow the full executive-onboarding-playbook** — `executive-onboarding-playbook` has the complete diagnostic process for Months 1–3. The reality-checking step (Phase 2) is specifically designed for where you are now: surfacing the gap between what you've heard in the organization and what your boss told you coming in.
 
 4. **Accept that executive team dysfunction is real** — If you've encountered petty politics, personal agendas, or immaturity in executive staff meetings, you are not in an unusual organization. This is how almost every executive team operates. The leaders who succeed build alliances despite the dysfunction, not by waiting for it to resolve.
 
@@ -397,9 +398,9 @@ See `examples/conversation-flow.md` for a full interaction covering the evaluati
 ## References
 
 ### Related Skills
-- `skills/executive-onboarding-playbook/SKILL.md` — The 30-60-90 diagnostic playbook; essential reading for Branch 3 (Newly Landed) and Branch 2 (Evaluating)
-- `skills/altitude-horizon-framework/SKILL.md` — The Director-level mental model; foundational context for understanding where the VP/CPO transition begins
-- `skills/director-readiness-advisor/SKILL.md` — The Director-level transition equivalent; useful if you're coaching a Director report through their own transition
+- `executive-onboarding-playbook` — The 30-60-90 diagnostic playbook; essential reading for Branch 3 (Newly Landed) and Branch 2 (Evaluating)
+- `altitude-horizon-framework` — The Director-level mental model; foundational context for understanding where the VP/CPO transition begins
+- `director-readiness-advisor` — The Director-level transition equivalent; useful if you're coaching a Director report through their own transition
 - `workshop-facilitation` — Facilitation protocol for this interactive skill
 
 ### Source Material

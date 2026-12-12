@@ -1,15 +1,20 @@
 ---
 name: sentry-cli
-version: 0.35.0
-description: Guide for using the Sentry CLI to interact with Sentry from the command line. Use when the user asks about viewing issues, events, projects, organizations, making API calls, or authenticating with Sentry via CLI.
-requires:
-  bins: ["sentry"]
-  auth: true
+description: "Inspect Sentry issues, events, traces, releases and projects through the sentry CLI, or troubleshoot its configuration."
+metadata:
+  version: 0.35.0
+  requires:
+    bins: ["sentry"]
+    auth: true
 ---
 
 # Sentry CLI Usage Guide
 
 Help users interact with Sentry from the command line using the `sentry` CLI.
+
+## Scope and version
+
+Use `sentry --version` and the installed command’s `--help` for supported flags. Prefer a direct issue lookup over enumerating projects. Batch issue IDs only where local help supports it. Verify project, environment, release and observation window before drawing conclusions. Limit output to relevant fields and redact sensitive event details. Report gaps in retention, sampling or access. Avoid issue mutations, replays or paid analysis unless authorised.
 
 ## Agent Guidance
 

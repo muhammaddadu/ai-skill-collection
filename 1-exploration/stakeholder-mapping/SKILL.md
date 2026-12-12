@@ -1,31 +1,36 @@
 ---
 name: stakeholder-mapping
-description: Prioritize stakeholders using two complementary grids. Use when setting engagement strategy and surfacing whose voice needs elevating after stakeholder identification.
-intent: >-
-  Run two complementary 2x2 grids — Power × Interest (sets engagement strategy per
-  stakeholder) and Impact × Power (surfaces who bears consequences but lacks voice) —
-  then compare outputs to reveal blind spots and plan quadrant migration. The grids
-  answer different questions and neither one alone is sufficient: Power × Interest
-  tells you how to engage; Impact × Power tells you whose voice to elevate. Feed
-  outputs into stakeholder-engagement-advisor for per-stakeholder action planning.
-type: component
-best_for:
-  - "After stakeholder identification, when you need to decide who gets which level of engagement"
-  - "Preparing an engagement plan before a roadmap review where executives and impacted user groups have conflicting authority"
-  - "Surfacing high-impact, low-power user segments who deserve more voice in product decisions but lack org pull"
-  - "Re-baselining stakeholder strategy after a reorg has shifted who holds decision authority"
-  - "Planning a compliance or regulatory initiative where power to block sits separately from who bears the consequences"
-scenarios:
-  - "Who should I prioritize engaging on this initiative?"
-  - "How do I handle stakeholders with conflicting priorities?"
-  - "Help me figure out whose voice is missing from our roadmap decisions"
-  - "I need a stakeholder engagement strategy before our quarterly review"
-sources:
-  - "MITRE Innovation Toolkit — Stakeholder Map & Matrix: https://itk.mitre.org/toolkit-tools/stakeholder-map-and-matrix/"
-  - "MITRE Innovation Toolkit — Stakeholder Power Categories: https://itk.mitre.org/toolkit-tools/stakeholder-power-categories/"
+description: "Identify stakeholders, decision makers and overlooked groups. Prioritise them by power, interest and impact. For outreach to one person use stakeholder-engagement-advisor."
+metadata:
+  intent: >-
+    Run two complementary 2x2 grids — Power × Interest (sets engagement strategy per
+    stakeholder) and Impact × Power (surfaces who bears consequences but lacks voice) —
+    then compare outputs to reveal blind spots and plan quadrant migration. The grids
+    answer different questions and neither one alone is sufficient: Power × Interest
+    tells you how to engage; Impact × Power tells you whose voice to elevate. Feed
+    outputs into stakeholder-engagement-advisor for per-stakeholder action planning.
+  type: component
+  best_for:
+    - "After stakeholder identification, when you need to decide who gets which level of engagement"
+    - "Preparing an engagement plan before a roadmap review where executives and impacted user groups have conflicting authority"
+    - "Surfacing high-impact, low-power user segments who deserve more voice in product decisions but lack org pull"
+    - "Re-baselining stakeholder strategy after a reorg has shifted who holds decision authority"
+    - "Planning a compliance or regulatory initiative where power to block sits separately from who bears the consequences"
+  scenarios:
+    - "Who should I prioritize engaging on this initiative?"
+    - "How do I handle stakeholders with conflicting priorities?"
+    - "Help me figure out whose voice is missing from our roadmap decisions"
+    - "I need a stakeholder engagement strategy before our quarterly review"
+  sources:
+    - "MITRE Innovation Toolkit — Stakeholder Map & Matrix: https://itk.mitre.org/toolkit-tools/stakeholder-map-and-matrix/"
+    - "MITRE Innovation Toolkit — Stakeholder Power Categories: https://itk.mitre.org/toolkit-tools/stakeholder-power-categories/"
 ---
 
 # Stakeholder Mapping
+
+## Choose the approach
+
+Start with the [identification canvas](references/identification.md) when the list is missing or incomplete. Stop after the inventory if that is all the user requested. With an existing list, go directly to the two grids below. Identify unknown roles explicitly and avoid guessing who has authority.
 
 ## Purpose
 
@@ -37,7 +42,6 @@ Prioritize stakeholders and set engagement strategy. This skill runs two complem
 
 Running only the first grid optimizes for managing relationships with the powerful. Running only the second produces an equity analysis without an engagement plan. The insight lives in comparing them: a stakeholder who appears in "keep informed" on the first grid and "high impact, low power" on the second is someone you've been under-engaging with consequences that fall entirely on them. That's a product risk.
 
-Use this after stakeholder-identification (which builds the full list) and before stakeholder-engagement-advisor (which plans per-stakeholder outreach).
 
 ## Outputs
 **Artifact:** Two prioritization grids (Power × Interest, Impact × Power) with per-quadrant engagement strategies and comparison insights
@@ -149,14 +153,12 @@ For each stakeholder in "manage closely" and each Q1 stakeholder, create an enga
 **Letting Q1 stakeholders remain decorative.** Naming high-impact, low-power stakeholders on the canvas and then continuing to engage them the same way is the most common failure. Elevation requires a concrete action: a named research slot, a co-design session, a role in requirements review, a presence at the launch readiness gate.
 
 ## Prerequisites
-- `stakeholder-identification` — the named stakeholder set to place on the grids (step one of the sequence)
 
 ## Next steps
 - `stakeholder-engagement-advisor` — plan outreach for each "manage closely" and high-impact/low-power stakeholder (step three)
 
 ## References
 
-- [stakeholder-identification](../stakeholder-identification/SKILL.md) — prerequisite: build the full stakeholder list before prioritizing
 - [stakeholder-engagement-advisor](../stakeholder-engagement-advisor/SKILL.md) — next step: per-stakeholder engagement planning for "manage closely" and Q1 stakeholders
 - `discovery-interview-prep` — recruit Q1 stakeholders into research
 - `workshop-facilitation` — run the mapping exercise as a facilitated team session

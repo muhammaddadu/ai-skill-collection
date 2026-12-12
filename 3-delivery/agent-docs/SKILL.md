@@ -1,6 +1,6 @@
 ---
 name: agent-docs
-description: "Scaffold or retrofit a project with docs-driven agent conventions: a root AGENTS.md as the single source of agent guidance, a thin CLAUDE.md importing it, an append-only LEARNINGS.md, and a docs/ tree with routing index and self-evaluating epics. Use when asked to set up AGENTS.md, agent/contributor docs, or make a repo agent-ready."
+description: "Set up or update project AGENTS.md, CLAUDE.md, LEARNINGS.md and linked contributor guides to help agents navigate a repository."
 allowed-tools:
   - Read
   - Write

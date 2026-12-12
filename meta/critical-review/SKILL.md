@@ -1,8 +1,9 @@
 ---
 name: critical-review
 description: "Critically review an artifact by challenging assumptions, failure modes, evidence, alternatives, measurement, scope, and accountability. Use when asked to challenge, stress-test, or red-team a draft before sign-off. Do NOT use for AI-task selection (`co-intelligence`) or line-level code review."
-type: component
-domain: meta
+metadata:
+  type: component
+  domain: meta
 ---
 
 # Critical review

@@ -1,8 +1,9 @@
 ---
 name: e2e-automation
-description: "Build and maintain a durable automated E2E suite — Playwright for web, Maestro for Expo/React Native: stable selectors, owned test data, CI gating, and a flake policy with teeth. Use when automating the E2E journeys a test plan defines or fixing a slow/flaky suite. Do NOT use for deciding what to test (test-strategy) or unit tests (tdd)."
-type: component
-domain: 3-delivery
+description: "Build or repair Playwright web or Maestro mobile end-to-end tests, fixtures and CI checks. Use for user journeys and flaky automation."
+metadata:
+  type: component
+  domain: 3-delivery
 ---
 
 # E2E automation

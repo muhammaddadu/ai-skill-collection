@@ -2,8 +2,9 @@
 name: tailwind-v4-shadcn
 description: "Set up or repair Tailwind CSS v4 with shadcn/ui, Vite, React, tokens, dark mode, and plugins. Use for initialization, theming, migration, or broken variables; use `tailwind-fundamentals` for concepts and `expo-tailwind-setup` for Expo."
 license: MIT
-tested_date: 2026-07-06
-requires: "Tailwind CSS >= 4, < 5"
+metadata:
+  tested_date: 2026-07-06
+  requires: "Tailwind CSS >= 4, < 5"
 ---
 
 # Tailwind v4 + shadcn/ui Production Stack

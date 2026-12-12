@@ -1,10 +1,11 @@
 ---
 name: comic-sketch-story
 description: "Draw a process or vision as a one-page hand-drawn comic strip (HTML, rough.js) with an Excalidraw export. Use when asked to sketch a story, draw a flow as a comic, or turn a pitch into a picture. Do NOT use for a written six-frame narrative (storyboard) or a formal slide deck."
-type: component
-domain: utilities
-tested_date: 2026-10-27
-requires: "roughjs 4.6.6 (CDN); Excalidraw clipboard/file format v2"
+metadata:
+  type: component
+  domain: utilities
+  tested_date: 2026-10-27
+  requires: "roughjs 4.6.6 (CDN); Excalidraw clipboard/file format v2"
 ---
 
 # Comic sketch story

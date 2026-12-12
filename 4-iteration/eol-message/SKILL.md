@@ -1,11 +1,14 @@
 ---
 name: eol-message
 description: Write a clear, empathetic EOL announcement with rationale, customer impact, and next steps. Use when retiring a product, feature, or plan without creating avoidable confusion.
-intent: >-
-  Craft a clear, empathetic End-of-Life (EOL) message that communicates product or feature discontinuation, explains the rationale, addresses customer impact, provides transition support, and positions the replacement solution. Use this to maintain customer trust during difficult transitions and reduce churn by demonstrating care and offering a clear path forward.
-type: component
+metadata:
+  intent: >-
+    Craft a clear, empathetic End-of-Life (EOL) message that communicates product or feature discontinuation, explains the rationale, addresses customer impact, provides transition support, and positions the replacement solution. Use this to maintain customer trust during difficult transitions and reduce churn by demonstrating care and offering a clear path forward.
+  type: component
 ---
 
+
+Use British English for new copy unless the brief or target locale requires another variety. Preserve approved wording, proper names and exact product labels.
 
 ## Purpose
 Craft a clear, empathetic End-of-Life (EOL) message that communicates product or feature discontinuation, explains the rationale, addresses customer impact, provides transition support, and positions the replacement solution. Use this to maintain customer trust during difficult transitions and reduce churn by demonstrating care and offering a clear path forward.
@@ -188,7 +191,7 @@ Be honest about disruption:
 
 ### Step 5: Present the Transition Solution
 
-Use positioning statement format (reference `skills/positioning-statement/SKILL.md`):
+Use positioning statement format (reference `positioning-statement`):
 
 ```markdown
 ### Transition Solution
@@ -339,9 +342,9 @@ Mini example excerpt:
 ## References
 
 ### Related Skills
-- `skills/positioning-statement/SKILL.md` — Informs the transition solution positioning
-- `skills/problem-statement/SKILL.md` — Helps frame the customer impact section
-- `skills/proto-persona/SKILL.md` — Defines affected customers
+- `positioning-statement` — Informs the transition solution positioning
+- `problem-statement` — Helps frame the customer impact section
+- `proto-persona` — Defines affected customers
 
 ### External Frameworks
 - Crisis communication best practices — Transparency, empathy, action
@@ -356,6 +359,4 @@ Mini example excerpt:
 ---
 
 **Skill type:** Component
-**Suggested filename:** `eol-message.md`
-**Suggested placement:** `/skills/components/`
-**Dependencies:** References `skills/positioning-statement/SKILL.md`, `skills/problem-statement/SKILL.md`, `skills/proto-persona/SKILL.md`
+**Dependencies:** References `positioning-statement`, `problem-statement`, `proto-persona`

@@ -1,8 +1,9 @@
 ---
 name: test-strategy
-description: "Turn acceptance criteria into a right-sized test plan: unit vs integration vs E2E split, test-double policy, and the merge/release done-bar. Use when planning tests for a feature or epic, deciding the test pyramid, or making coverage decisions ('how should we test this'). Do NOT use for writing test cases in code or reviewing an existing diff."
-type: component
-domain: 3-delivery
+description: "Turn requirements into a test plan covering risk, test levels, fixtures, doubles and release criteria. Use tdd or e2e-automation for implementation."
+metadata:
+  type: component
+  domain: 3-delivery
 ---
 
 # Test strategy

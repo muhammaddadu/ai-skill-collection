@@ -1,12 +1,14 @@
 ---
 name: ads-attribution
-description: "Cross-platform attribution health audit: AdAttributionKit, GA4 attribution models, Consent Mode V2, server-side stitching, MMP health, cross-device. Use when user says attribution audit, AdAttributionKit, AAK, view-through, conversion window, MMP audit, AppsFlyer, Adjust, Branch, or Singular."
-user-invokable: false
-tested_date: 2026-05-17
-tested_with: claude-code v2.x
+description: "Investigate paid ad conversion discrepancies, GA4, attribution windows, MMPs and AdAttributionKit. Audit server-side tracking, sGTM, CAPI, pixels and event deduplication."
+metadata:
+  tested_date: 2026-05-17
+  tested_with: claude-code v2.x
 ---
 
 # Cross-Platform Attribution Health Audit
+
+For `/ads tracking` or missing and duplicate events, follow the [server-side tracking audit](references/server-side-tracking.md). For `/ads attribution` or disputes over conversion credit, use the model review below. If both are suspect, reconcile event delivery before comparing attribution. Use existing evidence without replaying customer events.
 
 Audit attribution against the actual platforms, consent design and business
 outcomes in scope. Report observed discrepancies and missing evidence; do not

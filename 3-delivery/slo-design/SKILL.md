@@ -1,8 +1,9 @@
 ---
 name: slo-design
-description: "Define production health before launch: user-centric SLIs, SLO targets with error budgets, burn-rate alerts that page on user pain (not CPU), and a runbook per pageable alert. Use when designing SLOs, alerts, error budgets, or runbooks. Do NOT use for the go/no-go review (release-readiness) or post-incident analysis (incident-postmortem)."
-type: component
-domain: 3-delivery
+description: "Define user-facing SLIs, SLOs, error budgets, burn-rate alerts and incident runbooks for a service."
+metadata:
+  type: component
+  domain: 3-delivery
 ---
 
 # SLO Design

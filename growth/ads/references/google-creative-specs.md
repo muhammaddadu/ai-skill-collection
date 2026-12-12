@@ -2,7 +2,7 @@
 
 <!-- Updated: 2026-03-12 -->
 <!-- Source: platform-specs.md + Google Ads asset requirements -->
-<!-- Used by: ads-generate, visual-designer agent -->
+<!-- Used by: /ads generate, visual-designer agent -->
 
 ## Purpose
 

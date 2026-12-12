@@ -46,7 +46,7 @@ unclear), `opportunity-solution-tree` (many competing solutions), `tam-sam-som-c
 |---|---|---|---|
 | 8. Feasibility question | ▸ `eng-feasibility-spike` | One falsifiable question: *can the existing styling layer theme dynamically without a full restyle?* 2-day time-box; throwaway POC on the settings screen | Spike report: **feasible-with-cost** — 3 legacy screens need restyling |
 | 9. Solution shaping | ▸ `prd-development` (Storming) + ▸ `design-signal` (still 30→60 work) | Solution options land in the PRD with the spike's evidence | PRD (Storming) |
-| 10. Cheap validation | ↩ ▸ `pol-probe-advisor` → `pol-probe` | Optional: a fake-door "dark mode coming" toggle measures actual demand before committing | Probe result feeds the PRD |
+| 10. Cheap validation | ↩ ▸ `pol-probe` (select and design) | Optional: a fake-door "dark mode coming" toggle measures actual demand before committing | Probe result feeds the PRD |
 
 ### PRD Norming
 | Step | Skill | What happens | Artifact |
@@ -68,7 +68,7 @@ solution details. PRD is ready for commitment.
 | Step | Skill | What happens | Artifact |
 |---|---|---|---|
 | 17. Increment planned | ▸ `pi-planning` | Readiness gate: Design Signal 90 ✓ (`design-signal`), tech spec current ✓, spike resolved ✓. MVP cut-line: manual toggle ships, system-sync follows. PRD → **Commitment-Ready** | PI plan + tickets |
-| 18. Stories cut | ▸ `epic-breakdown-advisor` → `user-story` | Epic split (patterns from `user-story-splitting`); each story carries Gherkin criteria | Tickets with acceptance criteria |
+| 18. Stories cut | ▸ `user-story-splitting` → `user-story` | Epic split (patterns from `user-story-splitting`); each story carries Gherkin criteria | Tickets with acceptance criteria |
 | 19. Test plan | ▸ `test-strategy` | Criteria → pyramid: theme-token logic unit-tested, one E2E on toggle persistence; merge-gate vs release-gate done-bar | Test plan in the spec |
 | 19b. Suite built | ▸ `e2e-automation` | The plan's two E2E journeys become a Maestro suite: testIDs, API-seeded data, smoke tag on the toggle-persistence flow | e2e/ suite + suite README |
 | 20. Agent execution? | ↩ ▸ `ralph` | If an autonomous agent runs the build: PRD → `prd.json` | prd.json |
@@ -107,7 +107,7 @@ lands in a slow query), `api-design` review mode (contract drift),
 
 1. **Exploration** — `product-brief` (+ `problem-statement`, `prioritization-advisor`) → ✋ Sign-Off 1
 2. **Discovery** — `prd-development` × (`design-signal` 30/60 ∥ `eng-feasibility-spike` → `adr` → `tech-spec` (+ `threat-modeling`, `api-design`)) → ✋ Sign-Off 2
-3. **Delivery** — `pi-planning` → stories (`epic-breakdown-advisor`, `user-story`) → `test-strategy` → build (`tdd`, `cleanui`, stack skills, `e2e-automation`) → `cleanui` accessibility audit → `slo-design` → `progressive-delivery` → `release-readiness` → ship → flag cleanup
+3. **Delivery** — `pi-planning` → stories (`user-story-splitting`, `user-story`) → `test-strategy` → build (`tdd`, `cleanui`, stack skills, `e2e-automation`) → `cleanui` accessibility audit → `slo-design` → `progressive-delivery` → `release-readiness` → ship → flag cleanup
 4. **Iterate** — `learn-iterate` → decisions → back to `product-brief`
 
 Skipping a step doesn't save time — it just pushes the rework later.

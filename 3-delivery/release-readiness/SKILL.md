@@ -1,8 +1,9 @@
 ---
 name: release-readiness
-description: "Run a go/no-go release review producing a scored readiness report — rollout plan, observability, rollback, comms verified before shipping. Use when preparing a release/launch, a go-live checklist, a rollout plan, or 'are we ready to ship'. Do NOT use for store-submission mechanics (expo-deployment) or writing the test plan itself (test-strategy)."
-type: component
-domain: 3-delivery
+description: "Assess go/no-go readiness for a release. Verify testing, rollout, monitoring, rollback and communications. Use progressive-delivery to design a staged rollout."
+metadata:
+  type: component
+  domain: 3-delivery
 ---
 
 # Release Readiness Review

@@ -1,9 +1,10 @@
 ---
 name: react-best-practices
-description: "Impact-ranked React/Next.js performance rules from Vercel — eliminating waterfalls, bundle size, server/client data fetching, re-renders. Use when writing or reviewing React/Next.js code for performance, re-renders, waterfalls, bundle size. Do NOT use for React Native (`react-native-skills`) or visual design (`cleanui`)."
-type: component
-domain: 3-delivery
+description: "Diagnose and improve React web and Next.js rendering, data waterfalls, bundle size and rerenders. Use react-native-skills for mobile performance."
 license: MIT
+metadata:
+  type: component
+  domain: 3-delivery
 ---
 
 # React Best Practices

@@ -1,18 +1,19 @@
 ---
 name: prd-development
 description: Build a structured PRD that connects problem, users, solution, and success criteria. Use when turning discovery notes into an engineering-ready document for a major initiative.
-intent: >-
-  Guide product managers through structured PRD (Product Requirements Document) creation by orchestrating problem framing, user research synthesis, solution definition, and success criteria into a cohesive document. Use this to move from scattered notes and Slack threads to a clear, comprehensive PRD that aligns stakeholders, provides engineering context, and serves as a source of truth—avoiding ambiguity, scope creep, and the "build what's in my head" trap.
-type: workflow
-theme: pm-artifacts
-best_for:
-  - "Writing a complete PRD from scratch"
-  - "Structuring product requirements for an engineering handoff"
-  - "Documenting a major new feature before development begins"
-scenarios:
-  - "I need a PRD for a new AI-powered recommendation feature in our e-commerce platform"
-  - "I've completed a discovery sprint and need to turn the findings into a PRD my engineers can act on"
-estimated_time: "60-120 min"
+metadata:
+  intent: >-
+    Guide product managers through structured PRD (Product Requirements Document) creation by orchestrating problem framing, user research synthesis, solution definition, and success criteria into a cohesive document. Use this to move from scattered notes and Slack threads to a clear, comprehensive PRD that aligns stakeholders, provides engineering context, and serves as a source of truth—avoiding ambiguity, scope creep, and the "build what's in my head" trap.
+  type: workflow
+  theme: pm-artifacts
+  best_for:
+    - "Writing a complete PRD from scratch"
+    - "Structuring product requirements for an engineering handoff"
+    - "Documenting a major new feature before development begins"
+  scenarios:
+    - "I need a PRD for a new AI-powered recommendation feature in our e-commerce platform"
+    - "I've completed a discovery sprint and need to turn the findings into a PRD my engineers can act on"
+  estimated_time: "60-120 min"
 ---
 
 
@@ -149,7 +150,7 @@ Use `template.md` as the fill-in document. The template includes:
 - **Inline gap tagging** — tag every gap as 🔶 **Assumption** (plausible but unvalidated) or 🔵 **Open Question** (unknown, needs discovery). Tag inline where the gap appears, not just at the end.
 - **Cross-section recommendation prompts** — after completing each section, a "Before moving on" block checks consistency with prior sections and warns about what the next section will need.
 - **Self-assessment** — after Section 10, a diagnostic captures the strongest section, weakest section, top assumptions to validate, and the recommended next step before sharing the PRD.
-- **Skill cross-reference table** — maps 15 skills to the specific sections they feed (e.g., `problem-framing-canvas` → Section 2, `epic-breakdown-advisor` → Section 7).
+- **Skill cross-reference table** — maps 15 skills to the specific sections they feed (e.g., `problem-framing-canvas` → Section 2, `user-story-splitting` → Section 7).
 
 This workflow orchestrates **8 phases** over **2-4 days**, using multiple component and interactive skills. The phases below describe the facilitation sequence; the template captures the output.
 
@@ -181,8 +182,8 @@ This workflow orchestrates **8 phases** over **2-4 days**, using multiple compon
 ### Activities
 
 **1. Write Problem Statement**
-- **Use:** `skills/problem-statement/SKILL.md` (component)
-- **Input:** Discovery insights from `skills/discovery-process/SKILL.md` or `skills/problem-framing-canvas/SKILL.md`
+- **Use:** `problem-statement` (component)
+- **Input:** Discovery insights from `discovery-process` or `problem-framing-canvas`
 - **Participants:** PM
 - **Duration:** 30 minutes
 - **Output:** Structured problem statement
@@ -211,9 +212,9 @@ Non-technical small business owners (solopreneurs, 1-10 employees) who sign up f
 
 **2. Add Supporting Context (Optional)**
 - **Customer journey map:** If problem spans multiple touchpoints
-- **Use:** `skills/customer-journey-mapping-workshop/SKILL.md` output
+- **Use:** `customer-journey-map` output
 - **Jobs-to-be-done:** If motivations are key
-- **Use:** `skills/jobs-to-be-done/SKILL.md` output
+- **Use:** `jobs-to-be-done` output
 
 ### Outputs from Phase 2
 
@@ -229,7 +230,7 @@ Non-technical small business owners (solopreneurs, 1-10 employees) who sign up f
 ### Activities
 
 **1. Document Personas**
-- **Use:** `skills/proto-persona/SKILL.md` (component) output
+- **Use:** `proto-persona` (component) output
 - **Participants:** PM
 - **Duration:** 30 minutes
 - **Format:** Include persona name, role, goals, pain points, behaviors
@@ -273,7 +274,7 @@ Non-technical small business owners (solopreneurs, 1-10 employees) who sign up f
   > "This initiative supports our Q1 OKR: Reduce churn from 15% to 8%. Improving onboarding activation directly impacts retention."
 
 **2. Size Market Opportunity (Optional)**
-- **Use:** `skills/tam-sam-som-calculator/SKILL.md` (interactive) output
+- **Use:** `tam-sam-som-calculator` (interactive) output
 - **When:** For major initiatives, new products, exec presentations
 - **Example:**
   > "TAM: 50M small businesses globally. SAM: 5M using SaaS tools. SOM: 500K solopreneurs in our target segments. Improving onboarding could unlock 30% of SAM (1.5M potential customers)."
@@ -335,7 +336,7 @@ We're building a **guided onboarding checklist** that walks new users through co
 - **Output:** Embedded in PRD or linked
 
 **3. Reference Story Map (Optional)**
-- **Use:** `skills/user-story-mapping-workshop/SKILL.md` output
+- **Use:** `user-story-mapping` output
 - **When:** For complex features with multiple release slices
 - **Output:** Link to story map
 
@@ -404,7 +405,7 @@ We're building a **guided onboarding checklist** that walks new users through co
 ### Activities
 
 **1. Write Epic Hypothesis**
-- **Use:** `skills/epic-hypothesis/SKILL.md` (component)
+- **Use:** `epic-hypothesis` (component)
 - **Participants:** PM
 - **Duration:** 30 minutes
 - **Output:** Epic hypothesis statement
@@ -413,13 +414,13 @@ We're building a **guided onboarding checklist** that walks new users through co
 > "We believe that adding a guided onboarding checklist for non-technical users will increase activation rate from 40% to 60% because users currently drop off due to lack of guidance. We'll measure success by activation rate 30 days post-launch."
 
 **2. Break Down Epic into User Stories**
-- **Use:** `skills/epic-breakdown-advisor/SKILL.md` (interactive - with Richard Lawrence's 9 patterns)
+- **Use:** `user-story-splitting` (interactive - with the 12 story splitting patterns)
 - **Participants:** PM, design, engineering
 - **Duration:** 90 minutes
 - **Output:** User stories split by patterns (workflow, CRUD, business rules, etc.)
 
 **3. Write User Stories**
-- **Use:** `skills/user-story/SKILL.md` (component)
+- **Use:** `user-story` (component)
 - **Participants:** PM
 - **Duration:** 30 minutes per story
 - **Format:** User story + acceptance criteria
@@ -545,20 +546,20 @@ As a new user, I want to receive positive feedback when I complete the checklist
 Day 1:
 ├─ Phase 1: Executive Summary (30 min)
 ├─ Phase 2: Problem Statement (60 min)
-│  └─ Use: skills/problem-statement/SKILL.md
+│  └─ Use: problem-statement
 ├─ Phase 3: Target Users & Personas (30 min)
-│  └─ Use: skills/proto-persona/SKILL.md
+│  └─ Use: proto-persona
 └─ Phase 4: Strategic Context (45 min)
-   └─ Use: skills/tam-sam-som-calculator/SKILL.md (optional)
+   └─ Use: tam-sam-som-calculator (optional)
 
 Day 2:
 ├─ Phase 5: Solution Overview (60 min)
-│  └─ Use: skills/user-story-mapping-workshop/SKILL.md (optional)
+│  └─ Use: user-story-mapping (optional)
 ├─ Phase 6: Success Metrics (30 min)
 └─ Phase 7: User Stories & Requirements (90-120 min)
-   ├─ Use: skills/epic-hypothesis/SKILL.md
-   ├─ Use: skills/epic-breakdown-advisor/SKILL.md
-   └─ Use: skills/user-story/SKILL.md
+   ├─ Use: epic-hypothesis
+   ├─ Use: user-story-splitting
+   └─ Use: user-story
 
 Day 3:
 ├─ Phase 8: Out of Scope & Dependencies (30 min)
@@ -606,7 +607,7 @@ Mini example excerpt:
 
 **Consequence:** Team questions whether problem is real
 
-**Fix:** Use discovery insights from `skills/discovery-process/SKILL.md`; include customer quotes, analytics, support tickets
+**Fix:** Use discovery insights from `discovery-process`; include customer quotes, analytics, support tickets
 
 ---
 
@@ -640,7 +641,7 @@ Mini example excerpt:
 ## Next steps
 
 - `tech-spec` — hand the approved PRD to engineering via tech-spec: it turns the "what" into an implementable design (options, chosen architecture, data/API impact, rollout)
-- `../epic-breakdown-advisor/SKILL.md` — split Section 7's epic into development-ready stories if not done during Phase 7
+- `../user-story-splitting/SKILL.md` — split Section 7's epic into development-ready stories if not done during Phase 7
 - `roadmap-planning` — sequence the initiative against the rest of the roadmap
 
 ---
@@ -650,24 +651,24 @@ Mini example excerpt:
 ### Related Skills (Orchestrated by This Workflow)
 
 **Phase 2:**
-- `skills/problem-statement/SKILL.md` (component)
-- `skills/problem-framing-canvas/SKILL.md` (interactive, for context)
-- `skills/customer-journey-mapping-workshop/SKILL.md` (interactive, optional)
+- `problem-statement` (component)
+- `problem-framing-canvas` (interactive, for context)
+- `customer-journey-map` (interactive, optional)
 
 **Phase 3:**
-- `skills/proto-persona/SKILL.md` (component)
-- `skills/jobs-to-be-done/SKILL.md` (component, optional)
+- `proto-persona` (component)
+- `jobs-to-be-done` (component, optional)
 
 **Phase 4:**
-- `skills/tam-sam-som-calculator/SKILL.md` (interactive, optional)
+- `tam-sam-som-calculator` (interactive, optional)
 
 **Phase 5:**
-- `skills/user-story-mapping-workshop/SKILL.md` (interactive, optional)
+- `user-story-mapping` (interactive, optional)
 
 **Phase 7:**
-- `skills/epic-hypothesis/SKILL.md` (component)
-- `skills/epic-breakdown-advisor/SKILL.md` (interactive)
-- `skills/user-story/SKILL.md` (component)
+- `epic-hypothesis` (component)
+- `user-story-splitting` (interactive)
+- `user-story` (component)
 
 ### External Frameworks
 - Martin Eriksson, "How to Write a Good PRD" (2012) — PRD structure
@@ -680,6 +681,4 @@ Mini example excerpt:
 ---
 
 **Skill type:** Workflow
-**Suggested filename:** `prd-development.md`
-**Suggested placement:** `/skills/workflows/`
 **Dependencies:** Orchestrates 8+ component and interactive skills across 8 phases

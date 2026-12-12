@@ -1,17 +1,18 @@
 ---
 name: lean-ux-canvas
 description: Guide teams through Lean UX Canvas v2. Use when framing a business problem, surfacing assumptions, and defining what to learn next.
-intent: >-
-  Guide product managers through creating **Jeff Gothelf's Lean UX Canvas (v2)**—a one-page facilitation tool that frames work around a **business problem to solve**, not a **solution to implement**. Use this to align cross-functional teams around core assumptions, craft testable hypotheses, and ensure learning happens every sprint by exposing gaps in understanding (problem, users, value, and why the solution should work).
-type: interactive
-best_for:
-  - "Framing a business problem before solutioning"
-  - "Surfacing assumptions in a cross-functional workshop"
-  - "Turning a vague initiative into hypotheses and learning goals"
-scenarios:
-  - "Help me run a Lean UX Canvas workshop for onboarding drop-off"
-  - "Use Lean UX Canvas to frame a new AI product idea"
-  - "We have a business problem but too many assumptions. Run a Lean UX Canvas session."
+metadata:
+  intent: >-
+    Guide product managers through creating **Jeff Gothelf's Lean UX Canvas (v2)**—a one-page facilitation tool that frames work around a **business problem to solve**, not a **solution to implement**. Use this to align cross-functional teams around core assumptions, craft testable hypotheses, and ensure learning happens every sprint by exposing gaps in understanding (problem, users, value, and why the solution should work).
+  type: interactive
+  best_for:
+    - "Framing a business problem before solutioning"
+    - "Surfacing assumptions in a cross-functional workshop"
+    - "Turning a vague initiative into hypotheses and learning goals"
+  scenarios:
+    - "Help me run a Lean UX Canvas workshop for onboarding drop-off"
+    - "Use Lean UX Canvas to frame a new AI product idea"
+    - "We have a business problem but too many assumptions. Run a Lean UX Canvas session."
 ---
 
 ## Purpose
@@ -531,7 +532,7 @@ Mini example excerpt:
 
 **Consequence:** Waste weeks/months building the wrong thing.
 
-**Fix:** Design the smallest experiment first. If you can't think of one, use `pol-probe-advisor` to choose a validation method.
+**Fix:** Design the smallest experiment first. If you can't think of one, use `pol-probe` to choose a validation method.
 
 ---
 
@@ -551,7 +552,7 @@ Mini example excerpt:
 - `jobs-to-be-done` (Component) — Identify user benefits for Box 4
 - `epic-hypothesis` (Component) — Write testable hypotheses for Box 6
 - `discovery-interview-prep` (Interactive) — Design customer interviews for Box 8
-- `pol-probe-advisor` (Interactive) — Choose an experiment type for Box 8
+- `pol-probe` (Interactive) — Choose an experiment type for Box 8
 
 ### External Frameworks
 - **Jeff Gothelf** — *Lean UX: Designing Great Products with Agile Teams* (O'Reilly, 2013; 2nd ed. 2016)

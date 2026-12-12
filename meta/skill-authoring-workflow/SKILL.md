@@ -45,7 +45,7 @@ When the user has only an idea rather than shaped source content, read [`referen
 - Use lowercase kebab-case; directory name and frontmatter `name` must match.
 - Keep `description` concise and discriminating: state what the skill does, when it applies, and a boundary when a nearby skill could be confused with it.
 - New Codex-compatible skills use top-level `name` and `description`; place custom values such as intent or type under `metadata` unless the active schema says otherwise.
-- Preserve legacy frontmatter on an existing skill unless a compatibility change is intentionally in scope.
+- Keep descriptive fields under `metadata`. Preserve documented client-specific fields when updating existing workflows.
 - Keep the entrypoint focused. Move conditional detail to references and link it where the agent should read it.
 - Use relative links for the skill's own resources. Refer to installed cross-domain skills by backticked name because installation is flat.
 - Do not add README files, placeholders, examples, scripts, or assets without a concrete runtime or maintenance benefit.
@@ -62,6 +62,10 @@ Classify the intended shape:
 - **Component:** produces one bounded artifact or decision.
 - **Interactive:** needs a short adaptive conversation before producing the artifact.
 - **Workflow:** coordinates multiple dependent phases or outputs.
+
+For imported skills, record the source repository, reviewed revision, licence and local differences. Compare changes since the last review and read scripts before adoption. Keep existing human decisions and avoid importing unrelated dependencies or automatic actions.
+
+For a merger, check named callers in active workflows, commands and scheduled jobs. Prefer one entry with linked procedures when the deliverable is shared. Preserve distinct external callers, update both manifests and add the old domain, name, current owner and reference filename to `retired/merged.tsv`. Test an upgrade in an isolated home.
 
 ### 2. Draft the smallest useful structure
 
@@ -91,6 +95,7 @@ Run the current validator bundled with `skill-creator` on every new or schema-mi
 
 ```bash
 python3 scripts/lint.py
+python3 -m unittest discover -s scripts
 git diff --check
 ```
 
@@ -101,7 +106,8 @@ Run any new or changed scripts against representative inputs. Inspect the diff r
 Run:
 
 ```bash
-./install.sh
+./install.sh --skip-global-instructions
+python3 scripts/verify_install.py
 ```
 
 Confirm each manifest entry is a readable symlink to the intended repository directory in both tool installations. A newly installed skill is discovered in a fresh session, not retroactively injected into the current one.

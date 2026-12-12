@@ -1,12 +1,14 @@
 ---
 name: ads-plan
-description: "Strategic paid advertising planning with industry-specific templates. Covers platform selection, campaign architecture, budget planning, creative strategy, and phased implementation roadmap. Use when user says ad plan, ad strategy, campaign planning, media plan, PPC strategy, or advertising plan."
-user-invokable: false
-tested_date: 2026-05-17
-tested_with: claude-code v2.x
+description: "Plan a paid media campaign, allocate budgets, review bidding, calculate PPC metrics such as CPA or ROAS, or design an ad A/B test."
+metadata:
+  tested_date: 2026-05-17
+  tested_with: claude-code v2.x
 ---
 
 # Strategic Paid Advertising Plan
+
+For `/ads math` use the [PPC calculator](references/math.md) with the supplied figures. For `/ads budget` use the [budget review](references/budget.md). For `/ads test` use [experiment design](references/test.md). Stop at that output unless asked for a full plan. For `/ads plan`, continue below. Reuse supplied inputs and distinguish observations from forecasts. Check conversion lag and approved spend limits. Budget examples are hypotheses and grant no authority to change spend.
 
 Strategic planning is where the **10-Principle Thinking Framework** (see
 `../ads/references/thinking-framework.md`) earns its weight. THINK and
