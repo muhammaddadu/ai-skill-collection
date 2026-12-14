@@ -12,7 +12,8 @@ Workflow:
 1. If `$ARGUMENTS` references a specific email (sender, subject, keyword),
    run `outlook search` or `outlook list` to find its `Id`.
 2. Read the original with `outlook read <id>` to get context.
-3. Compose the reply body based on the user's instruction.
+3. Compose the body using the user's instruction and the Outlook skill’s
+   voice and tone guidance. Avoid copying a greeting from an earlier email by default.
 4. Create the draft with `outlook draft-reply <id> '{"Body": {"ContentType": "Text", "Content": "<body>"}}'`.
 5. Return the `DraftId` and `WebLink` to the user. Tell them the draft is
    in their Drafts folder ready for review.

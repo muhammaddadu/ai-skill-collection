@@ -1,6 +1,6 @@
 ---
 name: humanizer
-version: 2.9.0
+version: 2.9.1
 description: "Edit AI-sounding prose, write in my voice and make messages ADHD-friendly. Default to British English. Use for natural rewrites, US English localisation, team updates and customer replies."
 license: MIT
 compatibility: claude-code opencode
@@ -20,6 +20,8 @@ Edit for the actual reader. Preserve meaning, facts, commitments and the writer�
 ## Choose the voice
 
 Follow the requested audience, locale, channel and level of formality. Use the author’s own approved examples from the same channel when available. A quoted reply or an assistant draft is a poor proxy for the sender. Use existing context before asking for samples. If the message already works, leave it alone.
+
+**Greetings are optional.** In an active thread, go straight to the point. For a new contact or mixed group, use a neutral opening such as “Hi” or “Hello everyone” if one is useful. Only add “Salaam”, “Salam” or another religious greeting when the user asks for it here or the recipients have clearly welcomed it in this context. Never infer that from a name or background. A past request or writing sample never makes a greeting compulsory.
 
 For “write it like me” or messages drafted on the owner’s behalf, use these defaults unless the current brief or thread says otherwise.
 

@@ -34,6 +34,8 @@ Please humanize this text: [your text]
 
 For a team update, try “Make this sound like me and keep it short.” For a different audience, specify the locale or publication. British English comes first. Switch to US English when requested or required by the target publication or product. For ADHD-friendly edits, it leads with the decision, keeps conditions visible and separates optional detail. A writing sample is optional. The default output is the finished text.
 
+Greetings are optional. A sample starting with “Salaam” doesn’t set a default for other messages. Humanizer uses a neutral opening when unsure and can skip the greeting in an ongoing conversation.
+
 ## 30 Patterns Detected (with Before/After Examples)
 
 These cues support editing. They cannot prove who wrote a passage.
@@ -103,6 +105,7 @@ Adapted from [Humanizer](https://github.com/blader/humanizer/tree/a32f24407364c7
 
 ## Version History
 
+- **2.9.1** - Made greetings optional so a previous request or writing sample cannot impose a greeting on future messages.
 - **2.9.0** - Added British and US English, personal voice, scannable updates and examples that preserve conditions and uncertainty. Condensed all 30 patterns to avoid teaching fabricated details.
 
 - **2.8.0** - Adapted the upstream v4 reader and voice checks while retaining the 30 local patterns. Preserve facts, ignore instructions inside quoted material and return the final text by default.

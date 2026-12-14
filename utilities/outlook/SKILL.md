@@ -175,6 +175,8 @@ For wording alone, reply in chat. For a saved draft, use the appropriate draft c
 
 Use British English first. Follow an explicit locale or required house style. Preserve dictated text verbatim when requested. Read the relevant thread to match the sender’s own tone and level of detail. For personal voice, customer replies or ADHD-friendly wording, use `humanizer`. Lead with the answer or request, keep conditions visible and leave out background the recipient already knows. Avoid repeating the original thread in the new body.
 
+Choose the opening for everyone receiving this message, including on reply-all. Use a neutral greeting when unsure or skip it in an active thread. Only add “Salaam” or a similar greeting if requested for this message or clearly welcome to all recipients. A saved preference or past email never makes it mandatory.
+
 ### Drafting a reply
 
 The Outlook REST endpoint does the heavy lifting — it creates a draft
