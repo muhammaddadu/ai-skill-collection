@@ -37,6 +37,15 @@ These come from a CPO's coaching session while rewriting a product director's go
 - Data areas are the hardest to narrow because data could be anything; tie them to something the business cares about.
 - Wrestle with it now: getting the goal and the language right up front makes execution and communication much easier. The first QBR won't be perfect; it gets better each time.
 
+## From the CPO's edits to a draft deck
+These are what the CPO changed when reviewing the deck, not what they said, so treat them as house style.
+- Took the internal tool name out of a goal sentence: the shift leader gets an alert, without saying which app shows it.
+- Wrote money as $19K and $7M, capital K and M.
+- Swapped "those sales come back" for "those sales are reclaimed": value won back, said actively.
+- Retitled a timeline so the product's brand name leads and the supporting work is shortened ("Acme Insights and the Data Foundation").
+- Cut two risks slides from five rated risks with long notes to one row each: the item that is blocked, stated as its state ("compliance actions are blocked", "the regional version is blocked"), with the mitigation written as the decision needed from named leaders and the owner left as `[Name]`. Speaker notes were removed.
+- The product director, in the same review, asked for a milestones timeline that was "too complex and busy" to be cut to one or two short lines per lane per quarter.
+
 ## Tracker hygiene
 - Every item has a target date and a tag for its area.
 - Every item names the goal it belongs to; milestones name their parent goal.

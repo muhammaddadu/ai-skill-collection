@@ -30,6 +30,8 @@ Turn a capability, vision or programme into a goal the business can read, track 
 6. **Choose milestones.** One or two a quarter (monthly is fine), never more than fit on one slide. Each one lets anyone say on track or at risk, and each is a step the business would recognise. Foundational work appears only as a milestone that enables this goal.
 7. **Move the rest out.** List items that belong to later goals (expansion, scale features, platform work) so nothing is lost and the goal stays narrow.
 8. **Check it.** Run the review checklist below. For a tracker, give every item a target date, a tag, the goal it belongs to, its parent goal if it is a milestone, and an owner; show a comment when an item is At Risk or Blocked.
+9. **Word the slide the way the reviewer edits it.** Keep internal tool and system names out of the goal sentence; they belong in milestones or notes. Lead with the product's brand name and shorten what supports it ("Acme Insights and the Data Foundation", not "Insights and the Acme Data Foundation"). Write money as $19K and $7M. Say value comes back with an active word ("sales are reclaimed").
+10. **Keep the risks slide to what needs a decision.** Show only the risks that are Blocked or need leadership to decide, usually one or two rows. Name the risk as its state ("SOC2 compliance actions are blocked"). Write the mitigation as the decision needed: who decides, and on what ("whether to move forward, to what degree, and on what timeline"). Leave the owner as `[Name]` if unknown; leave out speaker notes.
 
 For the full coaching behind these rules, read [references/coaching-notes.md](references/coaching-notes.md). For a before-and-after rewrite, read [references/worked-example.md](references/worked-example.md).
 
@@ -42,6 +44,8 @@ For the full coaching behind these rules, read [references/coaching-notes.md](re
 - **Milestones:** 1 to 2 a quarter, meaningful to the business, none "in progress" for most of a year.
 - **Consistent:** same four labels and order as every other goal, so readers learn the pattern.
 - **Less is more:** nothing on the slide that the reader cannot act on or judge.
+- **Plain goal line:** no internal tool or system names in the goal; money as $K and $M.
+- **Risks are asks:** the risks slide lists only what is blocked or needs a decision, each with the decision and the decider.
 
 ## Pitfalls
 - **Strategy as goal:** a vision line or capability area → nobody can say whether it is done → narrow to one delivery and keep the vision in planning.
@@ -50,6 +54,8 @@ For the full coaching behind these rules, read [references/coaching-notes.md](re
 - **Everything in one goal:** pilot, expansion and platform work under one heading → milestones stretch for years → split into a sequence of goals.
 - **Foundations on the slide:** data or platform work shown as its own goal → the business does not care → make it an enabling milestone or keep it off.
 - **Milestone noise:** a dozen granular steps → readers stop caring → keep the few that show on track or at risk.
+- **Risk register on the slide:** five rated risks with long mitigations → leadership cannot see what they must decide → keep the blocked item and the decision it needs; the full register stays in the tracker.
+- **Busy timeline:** every milestone, dependency line and caveat on one slide → nothing stands out → one or two short lines per lane per quarter; the full lists stay on each goal's slide and dependencies go in the notes.
 
 ## Next steps
 - `product-brief` once the goal and why are agreed
